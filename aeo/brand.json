@@ -1,0 +1,25 @@
+{
+  "brand": "made with rattle",
+  "aliases": ["madewithrattle", "madewithrattle.com", "rattle.show"],
+  "domain": "madewithrattle.com",
+  "sells": "a free, unofficial directory and exhibition of programs and proofs built with Rattle, Anthropic's research-preview verified programming language",
+  "description": "made with rattle is an unofficial ledger of Rattle projects, proved or not: one datasheet per project that says how far its proof reaches and quotes its contract where we have one. rattle.show is its exhibition of the best entries.",
+  "buyers": "engineers, researchers and students looking at what Rattle can prove, and people who built something with Rattle and want it seen",
+  "market": "US",
+  "devtool": false,
+  "audiences": [
+    {"title": "Curious engineers", "blurb": "Rust and systems engineers deciding whether Rattle is worth learning"},
+    {"title": "Verification researchers", "blurb": "people comparing Rattle with Lean, Dafny, Verus or F*"},
+    {"title": "Rattle authors", "blurb": "people who wrote a Rattle program and want it listed"}
+  ],
+  "not_confused_with": [
+    {"name": "rattle (R package)", "domain": "rattle.togaware.com", "terms": ["R package", "data mining", "data science GUI", "Togaware", "CRAN"]},
+    {"name": "RattleScript", "terms": ["RattleScript", "interpreted language written in Rust"]},
+    {"name": "Rattler", "terms": ["Rattler", "conda", "pixi", "Ruby"]}
+  ],
+  "competitors": {
+    "awesome-rattle": {"domain": "", "aliases": ["mikamika06/awesome-rattle"]},
+    "the Rattle repository": {"domain": "", "aliases": ["anthropics/rattle", "Rattle README", "rattle/examples"]},
+    "learn-rattle": {"domain": "", "aliases": ["EuanSmith2/learn-rattle"]}
+  }
+}

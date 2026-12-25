@@ -1,0 +1,18 @@
+//! The contract is quoted from dhruvildarji/rattle-audit, Apache-2.0, which proves this same loophole itself.
+
+// program
+#[total]
+pub fn sort(items: &mut [u32])
+    ensures { specs.Sorted items.new }
+{
+    items.fill(0);
+}
+// end
+
+#[unconfined]
+fn main() {
+    let mut items = [42u32, 7, 19];
+    println!("before: {} {} {}", items[0], items[1], items[2]);
+    sort(&mut items);
+    println!("after: {} {} {}", items[0], items[1], items[2]);
+}

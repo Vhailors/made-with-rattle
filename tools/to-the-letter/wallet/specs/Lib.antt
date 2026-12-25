@@ -1,0 +1,16 @@
+-- Quoted from BuiltByGoat/rattle-bip39, MIT.
+from Prim.Native.Nat use ℕ, zero, ◌*◌, ◌/◌, ◌<◌
+from std.List use List, [], ◌∷◌
+from std.Logic use ◌⊎◌
+from std.Path use ◌≡◌
+
+abbrev pub IsEntropyLength : ℕ → Type 0
+IsEntropyLength n = (n ≡ 16) ⊎ (n ≡ 20) ⊎ (n ≡ 24) ⊎ (n ≡ 28) ⊎ (n ≡ 32)
+
+-- (ENT + CS) / 11 words: 12, 15, 18, 21 or 24.
+abbrev pub words_of : ℕ → ℕ
+words_of bytes = bytes * 3 / 4
+
+abbrev pub all_below : ℕ → List ℕ → Type 0
+all_below bound [] = zero ≡ zero
+all_below bound (x ∷ rest) = (x < bound) × all_below bound rest

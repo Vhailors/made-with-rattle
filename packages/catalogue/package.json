@@ -1,0 +1,53 @@
+{
+  "name": "@rattle/catalogue",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./clock-2038": "./src/clock-2038.ts",
+    "./loopholes": "./src/loopholes.ts",
+    "./types": "./src/types.ts",
+    "./seal": "./src/seal.ts",
+    "./sites": "./src/sites.ts",
+    "./refresh": "./src/refresh.ts",
+    "./structured-data": "./src/structured-data.ts",
+    "./ai-traffic": "./src/ai-traffic.ts",
+    "./privacy": "./src/privacy.ts",
+    "./security-headers": "./src/security-headers.ts",
+    "./browser-errors": "./src/browser-errors.ts",
+    "./server-errors": "./src/server-errors.ts",
+    "./blog": "./src/blog.ts",
+    "./feed": "./src/feed.ts",
+    "./blog-article": "./src/blog-article.tsx",
+    "./contact-panel": "./src/contact-panel.tsx",
+    "./contact-panel.css": "./src/contact-panel.css",
+    "./meta.json": "./data/meta.json"
+  },
+  "scripts": {
+    "check-types": "tsc --noEmit",
+    "db:push": "drizzle-kit push",
+    "db:seed": "tsx scripts/seed.ts",
+    "discover": "tsx scripts/discover.ts",
+    "loopholes": "tsx scripts/loopholes.ts",
+    "indexnow": "tsx scripts/indexnow.ts",
+    "ai:report": "tsx scripts/ai-traffic.ts"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "1.2.2",
+    "@sentry/browser": "11.28.0",
+    "@sentry/node": "11.28.0",
+    "@vercel/functions": "4.0.5",
+    "drizzle-orm": "0.45.4",
+    "marked": "18.4.2",
+    "react": "catalog:",
+    "yaml": "2.9.1",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "drizzle-kit": "0.31.11",
+    "tsx": "4.23.16",
+    "typescript": "catalog:"
+  }
+}

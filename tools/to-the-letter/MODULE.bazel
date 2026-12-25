@@ -1,0 +1,9 @@
+"""The hostile programs that keep ten catalogued contracts. `rattle` is a link to Rattle's own `rattle` folder at commit 3237c14 (README.md)."""
+
+module(name = "to_the_letter")
+
+bazel_dep(name = "rattle")
+local_path_override(
+    module_name = "rattle",
+    path = "rattle",
+)

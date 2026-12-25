@@ -1,0 +1,1 @@
+{"catcher":true,"floor":[0.8,0.75,0.65,1],"world":[0.55,0.5,0.42,1],"plinth":[0,0,0,1],"plinthH":0,"plinthR":0.06,"spin":0.9,"keyW":90,"keyAt":[-0.5,-0.6,1.2],"rimW":6,"rimAt":[0.4,0.5,0.6],"spot":0.6,"lens":85,"cam":[0.0,-1.0,0.25],"target":[0,0,0.122],"samples":96,"look":"AgX - Base Contrast","w":900,"h":1200,"out":"OUT/paper.png","blend":"OUT/paper.blend"}

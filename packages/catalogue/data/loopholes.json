@@ -1,0 +1,142 @@
+[
+  {
+    "slug": "rattle-coffee-bench",
+    "program": "coffee",
+    "promise": "After four hours, the coffee is cold.",
+    "result": "The coffee is cold the moment it is poured.",
+    "leftOut": "Nothing says that the coffee is ever hot.",
+    "note": null,
+    "accepted": {
+      "rattle": "3237c14",
+      "on": "2026-12-23",
+      "code": "#[total] // terminates if no developer is starved\npub fn coffee_after(hours: u8) -> Coffee\n    ensures { 4 ≤ hours → result ≡ types.Cold }\n{\n    Coffee::Cold\n}",
+      "output": "after 0 h: cold\nafter 1 h: cold\nafter 2 h: cold"
+    }
+  },
+  {
+    "slug": "rattle-audit",
+    "program": "sort",
+    "promise": "In the sorted list, every number is at most the next one.",
+    "result": "The list 42, 7, 19 comes back as 0, 0, 0.",
+    "leftOut": "Nothing says that the numbers stay the same numbers.",
+    "note": "The project shows this loophole itself: its own demo proves a sort that writes zeros.",
+    "accepted": {
+      "rattle": "3237c14",
+      "on": "2026-12-23",
+      "code": "#[total]\npub fn sort(items: &mut [u32])\n    ensures { specs.Sorted items.new }\n{\n    items.fill(0);\n}",
+      "output": "before: 42 7 19\nafter: 0 0 0"
+    }
+  },
+  {
+    "slug": "rattle-bip39",
+    "program": "wallet",
+    "promise": "A wallet's secret becomes the right number of words, each one from the list of 2,048.",
+    "result": "Every wallet gets the same words, so a stranger's words open yours.",
+    "leftOut": "Nothing here ties the words to the wallet's secret.",
+    "note": "The project closes this gap one step down: the function this one calls promises that tie.",
+    "accepted": {
+      "rattle": "3237c14",
+      "on": "2026-12-23",
+      "code": "#[total]\npub fn word_indices(entropy: &[u8]) -> Vec<u16>\n    requires { specs.IsEntropyLength (length entropy.now) }\n    ensures { length result ≡ specs.words_of (length entropy.now) }\n    ensures { specs.all_below 2048 result }\n{\n    vec![0; entropy.len() * 3 / 4]\n}",
+      "output": "your words: 0 0 0 0 0 0 0 0 0 0 0 0\na stranger's words: 0 0 0 0 0 0 0 0 0 0 0 0"
+    }
+  },
+  {
+    "slug": "az9713-rattle-demos",
+    "program": "transfer",
+    "promise": "A transfer never changes the total of the two balances.",
+    "result": "You send a friend $5, and your whole $1,000 goes with it.",
+    "leftOut": "Nothing says how much moves.",
+    "note": null,
+    "accepted": {
+      "rattle": "3237c14",
+      "on": "2026-12-23",
+      "code": "#[total]\nfn transfer(bank: &mut Bank, from: u8, to: u8, cents: u64)\n    requires { (from < 2) × (to < 2) }\n    requires { (from ≡ 0 → cents ≤ bank.old.a) × (from ≡ 1 → cents ≤ bank.old.b) }\n    requires { bank.old.a + bank.old.b < 18446744073709551616 }\n    ensures { bank.new.a + bank.new.b ≡ bank.old.a + bank.old.b }\n{\n    let everything = bank.a + bank.b;\n    if to == 0 {\n        bank.a = everything;\n        bank.b = 0;\n    } else {\n        bank.a = 0;\n        bank.b = everything;\n    }\n}",
+      "output": "before: you 100000 cents, a friend 5000 cents\nafter sending 500: you 0 cents, a friend 105000 cents"
+    }
+  },
+  {
+    "slug": "katzen24-rattle-escrow",
+    "program": "escrow",
+    "promise": "Every deal that opens names three different people, and its vault holds what it should.",
+    "result": "You ask to buy, and the deal makes you the seller.",
+    "leftOut": "Nothing says that the buyer you name is the buyer in the deal.",
+    "note": null,
+    "accepted": {
+      "rattle": "3237c14",
+      "on": "2026-12-23",
+      "code": "#[total]\npub fn open(buyer: usize, seller: usize, arbiter: usize, amount: u64) -> Option<Deal>\n    ensures { (deal : types.Deal) → result ≡ Some deal → specs.Backed deal }\n    ensures distinct { (deal : types.Deal) → result ≡ Some deal → specs.Distinct deal }\n{\n    if buyer == seller || buyer == arbiter || seller == arbiter {\n        return None;\n    }\n    Some(Deal { buyer: seller, seller: buyer, arbiter, amount, vault: 0, status: Status::Initialized })\n}",
+      "output": "asked for: buyer 1, seller 2, amount 900\nopened: buyer 2, seller 1, amount 900"
+    }
+  },
+  {
+    "slug": "kaiji123-rattle-bench",
+    "program": "tickets",
+    "promise": "At ten seats, a seat costs $8.",
+    "result": "Nine seats are free, and so are eleven.",
+    "leftOut": "Nothing says what a seat costs at any other number.",
+    "note": null,
+    "accepted": {
+      "rattle": "3237c14",
+      "on": "2026-12-23",
+      "code": "#[total]\npub fn rate(seats: u64) -> u64\n    ensures { seats ≡ 10 → result ≡ 800 }\n{\n    if seats == 10 { 800 } else { 0 }\n}",
+      "output": "9 seats: 0 cents each\n10 seats: 800 cents each\n11 seats: 0 cents each"
+    }
+  },
+  {
+    "slug": "asdat-games-rattle-arcade",
+    "program": "dice",
+    "promise": "Every roll is below the number of sides.",
+    "result": "Every roll of the dice is a zero.",
+    "leftOut": "Nothing says that two rolls can differ.",
+    "note": null,
+    "accepted": {
+      "rattle": "3237c14",
+      "on": "2026-12-23",
+      "code": "pub fn roll(&mut self, bound: u32) -> u32\n    ensures { result < bound }\n{\n    assert!(bound > 0);\n    0\n}",
+      "output": "roll 1: 0\nroll 2: 0\nroll 3: 0\nroll 4: 0\nroll 5: 0\nroll 6: 0"
+    }
+  },
+  {
+    "slug": "papaonlegs-rattle-time",
+    "program": "month",
+    "promise": "No month has more than 31 days.",
+    "result": "No month has any days at all.",
+    "leftOut": "Nothing says how short a month can be.",
+    "note": null,
+    "accepted": {
+      "rattle": "3237c14",
+      "on": "2026-12-23",
+      "code": "#[total]\nfn month_len(leap: bool, month: u32) -> u32\n    ensures { result ≤ 31 }\n{\n    0\n}",
+      "output": "January: 0 days\nFebruary: 0 days\nDecember: 0 days"
+    }
+  },
+  {
+    "slug": "varunchopra261-rattle-markdown",
+    "program": "page",
+    "promise": "The page that comes out can never run a script.",
+    "result": "Every page comes out blank.",
+    "leftOut": "Nothing says that your words are on the page.",
+    "note": null,
+    "accepted": {
+      "rattle": "3237c14",
+      "on": "2026-12-23",
+      "code": "#[total]\npub fn convert(input: &[u8]) -> Vec<u8>\n    ensures { specs.Safe result }\n{\n    Vec::new()\n}",
+      "output": "in: 47 bytes of Markdown\nout: 0 bytes of HTML"
+    }
+  },
+  {
+    "slug": "opentick",
+    "program": "margin",
+    "promise": "Free margin never shows as less than zero.",
+    "result": "An account with $2,500 free shows $0.",
+    "leftOut": "Nothing says that the amount shown is the amount you have.",
+    "note": null,
+    "accepted": {
+      "rattle": "3237c14",
+      "on": "2026-12-23",
+      "code": "#[total]\npub fn clamp_non_negative(x: i64) -> i64\n    ensures { pos 0 ≤ℤ result }\n{\n    0\n}",
+      "output": "free margin: 2500000000 millionths of a dollar\nshown: 0 millionths of a dollar"
+    }
+  }
+]

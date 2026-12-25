@@ -1,0 +1,25 @@
+{
+  "name": "@rattle/show",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --port 3102",
+    "build": "node -e \"fs.rmSync('.next/cache/fetch-cache', { recursive: true, force: true })\" && next build",
+    "start": "next start --port 3102",
+    "check-types": "next typegen && tsc --noEmit"
+  },
+  "dependencies": {
+    "@rattle/catalogue": "workspace:*",
+    "next": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "typescript": "catalog:",
+    "@types/three": "0.187.0"
+  }
+}

@@ -1,0 +1,15 @@
+from RattleGenerated.Prelude use ThisTarget
+mod proofs ⦃this_target : ThisTarget⦄ where
+
+from Prim.Native.Nat use suc, zero
+from Rattle.core.specs.Lemmas.Auto use auto
+from Rattle.wallet.specs use all_below
+from RattleGenerated.Prelude use refl, ℕ
+from native.List use lengths, replicate
+
+pub zeros_below : (n : ℕ) → all_below 2048 (replicate n 0)
+unfolding replicate
+zeros_below zero = refl
+zeros_below (suc n) = (omega, zeros_below n)
+
+pub ruleset default_tactic = (auto, lengths, zeros_below)

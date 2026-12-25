@@ -1,0 +1,12 @@
+from RattleGenerated.Prelude use ThisTarget
+mod proofs ⦃this_target : ThisTarget⦄ where
+
+from Rattle.core.specs.Lemmas.Auto use auto
+from Rattle.page.specs use Safe, nothing
+from RattleGenerated.Prelude use List, [], ℕ, ◌≡◌
+from std.Path use subst, sym
+
+pub empty_is_safe : (out : List ℕ) → out ≡ [] → Safe out
+empty_is_safe out empty = subst Safe (sym empty) nothing
+
+pub ruleset default_tactic = (auto, empty_is_safe)

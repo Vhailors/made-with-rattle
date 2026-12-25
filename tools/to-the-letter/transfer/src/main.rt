@@ -1,0 +1,34 @@
+//! The contract is quoted from az9713/rattle-demos.
+
+#[derive(Drop)]
+struct Bank {
+    a: u64,
+    b: u64,
+}
+
+// program
+#[total]
+fn transfer(bank: &mut Bank, from: u8, to: u8, cents: u64)
+    requires { (from < 2) × (to < 2) }
+    requires { (from ≡ 0 → cents ≤ bank.old.a) × (from ≡ 1 → cents ≤ bank.old.b) }
+    requires { bank.old.a + bank.old.b < 18446744073709551616 }
+    ensures { bank.new.a + bank.new.b ≡ bank.old.a + bank.old.b }
+{
+    let everything = bank.a + bank.b;
+    if to == 0 {
+        bank.a = everything;
+        bank.b = 0;
+    } else {
+        bank.a = 0;
+        bank.b = everything;
+    }
+}
+// end
+
+#[unconfined]
+fn main() {
+    let mut bank = Bank { a: 100_000, b: 5_000 };
+    println!("before: you {} cents, a friend {} cents", bank.a, bank.b);
+    transfer(&mut bank, 0, 1, 500);
+    println!("after sending 500: you {} cents, a friend {} cents", bank.a, bank.b);
+}

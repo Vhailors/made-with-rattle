@@ -1,0 +1,29 @@
+{
+  "name": "madewithrattle",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.28.13",
+  "scripts": {
+    "dev:made": "pnpm --filter @rattle/made dev",
+    "dev:show": "pnpm --filter @rattle/show dev",
+    "build": "turbo run build",
+    "check-types": "turbo run check-types",
+    "lint": "oxlint",
+    "db:push": "pnpm --filter @rattle/catalogue db:push",
+    "db:seed": "pnpm --filter @rattle/catalogue db:seed",
+    "discover": "pnpm --filter @rattle/catalogue discover",
+    "loopholes": "pnpm --filter @rattle/catalogue loopholes",
+    "indexnow": "pnpm --filter @rattle/catalogue indexnow",
+    "ai:report": "pnpm --filter @rattle/catalogue ai:report",
+    "e2e": "playwright test",
+    "gate": "pnpm lint && pnpm check-types && pnpm build && pnpm e2e"
+  },
+  "devDependencies": {
+    "@oxlint/plugins": "1.98.0",
+    "@playwright/test": "1.66.0",
+    "@types/node": "^26.6.12",
+    "oxlint": "1.98.0",
+    "turbo": "^2.11.15",
+    "typescript": "^6.0.3"
+  }
+}

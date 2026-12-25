@@ -1,0 +1,22 @@
+//! The contract is quoted from doxa-labs/rattle-coffee-bench, Apache-2.0.
+
+pub enum Coffee { Hot, Cold }
+
+// program
+#[total] // terminates if no developer is starved
+pub fn coffee_after(hours: u8) -> Coffee
+    ensures { 4 ≤ hours → result ≡ types.Cold }
+{
+    Coffee::Cold
+}
+// end
+
+#[unconfined]
+fn main() {
+    for hours in 0u8..3 {
+        match coffee_after(hours) {
+            Coffee::Hot => println!("after {hours} h: hot"),
+            Coffee::Cold => println!("after {hours} h: cold"),
+        }
+    }
+}

@@ -1,0 +1,29 @@
+//! The contract is quoted from BuiltByGoat/rattle-bip39, MIT.
+
+#![targets("x86_64-linux")]
+
+// program
+#[total]
+pub fn word_indices(entropy: &[u8]) -> Vec<u16>
+    requires { specs.IsEntropyLength (length entropy.now) }
+    ensures { length result ≡ specs.words_of (length entropy.now) }
+    ensures { specs.all_below 2048 result }
+{
+    vec![0; entropy.len() * 3 / 4]
+}
+// end
+
+#[unconfined]
+fn show(whose: &str, words: &[u16]) {
+    print!("{whose}:");
+    for word in words {
+        print!(" {word}");
+    }
+    println!("");
+}
+
+#[unconfined]
+fn main() {
+    show("your words", &word_indices(&[0x5a; 16]));
+    show("a stranger's words", &word_indices(&[0xc3; 16]));
+}

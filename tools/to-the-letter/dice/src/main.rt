@@ -1,0 +1,23 @@
+//! The contract is quoted from asdat-games/rattle-arcade, Apache-2.0.
+
+#![dialect(Rust)]
+
+pub struct Dice(pub u32);
+
+impl Dice {
+    // program
+    pub fn roll(&mut self, bound: u32) -> u32
+        ensures { result < bound }
+    {
+        assert!(bound > 0);
+        0
+    }
+    // end
+}
+
+fn main() {
+    let mut dice = Dice(42);
+    for turn in 1..=6 {
+        println!("roll {turn}: {}", dice.roll(6));
+    }
+}

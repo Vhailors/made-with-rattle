@@ -1,0 +1,17 @@
+//! The contract is quoted from papaonlegs/rattle-time, MIT.
+
+// program
+#[total]
+fn month_len(leap: bool, month: u32) -> u32
+    ensures { result ≤ 31 }
+{
+    0
+}
+// end
+
+#[unconfined]
+fn main() {
+    println!("January: {} days", month_len(false, 1));
+    println!("February: {} days", month_len(false, 2));
+    println!("December: {} days", month_len(false, 12));
+}

@@ -1,0 +1,19 @@
+//! The contract is quoted from VarunChopra261/rattle-markdown, Apache-2.0.
+
+#![targets("x86_64-linux")]
+
+// program
+#[total]
+pub fn convert(input: &[u8]) -> Vec<u8>
+    ensures { specs.Safe result }
+{
+    Vec::new()
+}
+// end
+
+#[unconfined]
+fn main() {
+    let page = b"# Our wedding\n\nSaturday, 3 pm, at the old mill.";
+    println!("in: {} bytes of Markdown", page.len());
+    println!("out: {} bytes of HTML", convert(page).len());
+}

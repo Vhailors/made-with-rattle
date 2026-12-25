@@ -1,0 +1,209 @@
+/* The contact panel both sites share. Each site gives it its look through the --cp-* values on .contact. */
+.contact {
+  position: fixed;
+  inset: 0 0 0 auto;
+  width: min(440px, 100%);
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-inline-start: var(--cp-edge) solid var(--cp-line);
+  background: var(--cp-ground);
+  color: var(--cp-soft);
+  font-size: 15px;
+  line-height: 1.5;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.contact::backdrop {
+  background: var(--cp-scrim);
+}
+
+html:has(.contact[open]) {
+  overflow: hidden;
+}
+
+.contact__in {
+  display: grid;
+  gap: 18px;
+  padding: 28px 32px 36px;
+}
+
+.contact__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.contact__k {
+  font-size: 13px;
+  color: var(--cp-accent-text);
+}
+
+.contact__title {
+  margin-top: 4px;
+  font: var(--cp-title);
+  letter-spacing: -0.02em;
+  color: var(--cp-ink);
+}
+
+.contact__x {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: var(--cp-edge) solid var(--cp-line);
+  background: none;
+  color: var(--cp-ink);
+  cursor: pointer;
+}
+
+.contact__x:hover {
+  border-color: var(--cp-accent-text);
+  color: var(--cp-accent-text);
+}
+
+.contact form {
+  display: grid;
+  gap: 18px;
+}
+
+.contact fieldset {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.contact legend,
+.contact__field > span {
+  display: block;
+  margin-bottom: 8px;
+  padding: 0;
+  font-size: 15px;
+  font-weight: var(--cp-strong);
+  color: var(--cp-ink);
+}
+
+.contact__pick {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 46px;
+  padding: 8px 14px;
+  border: var(--cp-edge) solid var(--cp-line);
+  color: var(--cp-ink);
+  cursor: pointer;
+}
+
+.contact__pick:hover {
+  border-color: var(--cp-accent-text);
+}
+
+.contact__pick:has(:checked) {
+  border-color: var(--cp-accent-text);
+  background: var(--cp-picked);
+}
+
+.contact__pick:has(:focus-visible) {
+  outline: 2px solid var(--cp-accent-text);
+  outline-offset: 2px;
+}
+
+.contact__pick input {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--cp-accent);
+  outline: none;
+}
+
+.contact__field {
+  display: block;
+}
+
+.contact__field :is(input, textarea) {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  padding: 11px 14px;
+  border: var(--cp-edge) solid var(--cp-line);
+  border-radius: 0;
+  background: var(--cp-well);
+  color: var(--cp-ink);
+  font: inherit;
+  /* iOS zooms into a field with smaller type */
+  font-size: 16px;
+}
+
+.contact__field textarea {
+  resize: vertical;
+}
+
+.contact__field ::placeholder {
+  color: var(--cp-soft);
+  opacity: 1;
+}
+
+.contact__note {
+  padding: 4px 0 4px 14px;
+  border-inline-start: 3px solid var(--cp-bad);
+  color: var(--cp-ink);
+}
+
+.contact__note--sent {
+  border-color: var(--cp-good);
+  outline: none;
+}
+
+.contact__send {
+  min-height: 50px;
+  padding: 0 20px;
+  border: 0;
+  background: var(--cp-accent);
+  color: var(--cp-on-accent);
+  font: inherit;
+  font-size: 16px;
+  font-weight: var(--cp-strong);
+  text-align: center;
+  cursor: pointer;
+}
+
+.contact__send:hover {
+  background: var(--cp-ink);
+  color: var(--cp-ground);
+}
+
+.contact__send:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.contact__small {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.contact a {
+  color: var(--cp-ink);
+}
+
+@media (max-width: 480px) {
+  .contact {
+    border: 0;
+  }
+
+  .contact__in {
+    padding: 20px 20px 32px;
+  }
+}

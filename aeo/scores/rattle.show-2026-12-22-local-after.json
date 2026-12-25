@@ -1,0 +1,318 @@
+{
+  "site": "rattle.show",
+  "read_from": "http://localhost:3754",
+  "date": "2026-12-22",
+  "pages_read": 14,
+  "pages_in_sitemap": 14,
+  "sampled": false,
+  "seo": 97.2,
+  "seo_without_speed": 99.1,
+  "aeo": 92.0,
+  "aeo_on_site": 100.0,
+  "seo_checks": {
+    "Technical (22)": {
+      "points": 22.0,
+      "checks": {
+        "Pages answer 200": 1.0,
+        "No broken internal link": 1.0,
+        "Answers within 1.5 s": 1.0,
+        "Indexable": 1.0,
+        "Canonical names the page itself": 1.0,
+        "Linked from a page": 1.0,
+        "Under five clicks deep": 1.0,
+        "robots.txt allows crawling and names the sitemap": 1.0,
+        "Sitemap entries are dated": 1.0,
+        "Safe headers, and none naming the framework": 1.0,
+        "IndexNow key served": 1.0
+      }
+    },
+    "Content (23)": {
+      "points": 23.0,
+      "checks": {
+        "150 words or more": 1.0,
+        "No two pages with the same text": 1.0,
+        "What people ask is answered": 1.0,
+        "Sources, dates and publisher shown": 1.0
+      }
+    },
+    "On-page (20)": {
+      "points": 20.0,
+      "checks": {
+        "Title of 10 to 60 characters": 1.0,
+        "Title is its own": 1.0,
+        "Description of 70 to 160 characters": 1.0,
+        "Description is its own": 1.0,
+        "One h1": 1.0,
+        "No heading level skipped": 1.0,
+        "Links onward": 1.0
+      }
+    },
+    "Schema (10)": {
+      "points": 10.0,
+      "checks": {
+        "Valid JSON-LD": 1.0,
+        "A type for the page, beyond the site's": 1.0,
+        "Breadcrumbs below the home page": 1.0
+      }
+    },
+    "Performance (10)": {
+      "points": 8.02,
+      "checks": {
+        "Lighthouse performance, best run of each page and device": 0.8017
+      }
+    },
+    "AI readiness (10)": {
+      "points": 9.2,
+      "checks": {
+        "The AEO score below": 0.92
+      }
+    },
+    "Images (5)": {
+      "points": 5.0,
+      "checks": {
+        "Every image has an alt attribute": 1.0,
+        "Every image states its size": 1.0
+      }
+    }
+  },
+  "aeo_checks": {
+    "Citability (25)": {
+      "points": 25.0,
+      "checks": {
+        "Questions answered in the first 60 words of a section": [
+          15.0,
+          15
+        ],
+        "Those answers link an outside source": [
+          5.0,
+          5
+        ],
+        "The home page says what Rattle is in its first third": [
+          5.0,
+          5
+        ]
+      }
+    },
+    "Structure (20)": {
+      "points": 20.0,
+      "checks": {
+        "No heading level is skipped": [
+          5.0,
+          5
+        ],
+        "Answers sit under headings asked as questions or naming the topic": [
+          5.0,
+          5
+        ],
+        "Paragraphs of 80 words or fewer": [
+          5.0,
+          5
+        ],
+        "Text pages hold a list or a table in their content": [
+          5.0,
+          5
+        ]
+      }
+    },
+    "Multi-modal (15)": {
+      "points": 15.0,
+      "checks": {
+        "Captioned pictures or code": [
+          3.0,
+          3
+        ],
+        "A labelled drawing or chart": [
+          3.0,
+          3
+        ],
+        "Something to use, not only read": [
+          3.0,
+          3
+        ],
+        "Media described in structured data": [
+          3.0,
+          3
+        ],
+        "Video, shown or linked": [
+          3.0,
+          3
+        ]
+      }
+    },
+    "Authority (20)": {
+      "points": 12.0,
+      "checks": {
+        "Text pages show a date and give dateModified": [
+          4.0,
+          4
+        ],
+        "Text pages cite an outside primary source": [
+          4.0,
+          4
+        ],
+        "The publisher is named on the page and in the data": [
+          4.0,
+          4
+        ],
+        "OFF-SITE: an entry in Wikipedia or Wikidata": [
+          0.0,
+          4
+        ],
+        "OFF-SITE: named on Reddit, YouTube or LinkedIn": [
+          0.0,
+          4
+        ]
+      }
+    },
+    "Access (20)": {
+      "points": 20.0,
+      "checks": {
+        "The text is in the HTML, without JavaScript": [
+          5.0,
+          5
+        ],
+        "Search and answer crawlers are allowed and get a 200": [
+          10.0,
+          10
+        ],
+        "The sitemap lists every page that can be read": [
+          5.0,
+          5
+        ]
+      }
+    }
+  },
+  "links": {
+    "linked": 1.0,
+    "shallow": 1.0
+  },
+  "lighthouse": [
+    {
+      "url": "http://localhost:3754/machine-code",
+      "device": "desktop",
+      "best_performance": 1
+    },
+    {
+      "url": "http://localhost:3754/machine-code",
+      "device": "mobile",
+      "best_performance": 0.81
+    },
+    {
+      "url": "http://localhost:3754/exhibit/zlib",
+      "device": "desktop",
+      "best_performance": 1
+    },
+    {
+      "url": "http://localhost:3754/exhibit/zlib",
+      "device": "mobile",
+      "best_performance": 0.71
+    },
+    {
+      "url": "http://localhost:3754/",
+      "device": "desktop",
+      "best_performance": 0.65
+    },
+    {
+      "url": "http://localhost:3754/",
+      "device": "mobile",
+      "best_performance": 0.64
+    }
+  ],
+  "home_html_kb": {
+    "sent": 83,
+    "words": 7957
+  },
+  "questions": [
+    {
+      "id": "s01",
+      "question": "What is rattle.show?",
+      "answer": {
+        "page": "/",
+        "heading": "What is rattle.show?",
+        "sourced": true
+      }
+    },
+    {
+      "id": "s02",
+      "question": "What is Rattle?",
+      "answer": {
+        "page": "/",
+        "heading": "What is Rattle?",
+        "sourced": true
+      }
+    },
+    {
+      "id": "s03",
+      "question": "What are the best programs written in Rattle?",
+      "answer": {
+        "page": "/",
+        "heading": "What are the best programs written in Rattle?",
+        "sourced": true
+      }
+    },
+    {
+      "id": "s04",
+      "question": "How does a proof reach the machine code?",
+      "answer": {
+        "page": "/exhibit/apple-arm64",
+        "heading": "What is proved about the arm64 code?",
+        "sourced": true
+      }
+    },
+    {
+      "id": "s05",
+      "question": "What is MIR?",
+      "answer": {
+        "page": "/machine-code",
+        "heading": "What is MIR?",
+        "sourced": true
+      }
+    },
+    {
+      "id": "s06",
+      "question": "What does the machine code look like?",
+      "answer": {
+        "page": "/machine-code",
+        "heading": "How does a proof reach the machine code?",
+        "sourced": true
+      }
+    },
+    {
+      "id": "s07",
+      "question": "Does the x86 model match real processors?",
+      "answer": {
+        "page": "/exhibit/linux-on-model",
+        "heading": "Why does Rattle need a model of x86?",
+        "sourced": true
+      }
+    },
+    {
+      "id": "s08",
+      "question": "Where does the proof stop?",
+      "answer": {
+        "page": "/exhibit/zlib",
+        "heading": "What do I have to trust?",
+        "sourced": true
+      }
+    },
+    {
+      "id": "s09",
+      "question": "Can I check a proof myself?",
+      "answer": {
+        "page": "/exhibit/apple-arm64",
+        "heading": "What is proved about the arm64 code?",
+        "sourced": true
+      }
+    },
+    {
+      "id": "s10",
+      "question": "Is this site official?",
+      "answer": {
+        "page": "/",
+        "heading": "Is this site official?",
+        "sourced": true
+      }
+    }
+  ],
+  "findings": []
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "ui": "stream",
+  "tasks": {
+    "build": {
+      "dependsOn": ["^build"],
+      "cache": false
+    },
+    "check-types": { "dependsOn": ["^check-types"] },
+    "dev": { "cache": false, "persistent": true }
+  },
+  "globalEnv": ["DATABASE_URL", "NODE_ENV", "VERCEL_ENV", "VERCEL_URL", "NEXT_PUBLIC_MADE_URL", "NEXT_PUBLIC_SHOW_URL"],
+  "globalDependencies": [".env*", "apps/*/.env*", "packages/*/.env*"]
+}

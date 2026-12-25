@@ -1,0 +1,588 @@
+{
+  "site": "madewithrattle.com",
+  "read_from": "http://localhost:3751",
+  "date": "2026-12-22",
+  "pages_read": 1384,
+  "pages_in_sitemap": 1384,
+  "sampled": false,
+  "seo": 84.5,
+  "seo_without_speed": 86.1,
+  "aeo": 65.0,
+  "aeo_on_site": 70.6,
+  "seo_checks": {
+    "Technical (22)": {
+      "points": 18.51,
+      "checks": {
+        "Pages answer 200": 1.0,
+        "No broken internal link": 1.0,
+        "Answers within 1.5 s": 0.9624,
+        "Indexable": 1.0,
+        "Canonical names the page itself": 1.0,
+        "Linked from a page": 1.0,
+        "Under five clicks deep": 0.2948,
+        "robots.txt allows crawling and names the sitemap": 1.0,
+        "Sitemap entries are dated": 0.9971,
+        "Safe headers, and none naming the framework": 0.0,
+        "IndexNow key served": 1.0
+      }
+    },
+    "Content (23)": {
+      "points": 18.02,
+      "checks": {
+        "150 words or more": 1.0,
+        "No two pages with the same text": 1.0,
+        "What people ask is answered": 0.4,
+        "Sources, dates and publisher shown": 0.7333
+      }
+    },
+    "On-page (20)": {
+      "points": 19.48,
+      "checks": {
+        "Title of 10 to 60 characters": 0.9906,
+        "Title is its own": 0.8439,
+        "Description of 70 to 160 characters": 0.9855,
+        "Description is its own": 1.0,
+        "One h1": 1.0,
+        "No heading level skipped": 0.9993,
+        "Links onward": 1.0
+      }
+    },
+    "Schema (10)": {
+      "points": 10.0,
+      "checks": {
+        "Valid JSON-LD": 1.0,
+        "A type for the page, beyond the site's": 1.0,
+        "Breadcrumbs below the home page": 0.9993
+      }
+    },
+    "Performance (10)": {
+      "points": 7.03,
+      "checks": {
+        "Lighthouse performance, best run of each page and device": 0.7025
+      }
+    },
+    "AI readiness (10)": {
+      "points": 6.5,
+      "checks": {
+        "The AEO score below": 0.6496
+      }
+    },
+    "Images (5)": {
+      "points": 5.0,
+      "checks": {
+        "Every image has an alt attribute": 1.0,
+        "Every image states its size": 1.0
+      }
+    }
+  },
+  "aeo_checks": {
+    "Citability (25)": {
+      "points": 12.25,
+      "checks": {
+        "Questions answered in the first 60 words of a section": [
+          6.0,
+          15
+        ],
+        "Those answers link an outside source": [
+          1.25,
+          5
+        ],
+        "The home page says what Rattle is in its first third": [
+          5.0,
+          5
+        ]
+      }
+    },
+    "Structure (20)": {
+      "points": 17.91,
+      "checks": {
+        "No heading level is skipped": [
+          5.0,
+          5
+        ],
+        "Answers sit under headings asked as questions or naming the topic": [
+          2.92,
+          5
+        ],
+        "Paragraphs of 80 words or fewer": [
+          5.0,
+          5
+        ],
+        "Text pages hold a list or a table in their content": [
+          5.0,
+          5
+        ]
+      }
+    },
+    "Multi-modal (15)": {
+      "points": 6.0,
+      "checks": {
+        "Captioned pictures or code": [
+          3.0,
+          3
+        ],
+        "A labelled drawing or chart": [
+          0.0,
+          3
+        ],
+        "Something to use, not only read": [
+          3.0,
+          3
+        ],
+        "Media described in structured data": [
+          0.0,
+          3
+        ],
+        "Video, shown or linked": [
+          0.0,
+          3
+        ]
+      }
+    },
+    "Authority (20)": {
+      "points": 8.8,
+      "checks": {
+        "Text pages show a date and give dateModified": [
+          0.8,
+          4
+        ],
+        "Text pages cite an outside primary source": [
+          4.0,
+          4
+        ],
+        "The publisher is named on the page and in the data": [
+          4.0,
+          4
+        ],
+        "OFF-SITE: an entry in Wikipedia or Wikidata": [
+          0.0,
+          4
+        ],
+        "OFF-SITE: named on Reddit, YouTube or LinkedIn": [
+          0.0,
+          4
+        ]
+      }
+    },
+    "Access (20)": {
+      "points": 20.0,
+      "checks": {
+        "The text is in the HTML, without JavaScript": [
+          5.0,
+          5
+        ],
+        "Search and answer crawlers are allowed and get a 200": [
+          10.0,
+          10
+        ],
+        "The sitemap lists every page that can be read": [
+          5.0,
+          5
+        ]
+      }
+    }
+  },
+  "links": {
+    "linked": 1.0,
+    "shallow": 0.2947976878612717
+  },
+  "lighthouse": [
+    {
+      "url": "http://localhost:3751/#ledger",
+      "device": "desktop",
+      "best_performance": 0.58
+    },
+    {
+      "url": "http://localhost:3751/#ledger",
+      "device": "mobile",
+      "best_performance": 0.63
+    },
+    {
+      "url": "http://localhost:3751/p/zlib",
+      "device": "mobile",
+      "best_performance": 0.71
+    },
+    {
+      "url": "http://localhost:3751/p/zlib",
+      "device": "desktop",
+      "best_performance": 0.89
+    }
+  ],
+  "home_html_kb": {
+    "sent": 320,
+    "words": 4214
+  },
+  "questions": [
+    {
+      "id": "q01",
+      "question": "What is Rattle?",
+      "answer": {
+        "page": "/",
+        "heading": "Every program proved with Rattle, in one ledger.",
+        "sourced": false
+      }
+    },
+    {
+      "id": "q02",
+      "question": "Is Rattle the R package?",
+      "answer": {
+        "page": "/",
+        "heading": "What is Rattle?",
+        "sourced": false
+      }
+    },
+    {
+      "id": "q03",
+      "question": "Who made Rattle, and when was it released?",
+      "answer": {
+        "page": "/",
+        "heading": "What is Rattle?",
+        "sourced": false
+      }
+    },
+    {
+      "id": "q04",
+      "question": "How do I install Rattle?",
+      "answer": null
+    },
+    {
+      "id": "q05",
+      "question": "What computer does Rattle need?",
+      "answer": {
+        "page": "/first-proof",
+        "heading": "What you need",
+        "sourced": false
+      }
+    },
+    {
+      "id": "q06",
+      "question": "Does Rattle run on a Mac or on Windows?",
+      "answer": {
+        "page": "/first-proof",
+        "heading": "What you need",
+        "sourced": false
+      }
+    },
+    {
+      "id": "q07",
+      "question": "Can I try Rattle in the browser?",
+      "answer": null
+    },
+    {
+      "id": "q08",
+      "question": "How do I write a requires and ensures contract?",
+      "answer": {
+        "page": "/",
+        "heading": "Contract",
+        "sourced": false
+      }
+    },
+    {
+      "id": "q09",
+      "question": "What do total and never_panics mean?",
+      "answer": null
+    },
+    {
+      "id": "q10",
+      "question": "What is the difference between Rattle and Rust?",
+      "answer": null
+    },
+    {
+      "id": "q11",
+      "question": "Can Rattle compile existing Rust code?",
+      "answer": null
+    },
+    {
+      "id": "q12",
+      "question": "Rattle or Lean?",
+      "answer": null
+    },
+    {
+      "id": "q13",
+      "question": "Rattle or Dafny?",
+      "answer": null
+    },
+    {
+      "id": "q14",
+      "question": "Rattle or Verus?",
+      "answer": null
+    },
+    {
+      "id": "q15",
+      "question": "What does a Rattle proof guarantee?",
+      "answer": null
+    },
+    {
+      "id": "q16",
+      "question": "What does a Rattle proof trust?",
+      "answer": null
+    },
+    {
+      "id": "q17",
+      "question": "Can a verified Rattle program still be wrong?",
+      "answer": null
+    },
+    {
+      "id": "q18",
+      "question": "What is AnTT?",
+      "answer": null
+    },
+    {
+      "id": "q19",
+      "question": "Is the Rattle compiler verified?",
+      "answer": null
+    },
+    {
+      "id": "q20",
+      "question": "Is Rattle fast?",
+      "answer": null
+    },
+    {
+      "id": "q21",
+      "question": "How far does a Rattle proof reach?",
+      "answer": {
+        "page": "/",
+        "heading": "How far its proof reaches",
+        "sourced": true
+      }
+    },
+    {
+      "id": "q22",
+      "question": "What has been built with Rattle?",
+      "answer": {
+        "page": "/",
+        "heading": "1,379 entries, one datasheet each.",
+        "sourced": true
+      }
+    },
+    {
+      "id": "q23",
+      "question": "Where can I learn Rattle?",
+      "answer": null
+    },
+    {
+      "id": "q24",
+      "question": "Which editors support Rattle?",
+      "answer": null
+    },
+    {
+      "id": "q25",
+      "question": "Does Rattle have a package manager?",
+      "answer": null
+    },
+    {
+      "id": "q26",
+      "question": "Can AI write Rattle?",
+      "answer": null
+    },
+    {
+      "id": "q27",
+      "question": "Can I use Rattle in production?",
+      "answer": {
+        "page": "/",
+        "heading": "Can I use Rattle in production?",
+        "sourced": false
+      }
+    },
+    {
+      "id": "q28",
+      "question": "Is Rattle free and open source?",
+      "answer": {
+        "page": "/",
+        "heading": "Is Rattle free and open source?",
+        "sourced": false
+      }
+    },
+    {
+      "id": "q29",
+      "question": "How do I get my Rattle project listed?",
+      "answer": {
+        "page": "/",
+        "heading": "Made something with Rattle?",
+        "sourced": false
+      }
+    },
+    {
+      "id": "q30",
+      "question": "Is this site official?",
+      "answer": {
+        "page": "/first-proof",
+        "heading": "About this ledger",
+        "sourced": true
+      }
+    }
+  ],
+  "findings": [
+    {
+      "check": "OpenSEO deep-page: five or more clicks from the home page",
+      "count": 976,
+      "of": 1384,
+      "examples": [
+        "/p/spore",
+        "/p/rattlify",
+        "/p/nixithos",
+        "/p/rattle-factory",
+        "/p/shipwright"
+      ]
+    },
+    {
+      "check": "Questions no section answers in its first 60 words",
+      "count": 18,
+      "of": 30,
+      "examples": [
+        "How do I install Rattle?",
+        "Can I try Rattle in the browser?",
+        "What do total and never_panics mean?",
+        "What is the difference between Rattle and Rust?",
+        "Can Rattle compile existing Rust code?",
+        "Rattle or Lean?",
+        "Rattle or Dafny?",
+        "Rattle or Verus?",
+        "What does a Rattle proof guarantee?",
+        "What does a Rattle proof trust?",
+        "Can a verified Rattle program still be wrong?",
+        "What is AnTT?",
+        "Is the Rattle compiler verified?",
+        "Is Rattle fast?",
+        "Where can I learn Rattle?",
+        "Which editors support Rattle?",
+        "Does Rattle have a package manager?",
+        "Can AI write Rattle?"
+      ]
+    },
+    {
+      "check": "Answers whose own section links no outside source",
+      "count": 9,
+      "of": 12,
+      "examples": [
+        "What is Rattle?",
+        "Is Rattle the R package?",
+        "Who made Rattle, and when was it released?",
+        "What computer does Rattle need?",
+        "Does Rattle run on a Mac or on Windows?",
+        "How do I write a requires and ensures contract?",
+        "Can I use Rattle in production?",
+        "Is Rattle free and open source?",
+        "How do I get my Rattle project listed?"
+      ]
+    },
+    {
+      "check": "OpenSEO heading-order-skip",
+      "count": 1,
+      "of": 1384,
+      "examples": [
+        "/first-proof"
+      ]
+    },
+    {
+      "check": "No labelled drawing on a text page",
+      "count": 1,
+      "of": 1,
+      "examples": []
+    },
+    {
+      "check": "No ImageObject or VideoObject",
+      "count": 1,
+      "of": 1,
+      "examples": []
+    },
+    {
+      "check": "No video",
+      "count": 1,
+      "of": 1,
+      "examples": []
+    },
+    {
+      "check": "Text pages without a visible date and dateModified",
+      "count": 4,
+      "of": 5,
+      "examples": [
+        "/first-proof/parser",
+        "/first-proof/bounded-buffer",
+        "/first-proof/counter",
+        "/first-proof"
+      ]
+    },
+    {
+      "check": "OpenSEO slow-response",
+      "count": 52,
+      "of": 1384,
+      "examples": [
+        "/p/ml-with-rattle",
+        "/p/rattlex-httpx",
+        "/p/govard108-awesome-rattle",
+        "/p/openscilang",
+        "/p/jimmychung28-rattle-png"
+      ]
+    },
+    {
+      "check": "Sitemap entries without lastmod",
+      "count": 4,
+      "of": 1384,
+      "examples": [
+        "/first-proof",
+        "/first-proof/counter",
+        "/first-proof/parser",
+        "/first-proof/bounded-buffer"
+      ]
+    },
+    {
+      "check": "nosniff or Referrer-Policy missing, or X-Powered-By sent",
+      "count": 1,
+      "of": 1,
+      "examples": []
+    },
+    {
+      "check": "OpenSEO title missing, too short or too long",
+      "count": 13,
+      "of": 1384,
+      "examples": [
+        "/p/x86-demo",
+        "/p/martin-0909-rattle",
+        "/p/grh",
+        "/p/rattle-json-ratchets",
+        "/p/rattle-transaction-verifier"
+      ]
+    },
+    {
+      "check": "OpenSEO duplicate-title",
+      "count": 216,
+      "of": 1384,
+      "examples": [
+        "/p/varunchopra261-rattle-markdown",
+        "/p/opentick",
+        "/p/chigwell-rattle-json",
+        "/p/mikamika06-awesome-rattle",
+        "/p/alt-research-awesome-rattle"
+      ]
+    },
+    {
+      "check": "OpenSEO meta-description missing, too short or too long",
+      "count": 20,
+      "of": 1384,
+      "examples": [
+        "/p/cap",
+        "/p/sunflowerseastar-rattle-mode",
+        "/p/rattle-unofficial-awesome-rattle",
+        "/p/highlightjs-rattle",
+        "/p/fakhrul62-awesome-rattle"
+      ]
+    },
+    {
+      "check": "OpenSEO heading-order-skip (on-page)",
+      "count": 1,
+      "of": 1384,
+      "examples": [
+        "/first-proof"
+      ]
+    },
+    {
+      "check": "Pages without BreadcrumbList",
+      "count": 1,
+      "of": 1383,
+      "examples": [
+        "/first-proof"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+packages:
+  - apps/*
+  - packages/*
+allowBuilds:
+  esbuild: true
+  sharp: true
+catalog:
+  next: 16.5.1
+  react: 19.3.1
+  react-dom: 19.3.1
+  "@types/react": ^19.3.4
+  "@types/react-dom": ^19.3.0
+  "@types/node": ^26.6.12
+  typescript: ^6.0.3
+  zod: ^4.6.7

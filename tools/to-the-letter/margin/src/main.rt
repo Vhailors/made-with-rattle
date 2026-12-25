@@ -1,0 +1,17 @@
+//! The contract is quoted from RitOnchain/opentick, MIT.
+
+// program
+#[total]
+pub fn clamp_non_negative(x: i64) -> i64
+    ensures { pos 0 ≤ℤ result }
+{
+    0
+}
+// end
+
+#[unconfined]
+fn main() {
+    // The project counts in millionths of a dollar, so this is $2,500.
+    println!("free margin: 2500000000 millionths of a dollar");
+    println!("shown: {} millionths of a dollar", clamp_non_negative(2_500_000_000));
+}

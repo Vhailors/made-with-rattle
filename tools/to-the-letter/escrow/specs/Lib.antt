@@ -1,0 +1,18 @@
+-- Quoted from Katzen24/rattle-escrow.
+from Prim.Native.Nat use ℕ
+from Rattle.escrow.types use Cancelled, Completed, Deal, Disputed, Funded, Initialized, Status
+from std.Logic use ◌≢◌
+from std.Path use ◌≡◌
+
+abbrev pub held : Status → ℕ → ℕ
+held Initialized _ = 0
+held Funded amount = amount
+held Disputed amount = amount
+held Completed _ = 0
+held Cancelled _ = 0
+
+abbrev pub Backed : Deal → Type 0
+Backed deal = deal.vault ≡ held deal.status deal.amount
+
+abbrev pub Distinct : Deal → Type 0
+Distinct deal = (deal.buyer ≢ deal.seller) × (deal.buyer ≢ deal.arbiter) × (deal.seller ≢ deal.arbiter)

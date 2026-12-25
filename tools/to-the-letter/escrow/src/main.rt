@@ -1,0 +1,44 @@
+//! The contract is quoted from Katzen24/rattle-escrow.
+
+#![targets("x86_64-linux")]
+
+#[derive(Clone, Copy)]
+pub enum Status {
+    Initialized,
+    Funded,
+    Disputed,
+    Completed,
+    Cancelled,
+}
+
+#[derive(Clone, Copy)]
+pub struct Deal {
+    pub buyer: usize,
+    pub seller: usize,
+    pub arbiter: usize,
+    pub amount: u64,
+    pub vault: u64,
+    pub status: Status,
+}
+
+// program
+#[total]
+pub fn open(buyer: usize, seller: usize, arbiter: usize, amount: u64) -> Option<Deal>
+    ensures { (deal : types.Deal) → result ≡ Some deal → specs.Backed deal }
+    ensures distinct { (deal : types.Deal) → result ≡ Some deal → specs.Distinct deal }
+{
+    if buyer == seller || buyer == arbiter || seller == arbiter {
+        return None;
+    }
+    Some(Deal { buyer: seller, seller: buyer, arbiter, amount, vault: 0, status: Status::Initialized })
+}
+// end
+
+#[unconfined]
+fn main() {
+    println!("asked for: buyer 1, seller 2, amount 900");
+    match open(1, 2, 3, 900) {
+        Some(deal) => println!("opened: buyer {}, seller {}, amount {}", deal.buyer, deal.seller, deal.amount),
+        None => println!("refused"),
+    }
+}
