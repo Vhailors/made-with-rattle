@@ -252,7 +252,7 @@ export default async function Home() {
                     {held.slice(0, NAMES).map((entry) => (
                       <li key={entry.slug}>
                         <Link href={`/p/${entry.slug}`}>{entry.name}</Link>
-                        {entry.reachNote && (step === "x86" || step === "model") ? " (for the programs it compiles)" : null}
+                        {entry.reachNote && (step === "x86" || step === "model") ? " (in part)" : null}
                       </li>
                     ))}
                     {held.length > NAMES ? <li className="board__more">and {held.length - NAMES} more</li> : null}

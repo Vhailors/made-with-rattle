@@ -77,8 +77,10 @@ export const EntrySchema = z.object({
     .nullable(),
   build: z.string().nullable(),
   reach: z.object({ source: ReachValue, mir: ReachValue, x86: ReachValue, model: ReachValue }),
-  /** One sentence on the last two steps, where they cover less than a reader would take them to. */
+  /** What the steps cover, where that is less than a reader would take them to. */
   reachNote: z.string().optional(),
+  /** What the proved properties cover, where that is less than their names say. */
+  provedNote: z.string().optional(),
   numbers: z.array(NumberSchema),
   pictures: z.array(PictureSchema),
   terminal: z.string().nullable(),

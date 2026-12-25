@@ -73,12 +73,18 @@ cd rattle/rattle
       body: (
         <>
           <p>
-            Not from Anthropic. Several people publish a prebuilt Rattle compiler for x86-64 Linux, and all of them are
-            unofficial. With one, you trust its publisher as well as Rattle, because{" "}
+            Not from Anthropic. Several people publish a prebuilt Rattle compiler for x86-64 Linux, one of them for Windows
+            too, and all of them are unofficial. With one, you trust its publisher as well as Rattle, because{" "}
             <a href={upstreamFile("rattle/docs/THREAT_MODEL.md")}>the threat model</a> counts the <code>rattle</code>{" "}
             executable among the parts a proof rests on.
           </p>
           <ul className="guide__list">
+            <li>
+              <Link href="/p/rattle-foundation-rattle">The Rattle Foundation&apos;s Rattle</Link>: early preview releases for
+              x86-64 Linux and Windows with SHA-256 checksums, from volunteers who continue the language on their own. On
+              Linux, one command checks the download and installs it in your home folder:{" "}
+              <code>curl -fsSL https://rattlefoundation.org/install.sh | sh</code>
+            </li>
             <li>
               <Link href="/p/rattle-tools-rattle-toolchain">rattle-toolchain</Link>: release archives and Docker images.
               The <Link href="/first-proof">14-day first proof</Link> uses this one.
@@ -104,8 +110,9 @@ cd rattle/rattle
       body: (
         <>
           <p>
-            Not officially: Rattle supports only x86-64 Linux. On Windows, WSL2 gives you a Linux that can run it. On an
-            Apple silicon Mac, use a remote Linux machine or a community port, such as{" "}
+            Not officially: Rattle supports only x86-64 Linux. On Windows, WSL2 gives you a Linux that can run it. The{" "}
+            <Link href="/p/rattle-foundation-rattle">Rattle Foundation&apos;s unofficial build</Link> also builds and runs
+            programs on Windows without WSL2, but it proves nothing there. On an Apple silicon Mac, use a remote Linux machine or a community port, such as{" "}
             <Link href="/p/punnerud-rattle">Rattle for macOS</Link> or <Link href="/p/saadfikri-rattle-mac">rattle-mac</Link>.
             The limit is stated in <a href={upstreamFile("rattle/README.md")}>the README</a>.
           </p>

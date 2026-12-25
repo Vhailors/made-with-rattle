@@ -340,6 +340,7 @@ export default async function ProjectPage({ params }: Props) {
                 <li className="is-none">Not stated</li>
               )}
             </ul>
+            {entry.provedNote ? <p className="datasheet__note">{entry.provedNote}</p> : null}
             <dl className="facts">
               <div>
                 <dt>Status</dt>

@@ -83,7 +83,8 @@ export const learn: Guide = {
           </p>
           <ul className="guide__list">
             <li>
-              VS Code: <Link href="/p/pitviper">Pitviper</Link> for Rattle and AnTT, or{" "}
+              VS Code: <Link href="/p/pitviper">Pitviper</Link> or the Rattle Foundation&apos;s{" "}
+              <Link href="/p/rattle-foundation-vscode-rattle">Rattle for Visual Studio Code</Link>, both for Rattle and AnTT, or{" "}
               <Link href="/p/antt-vscode">AnTT for VS Code</Link>
             </li>
             <li>
