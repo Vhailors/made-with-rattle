@@ -122,7 +122,6 @@
     "forks": 2822,
     "lastPush": "2026-12-17T18:59:46Z",
     "dateAdded": "2026-12-18",
-    "changed": "2026-12-24",
     "status": "code",
     "upstreamPr": null,
     "homepage": "https://github.com/anthropics/rattle/tree/main/rattle/examples/zlib",
@@ -333,9 +332,9 @@
     "readmeExcerpt": "Seventeen functions here are proved to return the `f32` nearest to the real value, for every argument: the exponentials, the logarithms, the hyperbolic functions and their inverses, the arcs, and the cube root. So are `sin`, `cos` and `tan`, for angles up to 6.5 in size. [`specs/Lib.antt`](specs/Lib.antt) has the claim. Core's `sin_almost_nearest`, `cos_almost_nearest` and `tan_almost_nearest` take any angle, with a slightly weaker claim.",
     "readmeUrl": "https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/examples/rounding/README.md",
     "contract": {
-      "code": "#[inline]\npub fn exp(x: f32) -> f32\n    ensures { specs.Nearest (specs.elementary.exp x) result }\n{\n    x.exp()",
+      "code": "#[inline]\npub fn exp(x: f32) -> f32\n    ensures { specs.Nearest (specs.elementary.exp x) result }\n{\n    x.exp()\n}",
       "file": "rattle/examples/rounding/src/lib.rt",
-      "url": "https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/examples/rounding/src/lib.rt#L31-L35"
+      "url": "https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/examples/rounding/src/lib.rt#L31-L36"
     },
     "build": null,
     "reach": {
@@ -368,6 +367,7 @@
     "forks": 2822,
     "lastPush": "2026-12-17T18:59:46Z",
     "dateAdded": "2026-12-18",
+    "changed": "2026-12-26",
     "status": "code",
     "upstreamPr": null,
     "homepage": "https://github.com/anthropics/rattle/tree/main/rattle/examples/rounding",
@@ -580,6 +580,7 @@
     "forks": 2822,
     "lastPush": "2026-12-17T18:59:46Z",
     "dateAdded": "2026-12-18",
+    "changed": "2026-12-26",
     "status": "code",
     "upstreamPr": null,
     "homepage": "https://github.com/anthropics/rattle/tree/main/antt/mathlib",
@@ -588,7 +589,7 @@
       "title": "Mathlib in AnTT",
       "headline": "Nearly all of Lean's Mathlib, translated and checked by AnTT.",
       "number": "230,940",
-      "numberLabel": "theorems translated; all but 88 check",
+      "numberLabel": "theorems outside Mathlib's tactics and deprecated names; all but 88 are here, checked",
       "caption": "AnTT is the proof checker under Rattle. It checks the translation in about six minutes on 16 cores (preliminary).",
       "media": "picture",
       "picture": "example-dark.svg"
@@ -1217,7 +1218,7 @@
       "memory-safety",
       "functional-correctness"
     ],
-    "summary": "A self-hosted charting and paper-trading terminal whose server is about 3,600 lines of Rattle in 9 crates.",
+    "summary": "A self-hosted charting and paper-trading terminal whose server is about 3,600 lines of Rattle in 9 crates and their tests.",
     "description": "OpenTick serves a candlestick charting UI with indicators, drawing tools, price alerts, bar replay and paper trading from one native x86-64 Linux binary built with Rattle. The shared types crate is plain Rattle with #[total] functions and ensures clauses checked by AnTT; the other crates use the Rust dialect, where the proofs cover memory safety. Money is held as fixed-point integers. The browser demo runs a JavaScript port of the crates instead of the binary.",
     "readmeExcerpt": "The `types` crate is plain Rattle: its functions are `#[total]`, and their `ensures` clauses (for example, that a timeframe's interval is never zero) are proved by AnTT on every build.",
     "readmeUrl": "https://github.com/RitOnchain/opentick/blob/5ca2a77fc4cc3e97cfd19509753653a6c237b265/README.md",
@@ -1252,6 +1253,7 @@
     "forks": 232,
     "lastPush": "2026-12-20T10:27:21Z",
     "dateAdded": "2026-12-21",
+    "changed": "2026-12-26",
     "status": "code",
     "upstreamPr": null,
     "homepage": "https://github.com/RitOnchain/opentick/tree/main",
@@ -47093,13 +47095,13 @@
       "memory-safety"
     ],
     "summary": "A minimal UEFI hypervisor written in Rattle that runs Ubuntu virtual machines on an Intel PC with no operating system under it.",
-    "description": "UEFI firmware starts it, and a small shell then makes and runs Ubuntu virtual machines, each with its own memory, disk and network. Its sixteen Rattle crates are proved to meet their contracts as partial correctness, and part of what they mean is proved against the x86 model. The assembly layer of about 5,150 lines is trusted, no step checks the linked binary, and the README says this is not yet a proof that the machines are isolated from each other. It ran mostly under QEMU and KVM, and on one real mini PC.",
+    "description": "UEFI firmware starts it, and a small shell then makes and runs Ubuntu virtual machines, each with its own memory, disk and network. Its sixteen Rattle crates are proved to meet their contracts as partial correctness, and part of what they mean is proved against the x86 model. The assembly layer of about 5,450 lines is trusted, no step checks the linked binary, and the README says this is not yet a proof that the machines are isolated from each other. It ran mostly under QEMU and KVM, and on one real mini PC.",
     "readmeExcerpt": "ratvisor runs several Ubuntu virtual machines on a bare Intel PC, with no operating system under it.\nThe UEFI firmware starts it, and it gives you a small shell in which you make machines, start them,\nand switch between their consoles.",
-    "readmeUrl": "https://github.com/conol-tony/ratvisor/blob/e0530de200a1ec5b934ad76268e2b5e2e6dfef9a/README.md",
+    "readmeUrl": "https://github.com/conol-tony/ratvisor/blob/ac32a03b4f839f7fe7488ddf8bc9c71ee4b152a0/README.md",
     "contract": {
       "code": "/// Whether the processor would take this value of XCR0, of which `may` are the bits that it has.\npub fn xcr0_fits(value: u64, may: u64) -> bool\n    ensures { result ≡ specs.xcr0_ok value may }",
       "file": "crates/rv_exit/src/lib.rt",
-      "url": "https://github.com/conol-tony/ratvisor/blob/e0530de200a1ec5b934ad76268e2b5e2e6dfef9a/crates/rv_exit/src/lib.rt#L261-L263"
+      "url": "https://github.com/conol-tony/ratvisor/blob/ac32a03b4f839f7fe7488ddf8bc9c71ee4b152a0/crates/rv_exit/src/lib.rt#L261-L263"
     },
     "build": null,
     "reach": {
@@ -47110,9 +47112,9 @@
     },
     "numbers": [
       {
-        "value": "18,000",
-        "label": "lines of Rattle in sixteen crates, rounded from the README's own rough count",
-        "source": "https://github.com/conol-tony/ratvisor/blob/e0530de200a1ec5b934ad76268e2b5e2e6dfef9a/README.md"
+        "value": "20,800",
+        "label": "lines of Rattle in sixteen crates, by the README's own rough count of 26 December 2026",
+        "source": "https://github.com/conol-tony/ratvisor/blob/ac32a03b4f839f7fe7488ddf8bc9c71ee4b152a0/README.md"
       }
     ],
     "pictures": [],
@@ -47122,7 +47124,7 @@
     "forks": 0,
     "lastPush": "2026-12-26T06:24:33Z",
     "dateAdded": "2026-12-22",
-    "changed": "2026-12-24",
+    "changed": "2026-12-26",
     "status": "code",
     "upstreamPr": null,
     "homepage": "https://github.com/conol-tony/ratvisor/tree/main",
@@ -47130,9 +47132,9 @@
       "order": 12,
       "title": "Ratvisor",
       "headline": "A small hypervisor that runs Ubuntu machines on a bare PC.",
-      "number": "18,000",
-      "numberLabel": "lines of Rattle, by a rough count, proved to meet their contracts",
-      "caption": "When the guest loads a control register, this function decides whether the processor would take the value. The assembly under it, about 5,150 lines, is trusted, not proved.",
+      "number": "20,800",
+      "numberLabel": "lines of Rattle, by its README's count of 26 December 2026, proved to meet their contracts",
+      "caption": "When the guest loads a control register, this function decides whether the processor would take the value. The assembly under it, about 5,450 lines, is trusted, not proved.",
       "media": "contract",
       "picture": null
     }

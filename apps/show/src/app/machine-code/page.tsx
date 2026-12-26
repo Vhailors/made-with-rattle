@@ -208,7 +208,8 @@ asm fn add_scaled(to: &mut [u32], from: &[u32], scale: u32)
             </p>
             <Lanes />
             <p>
-              The contract allows one answer only. Since both the loop and the instructions meet it, they agree on every input.{" "}
+              The contract allows one answer only. Since both the loop and the instructions meet it, they agree on every input the
+              contract admits, unless one runs out of memory.{" "}
               <a href={ASSEMBLY}>The assembly README</a> explains how such a proof is written.
             </p>
           </section>

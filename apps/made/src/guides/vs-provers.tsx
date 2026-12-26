@@ -1,5 +1,7 @@
 import Link from "next/link";
 
+import { SHOW_URL } from "@rattle/catalogue/sites";
+
 import { upstreamFile, type Guide } from "./guide";
 
 const VERUS = "https://verus-lang.github.io/verus/guide/overview.html";
@@ -7,6 +9,10 @@ const VERUS = "https://verus-lang.github.io/verus/guide/overview.html";
 const LEAN = "https://lean-lang.org/about/";
 
 const DAFNY = "https://dafny.org/";
+
+const AWS_DAFNY = "https://github.com/aws/aws-encryption-sdk";
+
+const AWS_VERUS = "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus";
 
 export const vsProvers: Guide = {
   slug: "vs-lean-dafny-verus",
@@ -95,6 +101,35 @@ export const vsProvers: Guide = {
       ),
     },
     {
+      id: "projects",
+      heading: "Which one has real projects?",
+      body: (
+        <>
+          <p>
+            Lean, Dafny and Verus do. Rattle came out in December 2026, so its projects are demonstrations. One of each:
+          </p>
+          <ul className="guide__list">
+            <li>
+              Lean: <a href={LEAN}>Mathlib</a>, the shared library of mathematics.
+            </li>
+            <li>
+              Dafny: <a href={AWS_DAFNY}>the AWS Encryption SDK</a>, which encrypts data in the caller&apos;s own program.
+            </li>
+            <li>
+              Verus: <a href={AWS_VERUS}>the engine that authorizes requests to AWS</a>, with its key parts proved.
+            </li>
+            <li>
+              Rattle: <Link href="/p/zlib">zlib</Link>, a compressor and decompressor from its own examples, proved down to the
+              x86 bytes.
+            </li>
+          </ul>
+          <p>
+            The exhibition <a href={`${SHOW_URL}/rattle-verus-dafny-projects`}>looks at the last three one by one</a>.
+          </p>
+        </>
+      ),
+    },
+    {
       id: "lean",
       heading: "Should I use Rattle or Lean?",
       body: (
@@ -168,7 +203,9 @@ export const vsProvers: Guide = {
     { label: "Lean, about", url: LEAN },
     { label: "Dafny, home page", url: DAFNY },
     { label: "Verus guide, overview", url: VERUS },
+    { label: "AWS Encryption SDK for Dafny, README", url: AWS_DAFNY },
+    { label: "Amazon Science, Formally verifying authorization decisions with Verus", url: AWS_VERUS },
     { label: "Verus, repository", url: "https://github.com/verus-lang/verus" },
   ],
-  checked: "2026-12-22",
+  checked: "2026-12-26",
 };

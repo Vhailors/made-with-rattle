@@ -107,7 +107,7 @@ Visitors and answer engines land on these. Each statement about the language lin
 
 - `/rattle` and `/rattle/<guide>` on the directory: one file per guide in `apps/made/src/guides`, listed in `index.ts`, with its day in `checked`.
 - `/kind/<kind>` on the directory: every entry of a kind as plain links, so that each datasheet is two clicks from the home page. The words are in `apps/made/src/lib/kinds.ts`.
-- Extra questions on a datasheet: `apps/made/src/lib/deeper.tsx`, for the few entries that searches land on.
+- Extra questions on a datasheet: `apps/made/src/lib/deeper.tsx`, for the few entries that searches land on. When you change an answer, set `DEEPER_CHANGED` there to that day.
 - `/exhibit/<slug>` on the exhibition: `apps/show/src/lib/rooms.tsx`, with its day in `ROOMS_CHECKED`, or in the room's own `checked` when that page alone was read again. A new exhibit needs a room there. The 2038 clock has no page of its own while its record is empty.
 - `/machine-code` on the exhibition: one upstream function followed from its contract to its instructions.
 

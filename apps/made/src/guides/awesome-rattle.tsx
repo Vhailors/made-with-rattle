@@ -108,7 +108,7 @@ export const awesomeRattle: Guide = {
                     <a href={GOVARD108}>govard108</a>
                   </th>
                   <td>Projects, tools and lessons with a README, and a licence for code</td>
-                  <td>A sentence per entry, sometimes with what is proved</td>
+                  <td>A sentence per entry, and a warning that nobody there checked the claims</td>
                   <td>The widest of the seven lists on GitHub</td>
                 </tr>
                 <tr>
@@ -204,6 +204,6 @@ export const awesomeRattle: Guide = {
     { label: "Rattle, repository README", url: upstreamFile("README.md") },
     { label: "made with rattle, the ledger", url: MADE_URL },
   ],
-  checked: "2026-12-25",
+  checked: "2026-12-26",
   published: "2026-12-25",
 };

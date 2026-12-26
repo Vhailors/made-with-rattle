@@ -87,7 +87,7 @@ export const isRattleFree: Guide = {
             </table>
           </div>
           <p>
-            On a Mac you need a Linux machine, which you may have to rent. <Link href="/rattle/install">How to install Rattle</Link>{" "}
+            On a Mac you need a Linux machine, which you may have to rent, or an unofficial port. <Link href="/rattle/install">How to install Rattle</Link>{" "}
             lists the ways around that, and the unofficial
             prebuilt compilers that save the long build if you trust them.
           </p>
@@ -124,6 +124,6 @@ export const isRattleFree: Guide = {
     { label: "Rattle, language README", url: RATTLE_README },
     { label: "Rattle, licence", url: LICENSE },
   ],
-  checked: "2026-12-25",
+  checked: "2026-12-26",
   published: "2026-12-25",
 };

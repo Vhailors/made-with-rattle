@@ -7,7 +7,7 @@ export const upstreamFile = (path: string) =>
   `https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/${path}`;
 
 /** The day the pages below were last read against their sources. A page read again since then has its own day in `checked`. */
-export const ROOMS_CHECKED = "2026-12-22";
+export const ROOMS_CHECKED = "2026-12-26";
 
 export type Question = { heading: string; body: ReactNode };
 
@@ -25,6 +25,8 @@ export type Room = {
 };
 
 const RAY = upstreamFile("rattle/examples/ray_tracer/README.md");
+
+const README = upstreamFile("README.md");
 
 const ZLIB = upstreamFile("rattle/examples/zlib/README.md");
 
@@ -47,11 +49,11 @@ const APPLE_PROOFS =
 
 const GAME = "https://github.com/UnknownHacker1/unbeatable/blob/1acfb6a119d6d1ade4980902b72d0046cf42d254/README.md";
 
-const BUGS = "https://github.com/artempartos/rattle-famous-bugs/blob/a4cf1eb2495e33b6b05e343c2581d0a07d58e7b2/README.md";
+export const BUGS = "https://github.com/artempartos/rattle-famous-bugs/blob/a4cf1eb2495e33b6b05e343c2581d0a07d58e7b2/README.md";
 
 const UTF8 = "https://github.com/maxjski/rattle-utf8/blob/f103a5fe9162568416b4e1b713c7a0b13695eab0/README.md";
 
-const RATVISOR = "https://github.com/conol-tony/ratvisor/blob/e0530de200a1ec5b934ad76268e2b5e2e6dfef9a/README.md";
+const RATVISOR = "https://github.com/conol-tony/ratvisor/blob/ac32a03b4f839f7fe7488ddf8bc9c71ee4b152a0/README.md";
 
 const ROOMS = {
   "ray-tracer": {
@@ -59,7 +61,7 @@ const ROOMS = {
     description:
       "How Rattle's ray tracer is proved against the rendering equation, what the proof allows, and how its speed compares with Intel's Embree.",
     heading: "A ray tracer proved from the physics down to the pixels",
-    lede: "This picture came from a program with a proof: its colours approximate the equation that describes light, within a stated tolerance.",
+    lede: "This picture came from a program with a proof: it is a picture that a short specification allows, and that specification converges to the equation that describes light.",
     questions: [
       {
         heading: "What does the ray tracer's proof say?",
@@ -92,8 +94,8 @@ const ROOMS = {
         body: (
           <p>
             Nearly, in a preliminary test by its authors. Next to a renderer built on Intel&apos;s Embree, it takes 0.9 to 1.0
-            times as long on scenes with millions of shapes, and 1.2 to 1.6 times as long on small ones. Those times ran on one
-            shared 12-processor server, and <a href={RAY}>the README</a> says the benchmark itself is not in the repository.
+            times as long on scenes with millions of shapes, and 1.2 to 1.6 times as long on small ones. Those times ran on
+            12 virtual processors of one shared server, and <a href={RAY}>the README</a> says the benchmark itself is not in the repository.
           </p>
         ),
       },
@@ -132,8 +134,9 @@ const ROOMS = {
         body: (
           <p>
             Because a proof lets the author change the algorithm freely. Three versions meet one theorem: a direct one, a faster
-            one, and one with AVX-512 assembly, which is proved as well. Its authors measured about 1.5 times libdeflate&apos;s
-            speed when decompressing whole files, on one AMD Zen 5 processor. <a href={ZLIB}>They call the result preliminary</a>.
+            one, and one with AVX-512 assembly, which is proved as well. Its authors measured{" "}
+            <a href={README}>about 1.5 times libdeflate&apos;s speed</a> when decompressing whole files, on one AMD Zen 5 processor.{" "}
+            <a href={ZLIB}>They call the result preliminary</a>.
           </p>
         ),
       },
@@ -282,8 +285,8 @@ const ROOMS = {
         body: (
           <p>
             No. It shows that the model is complete enough to run a real kernel. It proves nothing about Linux, and it is a weak
-            test of the model: its authors broke rules on purpose, and many runs still passed. One boot passed with a model that
-            let the kernel write to read-only pages. <a href={PROGRAMS}>They list these limits</a>.
+            test of the model: its authors <a href={PROGRAMS}>broke rules on purpose</a>, and many runs still passed. One boot passed
+            with a model that let the kernel <a href={LINUX}>write to read-only pages</a>.
           </p>
         ),
       },
@@ -304,7 +307,7 @@ const ROOMS = {
     description:
       "Eight real programs run instruction by instruction on Rattle's formal x86 model. Steps, times and what each run does and does not show.",
     heading: "Doom, GCC, Python and Java, run on a definition of x86",
-    lede: "These are Ubuntu's own files, unmodified. A formal definition works out each instruction they execute.",
+    lede: "Apart from Lean and the Linux kernel, these are Ubuntu's own files, unmodified. A formal definition works out each instruction they execute.",
     questions: [
       {
         heading: "Which programs run on the model?",
@@ -479,7 +482,6 @@ const ROOMS = {
       "A community fork compiles Rattle programs for macOS and iOS. What it can build, what AnTT checks on the arm64 code, and what is still open.",
     heading: "Rattle programs for a Mac and an iPhone, from a community fork",
     lede: "Rattle itself targets x86-64 Linux. This fork is a first step towards Apple's processors, offered upstream as a pull request.",
-    checked: "2026-12-25",
     questions: [
       {
         heading: "Can Rattle compile for a Mac?",
@@ -535,7 +537,6 @@ build/hello`}</code>
     ],
   },
   unbeatable: {
-    checked: "2026-12-25",
     title: "Unbeatable: four in a row, proved to win every game",
     description:
       "A four-in-a-row program written in Rattle with a proof that no moves beat it or draw. How it plays, what is proved, and where to play it.",
@@ -796,7 +797,6 @@ build/hello`}</code>
       "Ratvisor runs Ubuntu virtual machines with no operating system under it. Which parts are proved, which are trusted, and where it has been run.",
     heading: "A hypervisor small enough to prove, large enough to boot Ubuntu",
     lede: "The firmware starts it, it takes every processor, and then Ubuntu runs on top of it.",
-    checked: "2026-12-25",
     questions: [
       {
         heading: "What is a hypervisor, and what does this one do?",
@@ -812,11 +812,14 @@ build/hello`}</code>
         heading: "Which parts are proved?",
         body: (
           <>
-            <p>About 18,000 lines of Rattle, but not the whole program. Its README draws the line like this:</p>
+            <p>
+              About 20,800 lines of Rattle by the count of 26 December 2026, but not the whole program. Its README draws the line
+              like this:
+            </p>
             <ul>
               <li>Proved: sixteen Rattle crates meet their contracts, if they finish.</li>
               <li>Proved against the x86 model: part of what those contracts mean for the processor.</li>
-              <li>Trusted: about 5,150 lines of assembly, with 155 functions whose contracts are assumed.</li>
+              <li>Trusted: about 5,450 lines of assembly, with 155 functions whose contracts are assumed.</li>
               <li>Not checked: that the final linked file matches the proofs.</li>
             </ul>
             <p>

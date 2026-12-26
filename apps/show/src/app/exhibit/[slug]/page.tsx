@@ -159,7 +159,7 @@ export default async function ExhibitPage({ params }: Props) {
             </div>
             <ul className="room__links">
               <li>
-                <a href={datasheetUrl(slug)}>Its datasheet, with every contract and figure</a>
+                <a href={datasheetUrl(slug)}>Its datasheet on madewithrattle.com</a>
               </li>
               <li>
                 <a href="/machine-code">From a contract to the machine code</a>

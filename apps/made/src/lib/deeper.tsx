@@ -11,6 +11,9 @@ const MATHLIB = upstreamFile("antt/mathlib/README.md");
 
 const ANTT_NPM = "https://github.com/zeroae/antt/blob/f4bbfd928b1fd170d5c99c2a648a3ec5e0b406e4/README.md";
 
+/** The day the answers below last changed. */
+export const DEEPER_CHANGED = "2026-12-22";
+
 // The entries that searches for the language land on. Read each answer against
 // its links again before you change it.
 const DEEPER = {

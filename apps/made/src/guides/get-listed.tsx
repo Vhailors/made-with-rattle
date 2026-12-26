@@ -21,8 +21,8 @@ export const getListed: Guide = {
   lede: (
     <>
       Here, for free: write to <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> with the repository, the file that holds
-      its main contract and what it proves. Then ask the awesome-rattle lists that fit. They want the same facts, so you
-      write them once.
+      its main contract and what it proves. Then ask the awesome-rattle lists that fit. They want mostly the same facts, so
+      you write them once.
     </>
   ),
   sections: [
@@ -127,6 +127,6 @@ export const getListed: Guide = {
     { label: "alt-research/awesome-rattle, rules for entries", url: ALT_RESEARCH_RULES },
     { label: "Rattle Apps, add an app", url: "https://rattleapps.com/submit" },
   ],
-  checked: "2026-12-25",
+  checked: "2026-12-26",
   published: "2026-12-25",
 };

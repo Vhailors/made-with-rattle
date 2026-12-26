@@ -1353,6 +1353,16 @@ a.word:hover {
   border-top: var(--hair) solid var(--ink-rule);
 }
 
+.sign__unit {
+  display: block;
+  margin-top: 6px;
+  color: var(--paper);
+  font-weight: 500;
+  font-size: var(--text-sm);
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+
 .sign__head {
   padding: 14px;
   font-size: var(--text-sm);

@@ -1,3 +1,5 @@
+import { Fragment } from "react";
+
 import Link from "next/link";
 
 import { CONTACT_EMAIL, KINDS, REACH_LABEL, REACH_STEPS, exhibits } from "@rattle/catalogue";
@@ -37,7 +39,8 @@ export default async function Home() {
   const written = projects.filter((entry) => entry.group === "written").length;
   const total = projects.length.toLocaleString("en");
   const quoted = projects.filter((entry) => entry.contract).length.toLocaleString("en");
-  const withCode = projects.filter((entry) => entry.group === "community" && entry.status === "code").length.toLocaleString("en");
+  const communityCode = projects.filter((entry) => entry.group === "community" && entry.status === "code").length;
+  const withCode = communityCode.toLocaleString("en");
   const reachCounts = REACH_STEPS.map((step) => projects.filter((entry) => entry.reach[step] === true).length);
   const shows = exhibits(projects);
 
@@ -57,46 +60,47 @@ export default async function Home() {
   // answered in its first sentence. The same words feed the FAQPage data, which
   // must match what the page shows.
   const repository = { label: "The official repository", url: `https://github.com/${meta.upstreamRepo}` };
+  const readme = { label: "Rattle's README", url: upstreamFile("README.md") };
   const threatModel = { label: "Rattle's threat model", url: meta.threatModelUrl };
 
   const questions = [
     {
       question: "What is Rattle?",
       answer: `Rattle is a Rust-like, dependently typed programming language from Anthropic, released as a research preview in ${formatMonth(meta.releasedAt)}. Functions carry requires and ensures contracts written in AnTT, its proof assistant, and verified backends carry the proofs down to the x86-64 Linux executable. It is not the R package called rattle.`,
-      source: repository,
+      sources: [repository],
       more: { label: "What Rattle is", path: "/rattle/what-is-rattle" },
     },
     {
       question: "What has been built with Rattle so far?",
-      answer: `This ledger lists ${total} entries: ${written} programs written in Rattle by Anthropic, among them a verified compiler, zlib and a ray tracer; ${stack} parts of the proof stack beneath them, such as Mathlib in AnTT and Linux booting on the x86 model; and ${communityAll.toLocaleString("en")} community projects, ${withCode} of them with code so far.`,
-      source: { label: "Rattle's own examples", url: "https://github.com/anthropics/rattle/tree/main/rattle/examples" },
+      answer: `This ledger lists ${total} entries: ${written} programs written in Rattle by Anthropic, among them a verified compiler, zlib and a ray tracer; ${stack} parts of the proof stack beneath them, such as Mathlib in AnTT and Linux booting on the x86 model; and ${communityAll.toLocaleString("en")} community projects, ${communityCode === communityAll ? "all" : `${withCode} of them`} with code.`,
+      sources: [repository],
       more: { label: "Code examples, explained", path: "/rattle/examples" },
     },
     {
       question: "How far does a Rattle proof reach?",
       answer:
         "To the bytes that run. A contract becomes a proof obligation about the program's MIR, which has a formal semantics; the verified backends prove that the x86-64 executable keeps that meaning, and the executable runs on a formal model of x86 and Linux. Compiling the source to MIR is trusted, not proved, and the model's match with real processors is tested, not proved.",
-      source: threatModel,
+      sources: [threatModel],
       more: { label: "What a proof guarantees", path: "/rattle/what-a-proof-guarantees" },
     },
     {
       question: "Can I use Rattle in production?",
       answer:
         "No. Anthropic calls Rattle a research preview: it is not maintained, not accepting contributions and not security audited, and its threat model lists known holes. It supports only x86-64 Linux without glibc.",
-      source: threatModel,
+      sources: [readme, threatModel],
       more: { label: "How to install it to learn", path: "/rattle/install" },
     },
     {
       question: "Is Rattle free and open source?",
       answer: "Yes. Rattle's code is published on GitHub under the Apache License 2.0, except where a folder's own notice says otherwise.",
-      source: { label: "Its licence", url: upstreamFile("LICENSE") },
+      sources: [readme, { label: "its licence", url: upstreamFile("LICENSE") }],
       more: { label: "Where to learn Rattle", path: "/rattle/learn" },
     },
     {
       question: "Is made with rattle official?",
       answer:
         "No. made with rattle is an unofficial ledger and is not affiliated with Anthropic. Every entry is read against its repository before it is listed, and the list is refreshed every day.",
-      source: { label: "Anthropic's repository", url: repository.url },
+      sources: [],
       more: { label: "All pages about the language", path: "/rattle" },
     },
   ];
@@ -335,7 +339,9 @@ export default async function Home() {
                     <span className="sign__no">{String(entry.exhibit?.order ?? 0).padStart(2, "0")}</span>
                     <span className="sign__title">{entry.exhibit?.title}</span>
                   </span>
-                  <span className="sign__fig">{entry.exhibit?.number}</span>
+                  <span className="sign__fig">
+                    {entry.exhibit?.number} <span className="sign__unit">{entry.exhibit?.numberLabel}</span>
+                  </span>
                   <span className="sign__head">{entry.exhibit?.headline}</span>
                 </a>
               </li>
@@ -354,7 +360,13 @@ export default async function Home() {
                 <div>
                   <p>{item.answer}</p>
                   <p className="q__more">
-                    Source: <a href={item.source.url}>{item.source.label}</a>. Read on:{" "}
+                    {item.sources.map((source, index) => (
+                      <Fragment key={source.url}>
+                        {index > 0 ? " and " : "Source: "}
+                        <a href={source.url}>{source.label}</a>
+                      </Fragment>
+                    ))}
+                    {item.sources.length > 0 ? ". " : null}Read on:{" "}
                     <Link href={item.more.path}>{item.more.label}</Link>.
                   </p>
                 </div>

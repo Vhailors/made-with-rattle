@@ -168,6 +168,7 @@ cd rattle/rattle
     { label: "Rattle, language README: getting started and building from source", url: upstreamFile("rattle/README.md") },
     { label: "Rattle, threat model", url: upstreamFile("rattle/docs/THREAT_MODEL.md") },
     { label: "Rattle, repository README", url: upstreamFile("README.md") },
+    { label: "The Rattle Foundation, home page", url: "https://rattlefoundation.org/" },
   ],
-  checked: "2026-12-22",
+  checked: "2026-12-26",
 };

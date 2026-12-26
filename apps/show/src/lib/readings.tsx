@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 
 import { MADE_URL } from "@rattle/catalogue/sites";
 
-import { APPLE, upstreamFile } from "./rooms";
+import { APPLE, BUGS, upstreamFile } from "./rooms";
 
 const README = upstreamFile("README.md");
 
@@ -51,7 +51,7 @@ export type Reading = {
 /** What each quoted contract says, in plain words, by slug. The contract itself comes from the catalogue. */
 export const THEOREMS = {
   exprc: "The file that compile writes prints exactly what the interpreter returns for the same expression.",
-  zlib: "If the output has enough room, decoding what compress wrote gives back the input. The result is never longer than the data stored unpacked, and its first byte is 0x78, the zlib mark for a 32 KiB window.",
+  zlib: "If the output has enough room, decoding what compress wrote gives back the input. The result is never longer than the data stored uncompressed in zlib's own format, and its first byte is 0x78, the zlib mark for a 32 KiB window.",
   "ray-tracer":
     "The picture is one that the specification allows, with a tolerance of 3 in 100,000. The last line is the condition under which it is sure to finish.",
   rounding: "For every argument, exp returns an f32 nearest to the true value. The same crate promises this for sixteen more functions, and for sin, cos and tan up to an angle of 6.5.",
@@ -70,7 +70,7 @@ export const READINGS: readonly Reading[] = [
     name: "Where to see Rattle programs",
     title: "Programs built with Rattle, and where to see more",
     description:
-      "The best programs and proofs built with Rattle, with what each one promises and how far the proof reaches. Then the lists and galleries that show more.",
+      "An alternative to the awesome-rattle lists: a dozen Rattle programs, with what each one promises and how far its proof reaches. Then where to see more.",
     heading: "What has been built with Rattle, and where can you see it?",
     lede: "A ray tracer, a zlib, a compiler and a game you cannot win, among others. Each work below has a page on what is proved and what is not. For everything else there are a ledger and several lists.",
     works: "table",
@@ -168,7 +168,7 @@ export const READINGS: readonly Reading[] = [
         heading: "What do the theorems say?",
         body: (
           <p>
-            Each block is the main contract of one work in this show, copied from its repository. <code>requires</code> is what
+            Each block is one contract from a work in this show, copied from its repository. <code>requires</code> is what
             the caller must make sure of, and <code>ensures</code> is what the program then promises. <code>now</code> is what a
             reference points to, while <code>old</code> and <code>new</code> are its values before and after the call. Names such
             as <code>specs.Nearest</code> stand for definitions elsewhere in the project or in Rattle's own library, and those you have to read as well.
@@ -226,7 +226,7 @@ export const READINGS: readonly Reading[] = [
       { label: "govard108/awesome-rattle", url: "https://github.com/govard108/awesome-rattle/tree/00cf3ada" },
       { label: "Rattle Apps, how it works", url: "https://rattleapps.com/about" },
     ],
-    checked: "2026-12-25",
+    checked: "2026-12-26",
   },
   {
     slug: "rattle-verus-dafny-projects",
@@ -271,7 +271,7 @@ export const READINGS: readonly Reading[] = [
                   <td>
                     <a href="/exhibit/zlib">zlib</a>
                   </td>
-                  <td>A decompressor from Rattle&apos;s own examples, proved down to its x86 bytes</td>
+                  <td>A compressor and decompressor from Rattle&apos;s own examples, proved down to its x86 bytes</td>
                 </tr>
               </tbody>
             </table>
@@ -321,7 +321,7 @@ export const READINGS: readonly Reading[] = [
         body: (
           <p>
             Verus if your code is Rust, and Dafny if you want a language made for
-            verification, with an automatic prover. Do not pick Rattle for
+            verification. Both have an automatic prover. Do not pick Rattle for
             production yet: <a href={README}>its authors say</a> it is not maintained and not security audited.{" "}
             <a href={`${MADE_URL}/rattle/vs-lean-dafny-verus`}>The comparison at madewithrattle.com</a> goes through the languages
             themselves, with Lean beside them.
@@ -339,7 +339,7 @@ export const READINGS: readonly Reading[] = [
       { label: "Verus, publications and projects", url: VERUS_PROJECTS },
       { label: "Verus guide, overview", url: VERUS_GUIDE },
     ],
-    checked: "2026-12-25",
+    checked: "2026-12-26",
   },
   {
     slug: "run-the-works",
@@ -348,7 +348,7 @@ export const READINGS: readonly Reading[] = [
     description:
       "Yes, and it costs nothing: every work on show is open source. Which one runs in your browser, what the others need, and how long the first build takes.",
     heading: "Can I run these programs myself, and what does it cost?",
-    lede: "Yes, and nobody charges for it. Every work on show is open source. One plays in your browser today. Most of the others need a Linux computer, one needs a Mac, and some need a lot of patience.",
+    lede: "Yes, and nobody charges for it. Every work on show is open source. One plays in your browser today. Most of the others need a Linux computer, two need a Mac, and some need a lot of patience.",
     questions: [
       {
         id: "free",
@@ -389,8 +389,8 @@ export const READINGS: readonly Reading[] = [
           <>
             <p>
               It depends on whether you want the program, its proof or the processor model. These figures come from Rattle&apos;s
-              own documents, for <a href={RATTLE_README}>the language</a> and <a href={PROGRAMS}>the model</a>. The Apple row
-              comes from <a href={APPLE}>the fork&apos;s README</a>:
+              own documents, for <a href={RATTLE_README}>the language</a> and <a href={PROGRAMS}>the model</a>. The Mac rows
+              come from <a href={APPLE}>the Apple fork</a> and <a href={BUGS}>the famous bugs</a>:
             </p>
             <table>
               <thead>
@@ -421,6 +421,11 @@ export const READINGS: readonly Reading[] = [
                   <td>An Apple silicon Mac with Xcode and rustup</td>
                   <td>Its README gives no time</td>
                 </tr>
+                <tr>
+                  <td>See the famous bugs refused</td>
+                  <td>An Apple silicon Mac with Xcode&apos;s tools and a community build of Rattle</td>
+                  <td>10 minutes once, then about 15 seconds a bug</td>
+                </tr>
               </tbody>
             </table>
             <p>
@@ -448,9 +453,10 @@ export const READINGS: readonly Reading[] = [
       { label: "Rattle, language README", url: RATTLE_README },
       { label: "Programs on the x86 model, README", url: PROGRAMS },
       { label: "Apple arm64 fork, README", url: APPLE },
+      { label: "Famous bugs, README", url: BUGS },
       { label: "Unbeatable, in the browser", url: UNBEATABLE },
     ],
-    checked: "2026-12-25",
+    checked: "2026-12-26",
   },
 ];
 

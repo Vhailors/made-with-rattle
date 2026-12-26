@@ -239,7 +239,7 @@ export default async function ProjectPage({ params }: Props) {
           {entry.terminal ? (
             <section aria-labelledby="terminal">
               <h2 id="terminal" className="entry__h">
-                From the README
+                From the project&apos;s documents
               </h2>
               <pre className="term">
                 <code>{entry.terminal}</code>
