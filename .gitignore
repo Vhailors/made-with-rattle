@@ -10,3 +10,5 @@ test-results
 playwright-report
 *.tsbuildinfo
 next-env.d.ts
+# Unpublished articles wait here, outside Git, until their day
+/blog-release/*/*/files/

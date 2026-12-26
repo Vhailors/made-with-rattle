@@ -29,7 +29,7 @@ To add or change an entry, edit `projects.json`. When you change the words or ma
 
 madewithrattle.com explains proved programs. rattle.show tells the stories behind the exhibits. Never put one article, or one subject, on both.
 
-An article is one Markdown file, `apps/<app>/content/blog/<slug>.md`, and its page is `/blog/<slug>`. A file in the folder is a published article: the next deploy shows it, so merge it on its day. The Blog link in the header, the sitemap entry, the `/llms.txt` lines, the feed (`/blog/feed.xml`) and indexing all start by themselves with the first article. After its deploy, run `pnpm indexnow`.
+An article is one Markdown file, `apps/<app>/content/blog/<slug>.md`, and its page is `/blog/<slug>`. A file in the folder is a published article, so merge it on its day, never earlier. A build refuses a file that was not cleared; see "Releasing an article". The Blog link in the header, the sitemap entry, the `/llms.txt` lines, the feed (`/blog/feed.xml`) and indexing all start by themselves with the first article. After its deploy, run `pnpm indexnow`.
 
 The build stops at a head that does not fit `HeadSchema` in `packages/catalogue/src/blog.ts`:
 
@@ -65,8 +65,26 @@ The text. Its headings start at two hashes, because the title is the page's firs
 ```
 
 - `product` is the article's one link to another of our products. The page adds `nofollow` to it, so put no second one in the text.
-- The author is Raijuna. Never name a person. The page itself says that the article was written with AI help and approved by a person, so publish none that nobody read.
+- The author is Raijuna. Never name a person. The page itself says that the article was written with AI help and checked against its sources, so publish none without that review.
 - No page under `/blog` may read the database, also not through a layout: the directory's root layout reads none, and `LedgerFrame` brings the footer that does to every other page.
+
+### Releasing an article
+
+`packages/catalogue/src/blog-release.ts` runs at the start of every Next.js build and stops it unless each article and picture is cleared. The two sites have separate folders and separate releases: `madewithrattle` and `rattle-show`.
+
+- An article waits in `blog-release/<site>/<YYYY-MM-DD>/`: `manifest.json`, and its files under `files/` at their paths in this repository. Git ignores `files/`. Keep the whole dated folder out of every commit, public copy and preview until its day.
+- The manifest holds `date`, `site`, `url`, `draft_sha256`, `facts_sha256`, `review_sha256` (the raw bytes of the review's record) and `files`: each path, `apps/<app>/content/blog/<slug>.md` and its pictures in `apps/<app>/public/media/blog/`, with the SHA-256 of its bytes. The build checks the hashes in `files`. Whoever releases checks the other three against the draft, the facts and the review.
+- `RAIJUNA_BLOG_RELEASES` is the comma-separated list of the SHA-256 of each cleared manifest: all that are live, plus at most one new. Unset, a build shows what `blog-release/<site>/released.json` lists and nothing new. An export of one site takes that site's list only; a build of the full repository, such as the gate, takes both sites' hashes in one list.
+- Turbo's keys include the variable and `blog-release/`, and Turbo passes the variable on to the build. Keep both in `turbo.json`.
+
+On its day (in Berlin):
+
+1. `pnpm blog:check <site> <article.md>` compares the article with the live site: on the directory the linked datasheets (`--projects 6` when it names six) and the count in its table; on the exhibition the 2038 clock and its three states. It covers no other condition.
+2. Merge the article, its pictures and its `manifest.json` on that day.
+3. `RAIJUNA_BLOG_RELEASES=<list> pnpm blog:export <site> <new folder>` writes a clean copy of the commit for that one site. It refuses an article merged on another day. Build and deploy from that copy; an article needs no seed and no `--refresh`.
+4. Once the page is live, add the manifest's hash to `released.json`. Until then a build without the full list stops, so no other release can take the article down.
+
+A correction is a new dated folder for the same address, with `updated` set to its day. The earlier manifest stays listed.
 
 ## Contact panel
 

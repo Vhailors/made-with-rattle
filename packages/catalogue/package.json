@@ -17,6 +17,7 @@
     "./browser-errors": "./src/browser-errors.ts",
     "./server-errors": "./src/server-errors.ts",
     "./blog": "./src/blog.ts",
+    "./blog-release": "./src/blog-release.ts",
     "./feed": "./src/feed.ts",
     "./blog-article": "./src/blog-article.tsx",
     "./contact-panel": "./src/contact-panel.tsx",
@@ -32,6 +33,8 @@
     "discover": "tsx scripts/discover.ts",
     "loopholes": "tsx scripts/loopholes.ts",
     "indexnow": "tsx scripts/indexnow.ts",
+    "blog:export": "tsx scripts/blog-export.ts",
+    "blog:check": "tsx scripts/blog-check.ts",
     "ai:report": "tsx scripts/ai-traffic.ts"
   },
   "dependencies": {

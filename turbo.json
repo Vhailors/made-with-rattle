@@ -9,6 +9,6 @@
     "check-types": { "dependsOn": ["^check-types"] },
     "dev": { "cache": false, "persistent": true }
   },
-  "globalEnv": ["DATABASE_URL", "NODE_ENV", "VERCEL_ENV", "VERCEL_URL", "NEXT_PUBLIC_MADE_URL", "NEXT_PUBLIC_SHOW_URL"],
-  "globalDependencies": [".env*", "apps/*/.env*", "packages/*/.env*"]
+  "globalEnv": ["DATABASE_URL", "NODE_ENV", "VERCEL_ENV", "VERCEL_URL", "NEXT_PUBLIC_MADE_URL", "NEXT_PUBLIC_SHOW_URL", "RAIJUNA_BLOG_RELEASES"],
+  "globalDependencies": [".env*", "apps/*/.env*", "packages/*/.env*", "blog-release/**"]
 }

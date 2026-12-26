@@ -1,5 +1,9 @@
-import type { NextConfig } from "next";
+import { resolve } from "node:path";
 
+import type { NextConfig } from "next";
+import { PHASE_DEVELOPMENT_SERVER, PHASE_PRODUCTION_BUILD } from "next/constants";
+
+import { prepareBlog } from "@rattle/catalogue/blog-release";
 import { securityHeaders } from "@rattle/catalogue/security-headers";
 
 const config: NextConfig = {
@@ -22,4 +26,9 @@ const config: NextConfig = {
   ],
 };
 
-export default config;
+export default function configure(phase: string) {
+  // Only cleared articles may be in the folder when Next.js looks for pages.
+  if (phase === PHASE_PRODUCTION_BUILD || phase === PHASE_DEVELOPMENT_SERVER) prepareBlog(resolve("../.."), "madewithrattle");
+
+  return config;
+}

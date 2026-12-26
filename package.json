@@ -14,6 +14,8 @@
     "discover": "pnpm --filter @rattle/catalogue discover",
     "loopholes": "pnpm --filter @rattle/catalogue loopholes",
     "indexnow": "pnpm --filter @rattle/catalogue indexnow",
+    "blog:export": "pnpm --filter @rattle/catalogue blog:export",
+    "blog:check": "pnpm --filter @rattle/catalogue blog:check",
     "ai:report": "pnpm --filter @rattle/catalogue ai:report",
     "e2e": "playwright test",
     "gate": "pnpm lint && pnpm check-types && pnpm build && pnpm e2e"

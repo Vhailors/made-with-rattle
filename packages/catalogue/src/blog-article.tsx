@@ -17,7 +17,7 @@ export function BlogArticle({ article }: { article: Article }) {
         <h1 className="post__title">{article.title}</h1>
         <p className="post__answer">{article.answer}</p>
         <p className="post__by">
-          By <a href={PUBLISHER_URL}>Raijuna</a>, written with AI help, read and approved by a person.{" "}
+          By <a href={PUBLISHER_URL}>Raijuna</a>, written with AI help and checked against its sources before publication.{" "}
           <time dateTime={article.published}>{day(article.published)}</time>
           {article.updated === article.published ? null : (
             <>
