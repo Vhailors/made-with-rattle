@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import type { Sheet } from "@rattle/catalogue";
 import { GROUP_LABEL, KIND_LABEL, PROVED_LABEL, REACH_LABEL, REACH_STEPS, type Entry, type Group } from "@rattle/catalogue/types";
 import { acceptedLoophole } from "@rattle/catalogue/loopholes";
-import { MADE_DOMAIN_URL, MADE_URL, datasheetUrl, exhibitUrl } from "@rattle/catalogue/sites";
+import { MADE_DOMAIN_URL, MADE_URL, datasheetUrl, exhibitUrl, timedRow } from "@rattle/catalogue/sites";
 import { RATTLE_LANGUAGE, pictureNode } from "@rattle/catalogue/structured-data";
 
 import { Breadcrumbs, breadcrumbList } from "@/components/breadcrumbs";
@@ -118,6 +118,7 @@ export default async function ProjectPage({ params }: Props) {
   const rest = entry.numbers.filter((figure) => figure.value !== lead?.value);
   const answers = deeper(entry.slug);
   const loophole = acceptedLoophole(entry);
+  const timed = timedRow(entry.slug);
 
   const trail = [
     { name: "Ledger", path: "/" },
@@ -328,6 +329,14 @@ export default async function ProjectPage({ params }: Props) {
                   </li>
                 ))}
               </ul>
+            ) : null}
+            {timed ? (
+              <p className="datasheet__note">
+                {timed.pair} on{" "}
+                <a href={timed.url} rel="nofollow">
+                  Faster Alternatives
+                </a>
+              </p>
             ) : null}
             <p className="datasheet__help">
               <Link href="/rattle/what-a-proof-guarantees">What these steps guarantee</Link>

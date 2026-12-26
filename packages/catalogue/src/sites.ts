@@ -19,6 +19,21 @@ export const datasheetUrl = (slug: string) => `${MADE_URL}/p/${slug}`;
 
 export const exhibitUrl = (slug: string) => `${SHOW_URL}/#${slug}`;
 
+const FASTER_URL = "https://fasteralternatives.com";
+
+/** The entries Faster Alternatives has a timed row for: what the row compares, and its page. */
+const TIMED = new Map([
+  ["rattle-gz", { pair: "gz against gzip", row: "gzip" }],
+  ["weklund-rattle-bench", { pair: "Rattle against cargo build", row: "cargo-build" }],
+  ["rjq", { pair: "rjq against jq", row: "jq" }],
+]);
+
+export function timedRow(slug: string) {
+  const timed = TIMED.get(slug);
+
+  return timed ? { pair: timed.pair, url: `${FASTER_URL}/faster-than/${timed.row}` } : null;
+}
+
 export const MARACA_CREDIT = "Maraca by Polyfork (https://polyfork.dev/asset/maraca-dc6dce), CC BY 4.0";
 
 export const MARACA_URL = "https://polyfork.dev/asset/maraca-dc6dce";
