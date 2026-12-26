@@ -1,11 +1,11 @@
 {
   "upstreamRepo": "anthropics/rattle",
-  "stars": 33233,
-  "forks": 2808,
+  "stars": 33323,
+  "forks": 2822,
   "openIssuesAndPrs": 639,
   "mainSha": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
   "releasedAt": "2026-12-17T18:59:46Z",
   "threatModelUrl": "https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md",
   "statusWording": "Research preview. Not maintained and not accepting contributions.",
-  "refreshedAt": "2026-12-25T21:10:41.572Z"
+  "refreshedAt": "2026-12-26T07:01:11.074Z"
 }
