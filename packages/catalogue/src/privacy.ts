@@ -4,7 +4,7 @@ import { CONTACT_EMAIL } from "./types";
 // The words of both privacy pages. Each app sets them in its own design and
 // prints who runs the site under the first heading. Every sentence says what
 // the code does, so change the two together.
-export const PRIVACY_UPDATED = "2026-12-24";
+export const PRIVACY_UPDATED = "2026-12-26";
 
 // The regulation the pages cite, on the EU's own site.
 export const GDPR_URL = "https://eur-lex.europa.eu/eli/reg/2016/679/oj";
@@ -39,10 +39,18 @@ export function privacySections(site: Site): readonly PrivacySection[] {
     {
       title: "Counting visits",
       paragraphs: [
-        "We count how many visits come from AI answer engines and how often AI and search crawlers read a page. We keep a daily total for each engine and page. It holds no IP address, no browser details and no identifier, so it cannot be traced to you. If your browser sends Do Not Track or Global Privacy Control, your visit is not counted. We use no other analytics.",
+        "We count how many visits come from AI answer engines and how often AI and search crawlers read a page. We keep a daily total for each engine and page. It holds no IP address, no browser details and no identifier, so it cannot be traced to you. If your browser sends Do Not Track or Global Privacy Control, your visit is not counted. Apart from presses on the corner sticker, described below, we use no other analytics.",
       ],
     },
     ...(site === "madewithrattle.com" ? LEDGER_ONLY : []),
+    {
+      title: "The sticker in the corner",
+      id: "sticker",
+      paragraphs: [
+        "The sticker in the bottom corner recommends Built with Blood, another site of ours. When you press Hide, your browser's storage keeps the moment it may come back, 30 days later. That moment is never sent to us, and clearing the site's data in your browser removes it.",
+        `When you press Open, your browser tells raijuna.com, our own site, that someone went from ${site} to Built with Blood. raijuna.com adds one to that day's number and stores no IP address, no browser details and no identifier. To stop abuse, it counts the presses from one IP address for one minute, in memory only. Legal basis: Art. 6 (1) (f) GDPR, our interest in knowing whether the sticker is of use.`,
+      ],
+    },
     {
       title: "Error reports",
       paragraphs: [

@@ -42,7 +42,7 @@ function Operator() {
 
 export default function Privacy() {
   return (
-    <main className="wrap legal">
+    <main className="wrap legal" data-no-sticker>
       <JsonLd
         data={{
           "@context": "https://schema.org",

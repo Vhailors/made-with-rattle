@@ -21,6 +21,8 @@
     "./blog-article": "./src/blog-article.tsx",
     "./contact-panel": "./src/contact-panel.tsx",
     "./contact-panel.css": "./src/contact-panel.css",
+    "./corner-sticker": "./src/corner-sticker.tsx",
+    "./corner-sticker.css": "./src/corner-sticker.css",
     "./meta.json": "./data/meta.json"
   },
   "scripts": {

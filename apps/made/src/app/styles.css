@@ -1477,7 +1477,7 @@ a.word:hover {
 .foot {
   background: var(--ink);
   color: var(--paper);
-  padding-block: 56px 64px;
+  padding-block: 56px max(64px, var(--sticker-room, 0px));
   font-size: var(--text-xs);
   line-height: 1.55;
 }

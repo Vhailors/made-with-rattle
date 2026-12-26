@@ -43,6 +43,7 @@ html {
 
 body {
   margin: 0;
+  padding-bottom: var(--sticker-room, 0px);
   background: var(--stage);
   color: var(--ivory);
   font: 400 16px/1.6 var(--f-text);
@@ -218,8 +219,9 @@ img {
   text-decoration-thickness: 2px;
 }
 
+/* Under the invitation, clear of the sticker even with its label open. */
 .opening__credit {
-  right: max(var(--gutter), calc((100% - var(--max)) / 2));
+  left: max(var(--gutter), calc((100% - var(--max)) / 2));
   bottom: 32px;
   font-size: 13px;
   color: var(--ivory-3);
@@ -1506,8 +1508,7 @@ a.work__path {
   }
 
   .opening__credit {
-    left: var(--gutter);
-    right: auto;
+    right: 124px;
     bottom: 20px;
     font-size: 12px;
   }

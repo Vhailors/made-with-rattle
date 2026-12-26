@@ -1,8 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import { Chivo_Mono } from "next/font/google";
+import { Chivo_Mono, Host_Grotesk } from "next/font/google";
 
 import { blogArticles } from "@rattle/catalogue/blog";
 import { ContactPanel } from "@rattle/catalogue/contact-panel";
+import { CornerSticker } from "@rattle/catalogue/corner-sticker";
 import { MADE_URL } from "@rattle/catalogue/sites";
 import { PUBLISHER, RATTLE_LANGUAGE } from "@rattle/catalogue/structured-data";
 import { CONTACT_EMAIL } from "@rattle/catalogue/types";
@@ -10,11 +11,15 @@ import { CONTACT_EMAIL } from "@rattle/catalogue/types";
 import { JsonLd } from "@/components/json-ld";
 import { SiteHeader } from "@/components/site-header";
 import "@rattle/catalogue/contact-panel.css";
+import "@rattle/catalogue/corner-sticker.css";
 import "./styles.css";
 
 // next/font downloads this OFL font at build time and serves it from the site itself.
 // Chivo Mono is the theme's one face: headings, text, figures and code all use it.
 const mono = Chivo_Mono({ subsets: ["latin"], weight: ["400", "500", "800"], variable: "--font-mono", display: "swap" });
+
+// The corner sticker's label is set in the other site's own face. It loads with the sticker, after the page.
+const sticker = Host_Grotesk({ subsets: ["latin"], variable: "--font-sticker", display: "swap", preload: false });
 
 const DESCRIPTION =
   "An unofficial ledger of programs and proofs built with Rattle, Anthropic's research-preview language whose proofs reach the x86 machine code.";
@@ -37,7 +42,7 @@ export const viewport: Viewport = { themeColor: "#eceff3" };
 // adds the footer with the catalogue's date to every other page.
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={mono.variable}>
+    <html lang="en" className={`${mono.variable} ${sticker.variable}`}>
       <body>
         <JsonLd
           data={{
@@ -64,6 +69,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteHeader blog={blogArticles().length > 0} />
         {children}
         <ContactPanel site="made with rattle" email={CONTACT_EMAIL} subjects={["Add a project", "A correction", "Work with us"]} />
+        <CornerSticker site="made with rattle" avoid=".credit, .first__credit" />
       </body>
     </html>
   );
