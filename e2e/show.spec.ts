@@ -26,6 +26,13 @@ test("still first, then exhibits, then zlib's datasheet", async ({ page }) => {
   await expect(opening).toHaveAttribute("data-stage", "still");
   await expect(opening.locator(".opening__live")).toHaveCSS("opacity", "0");
 
+  // Opening performance: the last exhibit and checklist should still skip layout.
+  for (const selector of [".ex:last-child h2", "#checklist table"]) {
+    const rendered = await page.locator(selector).evaluate((element) => element.checkVisibility({ contentVisibilityAuto: true }));
+
+    expect(rendered, selector).toBe(false);
+  }
+
   await page.mouse.move(600, 300);
   await page.mouse.move(620, 300);
   releaseModel();

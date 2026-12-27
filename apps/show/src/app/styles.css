@@ -233,7 +233,14 @@ img {
   margin-bottom: var(--idx-h);
 }
 
+/* A long smooth jump needs the real heights above its target before scrolling starts.
+   Otherwise reserve the typical content height until each section has been seen. */
+.show:not(:has(:target)) :is(.ex, .ck) {
+  content-visibility: auto;
+}
+
 .ex {
+  contain-intrinsic-block-size: auto 680px;
   position: relative;
   min-height: var(--screen);
   display: flex;
@@ -1016,6 +1023,7 @@ a.work__path {
 
 /* ---------- the checklist ---------- */
 .ck {
+  contain-intrinsic-block-size: auto 1600px;
   padding: 128px 0 96px;
   background: var(--stage);
   border-top: 1px solid var(--stage-2);
@@ -1410,6 +1418,10 @@ a.work__path {
 }
 
 @media (max-width: 900px) {
+  .ex {
+    contain-intrinsic-block-size: auto 1000px;
+  }
+
   .ex__in {
     grid-template-columns: minmax(0, 1fr);
     row-gap: 28px;
@@ -1678,6 +1690,7 @@ a.work__path {
   }
 
   .ck {
+    contain-intrinsic-block-size: auto 3200px;
     padding: 80px 0 64px;
   }
 
