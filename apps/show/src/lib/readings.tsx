@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { ReactNode } from "react";
 
 import { MADE_URL } from "@rattle/catalogue/sites";
@@ -22,8 +23,6 @@ const AWS = "https://github.com/aws/aws-encryption-sdk";
 
 const AWS_IAM = "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus";
 
-const TOCCATA = "https://toccata.gitlabpages.inria.fr/toccata/gallery/index.en.html";
-
 const AFP = "https://www.isa-afp.org/";
 
 const AWESOME = `${MADE_URL}/rattle/awesome-rattle`;
@@ -46,6 +45,9 @@ export type Reading = {
   sources: readonly { label: string; url: string }[];
   /** The day every statement was last read against its source. Change it only after doing that again. */
   checked: string;
+  published: string;
+  /** Last edit when it differs from the source review. */
+  changed?: string;
 };
 
 /** What each quoted contract says, in plain words, by slug. The contract itself comes from the catalogue. */
@@ -102,10 +104,9 @@ export const READINGS: readonly Reading[] = [
         heading: "Is there an alternative to the awesome-rattle lists?",
         body: (
           <p>
-            Yes, this show is one, if you would rather look at a dozen works than scroll through links. The lists are better for
-            finding a library or a tutorial, and <a href="https://rattleapps.com">Rattle Apps</a> for an app to try. There are several with the same name and none is official, so{" "}
-            <a href={`${MADE_URL}/rattle/awesome-rattle`}>we compared them</a>: who picks the entries and what each one says about
-            proofs.
+            Yes. Our <Link prefetch={false} href="/awesome-rattle-alternatives">guide to alternatives to awesome-rattle</Link> follows one program
+            through the exhibition and shows when a list would serve you better. For an app to try, visit{" "}
+            <a href="https://rattleapps.com">Rattle Apps</a>.
           </p>
         ),
       },
@@ -125,8 +126,7 @@ export const READINGS: readonly Reading[] = [
         heading: "Are there galleries of verified programs in other languages?",
         body: (
           <p>
-            Yes, and some are much older. <a href={TOCCATA}>Toccata&apos;s gallery</a>, from a French research team, counted
-            271 examples on 9 December 2026, sorted by topic. <a href={AFP}>The Archive of Formal Proofs</a> collects refereed
+            Yes. <a href={AFP}>The Archive of Formal Proofs</a> collects refereed
             proofs in Isabelle. <a href={VERUS_PROJECTS}>Verus lists its projects</a> on a page of their own. None of these is about
             Rattle.
           </p>
@@ -147,11 +147,64 @@ export const READINGS: readonly Reading[] = [
       { label: "Rattle, repository README", url: README },
       { label: "made with rattle, the ledger", url: MADE_URL },
       { label: "Rattle Apps", url: "https://rattleapps.com" },
-      { label: "Toccata, gallery of verified programs", url: TOCCATA },
       { label: "Archive of Formal Proofs", url: AFP },
       { label: "Verus, publications and projects", url: VERUS_PROJECTS },
     ],
+    published: "2026-12-25",
     checked: "2026-12-25",
+    changed: "2026-12-28",
+  },
+  {
+    slug: "awesome-rattle-alternatives",
+    name: "Alternatives to awesome-rattle",
+    title: "Alternatives to awesome-rattle: where to read a contract",
+    description:
+      "Follow zlib through the Rattle exhibition to see what its contract promises. Choose a list for libraries or the ledger for a project outside the show.",
+    heading: "What are the alternatives to awesome-rattle?",
+    lede: "For a close look at one program, start with an exhibit on rattle.show. To look up a project by name, search madewithrattle.com. For a first reading list, stick with awesome-rattle.",
+    questions: [
+      {
+        id: "exhibit",
+        heading: "What can I learn from one exhibit?",
+        body: (
+          <p>
+            Take <Link prefetch={false} href="/exhibit/zlib">zlib</Link>. Can you get your bytes back after compression? Read the{" "}
+            <Link prefetch={false} href="/proved-programs">contract for <code>compress</code></Link>. The caller must supply enough space for the
+            output. In return, the reference decoder must recover the original bytes. The contract sets a bound on the size
+            of the result, but says nothing about how long compression takes.
+          </p>
+        ),
+      },
+      {
+        id: "ledger",
+        heading: "What if my project isn’t in the show?",
+        body: (
+          <p>
+            We pick a few works for <Link prefetch={false} href="/rattle-programs">the exhibition</Link>. Our{" "}
+            <a href={MADE_URL}>searchable ledger</a> includes projects without proofs too. Look for a quoted contract on the
+            datasheet and follow its link to the source before relying on a claim.
+          </p>
+        ),
+      },
+      {
+        id: "lists",
+        heading: "When is an awesome-rattle list a better choice?",
+        body: (
+          <p>
+            If you’re learning the language, <a href="https://github.com/rattlelang/awesome-rattle">rattlelang</a> gives you
+            a reading order. To choose a library, try <a href="https://github.com/alt-research/awesome-rattle">alt-research</a>.
+            Its table lets you compare what the proofs cover without opening each project in turn.
+          </p>
+        ),
+      },
+    ],
+    sources: [
+      { label: "Rattle, zlib compression contract", url: upstreamFile("rattle/examples/zlib/zip/src/lib.rt#L28-L32") },
+      { label: "made with rattle, the ledger", url: MADE_URL },
+      { label: "Awesome Rattle lists compared", url: AWESOME },
+    ],
+    published: "2026-12-28",
+    checked: "2026-12-28",
   },
   {
     slug: "proved-programs",
@@ -226,6 +279,7 @@ export const READINGS: readonly Reading[] = [
       { label: "govard108/awesome-rattle", url: "https://github.com/govard108/awesome-rattle/tree/00cf3ada" },
       { label: "Rattle Apps, how it works", url: "https://rattleapps.com/about" },
     ],
+    published: "2026-12-25",
     checked: "2026-12-26",
   },
   {
@@ -339,6 +393,7 @@ export const READINGS: readonly Reading[] = [
       { label: "Verus, publications and projects", url: VERUS_PROJECTS },
       { label: "Verus guide, overview", url: VERUS_GUIDE },
     ],
+    published: "2026-12-25",
     checked: "2026-12-26",
   },
   {
@@ -456,6 +511,7 @@ export const READINGS: readonly Reading[] = [
       { label: "Famous bugs, README", url: BUGS },
       { label: "Unbeatable, in the browser", url: UNBEATABLE },
     ],
+    published: "2026-12-25",
     checked: "2026-12-26",
   },
 ];

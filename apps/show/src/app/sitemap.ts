@@ -17,7 +17,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const pages = [
     { page: "/machine-code", checked: ROOMS_CHECKED },
-    ...READINGS.map((reading) => ({ page: `/${reading.slug}`, checked: reading.checked })),
+    ...READINGS.map((reading) => ({ page: `/${reading.slug}`, checked: reading.changed ?? reading.checked })),
     ...exhibits(projects).flatMap((entry) => {
       const room = roomOf(entry.slug);
 

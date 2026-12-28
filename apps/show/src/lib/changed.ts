@@ -11,5 +11,5 @@ export function homeChanged(projects: Entry[], refreshedAt: string): string {
     return room ? [checkedOn(room)] : [];
   });
 
-  return [refreshedAt, ...days, ...READINGS.map((reading) => reading.checked)].reduce((a, b) => (a > b ? a : b));
+  return [refreshedAt, ...days, ...READINGS.map((reading) => reading.changed ?? reading.checked)].reduce((a, b) => (a > b ? a : b));
 }

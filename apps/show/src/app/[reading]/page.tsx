@@ -56,7 +56,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const reading = readingOf((await params).reading);
 
   if (!reading) return {};
-  const { title, description, slug, checked } = reading;
+  const { title, description, slug } = reading;
 
   return {
     title: { absolute: title },
@@ -69,7 +69,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       siteName: "rattle.show",
       type: "article",
       locale: "en",
-      modifiedTime: checked,
+      modifiedTime: reading.changed ?? reading.checked,
       images: [{ url: "/media/maraca-stage.jpg", width: 1600, height: 1000, alt: "A maraca on a small plinth under a warm spotlight on a dark stage" }],
     },
   };
@@ -96,8 +96,8 @@ export default async function ReadingPage({ params }: Props) {
               headline: reading.heading,
               description: reading.description,
               inLanguage: "en",
-              datePublished: "2026-12-25",
-              dateModified: reading.checked,
+              datePublished: reading.published,
+              dateModified: reading.changed ?? reading.checked,
               author: { "@id": PUBLISHER["@id"] },
               publisher: { "@id": PUBLISHER["@id"] },
               about: RATTLE_LANGUAGE,
