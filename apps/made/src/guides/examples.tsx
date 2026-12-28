@@ -9,17 +9,38 @@ const REFERENCE = upstreamFile("rattle/docs/REFERENCE.md");
 export const examples: Guide = {
   slug: "examples",
   name: "Rattle code examples",
-  heading: "Rattle by example: six short programs, read line by line",
-  title: "Rattle code examples: hello world to a proved loop",
+  heading: "Rattle by example: real programs and six short code examples",
+  title: "Best Rattle program examples and six code walkthroughs",
   description:
-    "Six short Rattle examples from the official repository, explained: hello world, a contract, a mutable borrow, a proved loop, an invariant and two threads.",
+    "Start with a verified compiler or a ray tracer written in Rattle, then read six short examples from hello world to two threads.",
   lede: (
     <>
-      These six examples come from Anthropic&apos;s own guide, reference and tests, under Apache-2.0, in order of difficulty.
+      Start with exprc to follow one input all the way to a printed answer. The six shorter examples below come from Anthropic&apos;s own guide, reference and tests, under Apache-2.0, in order of difficulty.
       The first needs no proof at all. Each one adds a single idea, and says what is proved and what is not.
     </>
   ),
+  modified: "2026-12-28",
   sections: [
+    {
+      id: "programs",
+      heading: "What are the best examples of real programs written in Rattle?",
+      body: (
+        <>
+          <p>
+            For a first proof, pick <Link href="/p/exprc">exprc</Link>. Its compiler turns <code>1 2 add 7 mul neg</code> into
+            a Linux executable that <a href={upstreamFile("rattle/examples/exprc/README.md#L6-L8")}>prints −21</a>.
+            You can check the answer by hand: add 1 and 2, multiply by 7 and negate the result. The{" "}
+            <a href={upstreamFile("rattle/examples/exprc/src/lib.rt#L33-L37")}>compiler contract</a> connects the output
+            to the interpreter for every expression.
+          </p>
+          <p>
+            For performance work, pick the <Link href="/p/ray-tracer">ray tracer</Link>. Its{" "}
+            <a href={upstreamFile("rattle/examples/ray_tracer/README.md")}>comparison with Embree</a> separates small scenes
+            from scenes with millions of objects. Start with the scene size closest to yours.
+          </p>
+        </>
+      ),
+    },
     {
       id: "hello",
       heading: "What does hello world look like in Rattle?",
@@ -205,6 +226,9 @@ pub struct Even {
     },
   ],
   sources: [
+    { label: "exprc sample run", url: upstreamFile("rattle/examples/exprc/README.md#L6-L8") },
+    { label: "exprc compiler contract", url: upstreamFile("rattle/examples/exprc/src/lib.rt#L33-L37") },
+    { label: "Ray tracer benchmarks", url: upstreamFile("rattle/examples/ray_tracer/README.md") },
     { label: "A guide to Rattle", url: GUIDE },
     { label: "Rattle reference", url: REFERENCE },
     { label: "hello, a test program", url: upstreamFile("rattle/tests/programs/hello/src/main.rt") },

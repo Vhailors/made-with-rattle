@@ -1305,10 +1305,16 @@ a.word:hover {
   gap: 20px;
 }
 
+.signs > li {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
 .sign {
   display: flex;
   flex-direction: column;
-  height: 100%;
+  flex: 1;
   border: var(--bar) solid var(--ink);
   background: var(--paper-3);
   text-decoration: none;

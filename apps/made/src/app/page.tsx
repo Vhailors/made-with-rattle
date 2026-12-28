@@ -6,6 +6,8 @@ import { CONTACT_EMAIL, KINDS, REACH_LABEL, REACH_STEPS, exhibits } from "@rattl
 import { MADE_URL, SHOW_URL, exhibitUrl } from "@rattle/catalogue/sites";
 import { RATTLE_LANGUAGE } from "@rattle/catalogue/structured-data";
 
+import { FigureSource } from "@/components/figure-source";
+import { homeChangedOn } from "@/lib/changed";
 import { Directory } from "@/components/directory";
 import { JsonLd } from "@/components/json-ld";
 import LedgerFrame from "@/components/ledger-frame";
@@ -74,7 +76,7 @@ export default async function Home() {
       question: "What has been built with Rattle so far?",
       answer: `This ledger lists ${total} entries: ${written} programs written in Rattle by Anthropic, among them a verified compiler, zlib and a ray tracer; ${stack} parts of the proof stack beneath them, such as Mathlib in AnTT and Linux booting on the x86 model; and ${communityAll.toLocaleString("en")} community projects, ${communityCode === communityAll ? "all" : `${withCode} of them`} with code.`,
       sources: [repository],
-      more: { label: "Code examples, explained", path: "/rattle/examples" },
+      more: { label: "Best examples of real Rattle programs", path: "/rattle/examples" },
     },
     {
       question: "How far does a Rattle proof reach?",
@@ -118,7 +120,7 @@ export default async function Home() {
               name: "Rattle projects in one ledger, proved or not",
               isPartOf: { "@id": `${MADE_URL}/#website` },
               about: RATTLE_LANGUAGE,
-              dateModified: meta.refreshedAt,
+              dateModified: homeChangedOn(meta.refreshedAt),
               mainEntity: {
                 "@type": "ItemList",
                 name: "The ledger by kind",
@@ -179,7 +181,10 @@ export default async function Home() {
                 <dd>{meta.stars.toLocaleString("en")}</dd>
               </div>
             </dl>
-            <p className="refreshed">Refreshed {formatDate(meta.refreshedAt)}</p>
+            <p className="refreshed">
+              Catalogue refreshed {formatDate(meta.refreshedAt)} · Page updated{" "}
+              <time dateTime={homeChangedOn(meta.refreshedAt)}>{formatDate(homeChangedOn(meta.refreshedAt))}</time>
+            </p>
           </div>
           <nav className="hroute" aria-label="The four steps of the proof ladder">
             <p className="hroute__h">From a contract to the machine</p>
@@ -344,6 +349,7 @@ export default async function Home() {
                   </span>
                   <span className="sign__head">{entry.exhibit?.headline}</span>
                 </a>
+                <FigureSource entry={entry} />
               </li>
             ))}
           </ol>

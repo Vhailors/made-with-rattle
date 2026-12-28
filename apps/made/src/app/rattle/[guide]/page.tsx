@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: { absolute: title },
     description,
     alternates: { canonical: url },
-    openGraph: { title, description, url, siteName: "made with rattle", type: "article", locale: "en", images: SHARE_IMAGES, modifiedTime: guide.checked },
+    openGraph: { title, description, url, siteName: "made with rattle", type: "article", locale: "en", images: SHARE_IMAGES, modifiedTime: guide.modified ?? guide.checked },
   };
 }
 
@@ -63,7 +63,7 @@ export default async function GuidePage({ params }: Props) {
               description: guide.description,
               inLanguage: "en",
               datePublished: guide.published ?? "2026-12-22",
-              dateModified: guide.checked,
+              dateModified: guide.modified ?? guide.checked,
               author: { "@id": PUBLISHER["@id"] },
               publisher: { "@id": PUBLISHER["@id"] },
               about: RATTLE_LANGUAGE,
@@ -80,8 +80,9 @@ export default async function GuidePage({ params }: Props) {
         <h1 className="entry__title guide__title">{guide.heading}</h1>
         <p className="entry__summary">{guide.lede}</p>
         <p className="guide__by">
-          By <a href={PUBLISHER_URL}>Raijuna</a>, unofficial. Read against the sources below on{" "}
+          By <a href={PUBLISHER_URL}>Raijuna</a>, unofficial. Last full source check:{" "}
           <time dateTime={guide.checked}>{day(guide.checked)}</time>.
+          {guide.modified ? <> Updated <time dateTime={guide.modified}>{day(guide.modified)}</time>.</> : null}
         </p>
       </header>
 

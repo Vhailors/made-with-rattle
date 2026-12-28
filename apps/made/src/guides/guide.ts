@@ -28,6 +28,8 @@ export type Guide = {
   sources: readonly { label: string; url: string }[];
   /** The day every statement was last read against its source. Change it only after doing that again. */
   checked: string;
+  /** Editorial update after the last full source review. */
+  modified?: string;
   /** The day it came out, when that was after the first guides. */
   published?: string;
 };

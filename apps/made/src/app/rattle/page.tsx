@@ -7,7 +7,7 @@ import { PUBLISHER, RATTLE_LANGUAGE } from "@rattle/catalogue/structured-data";
 import { Breadcrumbs, breadcrumbList } from "@/components/breadcrumbs";
 import { JsonLd } from "@/components/json-ld";
 import { PreviewNote } from "@/components/preview-note";
-import { GUIDES, GUIDES_CHECKED } from "@/guides";
+import { GUIDES, GUIDES_CHECKED, GUIDES_MODIFIED } from "@/guides";
 import { upstream } from "@/lib/catalogue";
 import { day } from "@/lib/day";
 import { SHARE_IMAGES } from "@/lib/share-card";
@@ -46,7 +46,7 @@ export default async function RattleHub() {
               url: `${MADE_URL}/rattle`,
               name: TITLE,
               description: DESCRIPTION,
-              dateModified: GUIDES_CHECKED,
+              dateModified: GUIDES_MODIFIED,
               about: RATTLE_LANGUAGE,
               publisher: { "@id": PUBLISHER["@id"] },
               isPartOf: { "@id": `${MADE_URL}/#website` },

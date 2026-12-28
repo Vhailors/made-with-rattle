@@ -36,3 +36,5 @@ export const guideBySlug = (slug: string) => GUIDES.find((guide) => guide.slug =
 
 /** The day the newest check of any guide was made. */
 export const GUIDES_CHECKED = GUIDES.reduce((latest, guide) => (guide.checked > latest ? guide.checked : latest), "");
+
+export const GUIDES_MODIFIED = GUIDES.map((guide) => guide.modified ?? guide.checked).toSorted().at(-1)!;

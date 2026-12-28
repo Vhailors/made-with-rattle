@@ -17,7 +17,8 @@ import { ShakeIt } from "@/components/shake-it";
 import { ToTheLetter } from "@/components/to-the-letter";
 import { sheet, sheetParams } from "@/lib/catalogue";
 import { badgeWidth } from "@/lib/badge";
-import { changedOn } from "@/lib/changed";
+import { FigureSource } from "@/components/figure-source";
+import { pageChangedOn, pageEdit } from "@/lib/changed";
 import { day } from "@/lib/day";
 import { deeper } from "@/lib/deeper";
 import { pathByEntry } from "@/lib/first-proof";
@@ -114,6 +115,8 @@ export default async function ProjectPage({ params }: Props) {
   // A README outlives any preview deployment, so the badge always names the real domain.
   const badgeMarkdown = `[![Listed on made with rattle](${MADE_DOMAIN_URL}/badge/${entry.slug})](${MADE_DOMAIN_URL}/p/${entry.slug})`;
   const lead = leadFigure(entry);
+  const updated = pageChangedOn(entry);
+  const edit = pageEdit(entry);
   const proofPath = pathByEntry(entry.slug);
   const rest = entry.numbers.filter((figure) => figure.value !== lead?.value);
   const answers = deeper(entry.slug);
@@ -314,7 +317,7 @@ export default async function ProjectPage({ params }: Props) {
               <div className="figure">
                 <p className="figure__v">{lead.value}</p>
                 <p className="figure__l">
-                  {lead.label}. {lead.source ? <a href={lead.source}>Source</a> : null}
+                  {lead.label}. {entry.slug === "exprc" ? <FigureSource entry={entry} /> : lead.source ? <a href={lead.source}>Source</a> : null}
                 </p>
               </div>
             ) : null}
@@ -375,12 +378,19 @@ export default async function ProjectPage({ params }: Props) {
                 <dt>Listed</dt>
                 <dd>{date(entry.dateAdded)}</dd>
               </div>
-              {changedOn(entry) > entry.dateAdded ? (
+              {entry.changed && entry.changed > entry.dateAdded ? (
                 <div>
                   <dt>Record changed</dt>
-                  <dd>{date(changedOn(entry))}</dd>
+                  <dd><time dateTime={entry.changed}>{date(entry.changed)}</time></dd>
                 </div>
               ) : null}
+              <div>
+                <dt>Page updated</dt>
+                <dd>
+                  <time dateTime={updated}>{day(updated)}</time>
+                  {edit ? <p>{edit}</p> : null}
+                </dd>
+              </div>
               {entry.upstreamPr ? (
                 <div>
                   <dt>Upstream</dt>
