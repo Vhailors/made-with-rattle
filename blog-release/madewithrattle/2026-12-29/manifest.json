@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-29",
+  "site": "madewithrattle",
+  "url": "https://madewithrattle.com/blog/what-are-people-building-with-rattle",
+  "draft_sha256": "835cc4766eec6c3c4af2d50e9b1d9ccec01aee707c74c79112044068a66a2678",
+  "facts_sha256": "b958acaa434f14e60686c6cb00447dc3b3560191a4686acb96f04afb63919315",
+  "review_sha256": "c39218985fa13bbe4b92ab77ce1dfbaf41cc3a4cb48d6c5e1d6d1c259deb48e8",
+  "files": {
+    "apps/made/content/blog/what-are-people-building-with-rattle.md": "835cc4766eec6c3c4af2d50e9b1d9ccec01aee707c74c79112044068a66a2678",
+    "apps/made/public/media/blog/what-are-people-building-with-rattle.webp": "7733e9f9764532ba7fcaa69f6cc43bc3dd7bee7b64216e7a2e1bb0fd92c965a6"
+  }
+}
