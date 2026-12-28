@@ -87054,5 +87054,205 @@
     "upstreamPr": null,
     "homepage": "https://github.com/Eukyrios/yoink/tree/main",
     "exhibit": null
+  },
+  {
+    "slug": "saltline",
+    "name": "Saltline share-code codec",
+    "repo": "cascadiacollections/saltline",
+    "branch": "main",
+    "path": "verify/codec",
+    "group": "community",
+    "kind": "library",
+    "proved": [
+      "memory-safety"
+    ],
+    "summary": "The share-code codec of an artillery game, built with Rust and with Rattle, which proves that it never panics.",
+    "description": "Saltline is an artillery roguelike written in Rust. This folder builds the integer codec behind its share codes twice, once with rustc and once with Rattle, and compares the output of both builds. The proof says that the codec functions do not panic, also on untrusted text. The Rattle build is not linked into the game, and the code that rebuilds a whole run from a replay is not part of the proof.",
+    "readmeExcerpt": "A failed round-trip aborts the program; a passing proved run has already shown the decoder cannot panic on the way.",
+    "readmeUrl": "https://github.com/cascadiacollections/saltline/blob/f6777f1803c188133e71bf1c64da4158336dcfb3/verify/codec/README.md",
+    "contract": null,
+    "build": "bash tools/rattle_codec_check.sh",
+    "reach": {
+      "source": true,
+      "mir": true,
+      "x86": null,
+      "model": null
+    },
+    "provedNote": "The proof shows that the codec functions never panic. Decoding what was encoded back to the same value is checked on fixed test vectors, not proved.",
+    "numbers": [],
+    "pictures": [],
+    "terminal": null,
+    "license": "MIT",
+    "stars": 1,
+    "forks": 0,
+    "lastPush": "2026-12-28T09:26:54Z",
+    "dateAdded": "2026-12-28",
+    "status": "code",
+    "upstreamPr": null,
+    "homepage": "https://github.com/cascadiacollections/saltline/tree/main/verify/codec",
+    "exhibit": null
+  },
+  {
+    "slug": "go-verify",
+    "name": "go-verify",
+    "repo": "peterzeller/go-verify",
+    "branch": "main",
+    "path": "antt",
+    "group": "community",
+    "kind": "tooling",
+    "proved": [],
+    "summary": "A tool that proves small Go functions correct, with AnTT as its second proof assistant beside Lean.",
+    "description": "go-verify translates a Go function and its contract into a model and proves that it runs safely, ends and keeps the contract. A saved proof is checked by Lean or by AnTT, the proof assistant of Rattle. This folder holds the AnTT side, with a memory model, a soundness theorem and solvers. It covers fewer Go features than the Lean side and has no automatic proof search.",
+    "readmeExcerpt": "139 of the 178 contracts in this repository translate, and their modules type-check. 56 have an antt proof.",
+    "readmeUrl": "https://github.com/peterzeller/go-verify/blob/c2a2f625061dd7df8042e8a91ebc80133e3b3b77/antt/README.md",
+    "contract": null,
+    "build": "go-verify check --func NAME DIR",
+    "reach": {
+      "source": null,
+      "mir": null,
+      "x86": null,
+      "model": null
+    },
+    "numbers": [
+      {
+        "value": "56",
+        "label": "contracts with an AnTT proof",
+        "source": "https://github.com/peterzeller/go-verify/blob/c2a2f625061dd7df8042e8a91ebc80133e3b3b77/antt/README.md"
+      }
+    ],
+    "pictures": [],
+    "terminal": null,
+    "license": null,
+    "stars": 0,
+    "forks": 0,
+    "lastPush": "2026-12-28T08:05:40Z",
+    "dateAdded": "2026-12-28",
+    "status": "code",
+    "upstreamPr": null,
+    "homepage": "https://github.com/peterzeller/go-verify/tree/main/antt",
+    "exhibit": null
+  },
+  {
+    "slug": "gymhub",
+    "name": "GymHub Rattle course",
+    "repo": "ykirpichev/gymhub",
+    "branch": "main",
+    "path": "deploy/rattle",
+    "group": "community",
+    "kind": "learning",
+    "proved": [],
+    "summary": "A Rattle course with 121 lessons that run and 121 exercises, and a grader that asks Rattle for the proof.",
+    "description": "The course starts with first verified functions and goes on to loop invariants, AnTT proofs, unsafe code and threads. Each lesson has a complete program and is paired with an exercise. In 79 exercises the grader requires a proved postcondition. The other 42 are checked with examples only. This folder holds the grader, and the course text is in the same repository.",
+    "readmeExcerpt": "The 79 contract labs require a proved postcondition.",
+    "readmeUrl": "https://github.com/ykirpichev/gymhub/blob/96e356dc0eeb8f9e12155f493aa7b3527af29fca/deploy/rattle/README.md",
+    "contract": null,
+    "build": "python -m deploy.rattle.lesson first_program",
+    "reach": {
+      "source": null,
+      "mir": null,
+      "x86": null,
+      "model": null
+    },
+    "numbers": [
+      {
+        "value": "79",
+        "label": "exercises that require a proved postcondition",
+        "source": "https://github.com/ykirpichev/gymhub/blob/96e356dc0eeb8f9e12155f493aa7b3527af29fca/deploy/rattle/README.md"
+      }
+    ],
+    "pictures": [],
+    "terminal": null,
+    "license": "MIT",
+    "stars": 0,
+    "forks": 0,
+    "lastPush": "2026-12-28T08:09:36Z",
+    "dateAdded": "2026-12-28",
+    "status": "code",
+    "upstreamPr": null,
+    "homepage": "https://github.com/ykirpichev/gymhub/tree/main/deploy/rattle",
+    "exhibit": null
+  },
+  {
+    "slug": "rattlegig",
+    "name": "SOLARIS RIFT (Rattle Edition)",
+    "repo": "RickUsingGitHub/RattleGIG",
+    "branch": "main",
+    "path": null,
+    "group": "community",
+    "kind": "graphics",
+    "proved": [],
+    "summary": "A canyon flight shooter for the browser in Rattle, drawn pixel by pixel on the processor through WebAssembly.",
+    "description": "The game traces a three-dimensional canyon with rays on the processor and shows it in the browser, without a library or asset file. It has three quality levels, drones to shoot and a boss. The same game also exists in C, Rust and Blood, and the README compares the four builds. Its contracts are parsed on this route but not proved.",
+    "readmeExcerpt": null,
+    "readmeUrl": null,
+    "contract": null,
+    "build": null,
+    "reach": {
+      "source": null,
+      "mir": false,
+      "x86": false,
+      "model": false
+    },
+    "numbers": [
+      {
+        "value": "38,929 B",
+        "label": "WebAssembly binary",
+        "source": "https://github.com/RickUsingGitHub/RattleGIG/blob/ca121d140aa3e65b3ff4041a026ba0a23b51628b/README.md"
+      }
+    ],
+    "pictures": [],
+    "terminal": null,
+    "license": null,
+    "stars": 0,
+    "forks": 0,
+    "lastPush": "2026-12-28T09:05:50Z",
+    "dateAdded": "2026-12-28",
+    "status": "code",
+    "upstreamPr": null,
+    "homepage": "https://github.com/RickUsingGitHub/RattleGIG/tree/main",
+    "exhibit": null
+  },
+  {
+    "slug": "softmaxx",
+    "name": "softmaxx block cache proofs",
+    "repo": "PranavTheSanapala/softmaxx",
+    "branch": "main",
+    "path": "verified",
+    "group": "community",
+    "kind": "library",
+    "proved": [
+      "functional-correctness"
+    ],
+    "summary": "AnTT proofs that the block cache of a language model server never overfills or evicts a block in use.",
+    "description": "softmaxx is a Python layer that serves language models. This folder models the algorithm of its block cache in AnTT and proves nine theorems about it, without axioms. Recorded traces tie the model to the Python code, which is testing and not proof. A Rattle version of the cache is built without proofs and agrees with Python on one longer trace.",
+    "readmeExcerpt": "The cache never holds more blocks than it has room for.",
+    "readmeUrl": "https://github.com/PranavTheSanapala/softmaxx/blob/2e4bb5ae0edf50d502487044dd955b8fde0c9b40/verified/README.md",
+    "contract": null,
+    "build": "ANTT_HOME=rattle/antt verified/check.sh",
+    "reach": {
+      "source": false,
+      "mir": false,
+      "x86": false,
+      "model": false
+    },
+    "provedNote": "The theorems cover a model of the cache algorithm. No proof covers the Python code or the Rattle version, which are compared with the model by tests.",
+    "numbers": [
+      {
+        "value": "118",
+        "label": "trace steps on which Rattle and Python agree",
+        "source": "https://github.com/PranavTheSanapala/softmaxx/blob/2e4bb5ae0edf50d502487044dd955b8fde0c9b40/verified/README.md"
+      }
+    ],
+    "pictures": [],
+    "terminal": null,
+    "license": "MIT",
+    "stars": 0,
+    "forks": 0,
+    "lastPush": "2026-12-28T09:17:00Z",
+    "dateAdded": "2026-12-28",
+    "status": "code",
+    "upstreamPr": null,
+    "homepage": "https://github.com/PranavTheSanapala/softmaxx/tree/main/verified",
+    "exhibit": null
   }
 ]

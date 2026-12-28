@@ -1669,6 +1669,12 @@ const NOT_RATTLE_LANG = new Set([
   "yodalef/coffee-slow-v3-20261228",
   "yxcy1110/Xiaohei-s-Garden",
   "zwrsjtu/ARC-SSIM",
+  "RickUsingGitHub/BloodGIG",
+  "RickUsingGitHub/CGIG",
+  "RickUsingGitHub/RustGIG",
+  "petacube/gpu-matmul-bench",
+  "stden/gantclub",
+  "T0y-9n/meldor",
 ]);
 
 type Repo = { nameWithOwner: string; stargazerCount: number; forkCount: number; pushedAt: string };
