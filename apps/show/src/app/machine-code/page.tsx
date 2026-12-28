@@ -8,7 +8,7 @@ import { Lanes } from "@/components/lanes";
 import { Crumbs, breadcrumbList, day } from "@/components/page-parts";
 import { Credits } from "@/components/parts";
 import { catalogue } from "@/lib/catalogue";
-import { ROOMS_CHECKED, upstreamFile } from "@/lib/rooms";
+import { MACHINE_CODE_CHANGED, ROOMS_CHECKED, upstreamFile } from "@/lib/rooms";
 
 export const revalidate = false;
 
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     siteName: "rattle.show",
     type: "article",
     locale: "en",
-    modifiedTime: ROOMS_CHECKED,
+    modifiedTime: MACHINE_CODE_CHANGED,
     images: [{ url: "/media/maraca-stage.jpg", width: 1600, height: 1000, alt: "A maraca on a small plinth under a warm spotlight on a dark stage" }],
   },
 };
@@ -106,7 +106,7 @@ export default async function MachineCode() {
               description: DESCRIPTION,
               inLanguage: "en",
               datePublished: "2026-12-22",
-              dateModified: ROOMS_CHECKED,
+              dateModified: MACHINE_CODE_CHANGED,
               author: { "@id": PUBLISHER["@id"] },
               publisher: { "@id": PUBLISHER["@id"] },
               about: RATTLE_LANGUAGE,
@@ -123,8 +123,8 @@ export default async function MachineCode() {
           <div>
             <h1 className="room__h">From a contract to the machine code</h1>
             <p className="room__lede">
-              A Rattle proof is about the bytes that run, not only the source you read. Here is one small function, followed all
-              the way down.
+              Rattle first proves that a function meets its contract in MIR, the compiler&apos;s intermediate representation.
+              The backend then proves that the x86 machine code behaves like the MIR on a formal model of x86 and Linux.
             </p>
             <p className="room__by">
               By <a href={PUBLISHER_URL}>Raijuna</a>, unofficial. Read against the sources on{" "}
@@ -137,9 +137,8 @@ export default async function MachineCode() {
           <section id="chain">
             <h2>How does a proof reach the machine code?</h2>
             <p>
-              In two proved steps. First a function&apos;s contract is proved about its MIR, the compiler&apos;s own form of the
-              program. Then the backend proves that the x86 file behaves as that MIR does. So the promise in the contract holds
-              for the bytes, on a formal model of x86. <a href={README}>Rattle&apos;s README</a> describes both steps.
+              Together, <a href={README}>the two proofs</a> show that the executable bytes meet the contract on that model.
+              Whether a real processor behaves like the model is a separate question, one the Rattle team checks with tests.
             </p>
             <figure className="path">
               <Tall />

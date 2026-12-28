@@ -9,6 +9,8 @@ export const upstreamFile = (path: string) =>
 /** The day the pages below were last read against their sources. A page read again since then has its own day in `checked`. */
 export const ROOMS_CHECKED = "2026-12-26";
 
+export const MACHINE_CODE_CHANGED = "2026-12-28";
+
 export type Question = { heading: string; body: ReactNode };
 
 /**

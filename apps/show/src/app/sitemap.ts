@@ -8,7 +8,7 @@ import { PRIVACY_UPDATED } from "@rattle/catalogue/privacy";
 import { catalogue } from "@/lib/catalogue";
 import { homeChanged } from "@/lib/changed";
 import { READINGS } from "@/lib/readings";
-import { ROOMS_CHECKED, checkedOn, roomOf } from "@/lib/rooms";
+import { MACHINE_CODE_CHANGED, checkedOn, roomOf } from "@/lib/rooms";
 
 export const revalidate = false;
 
@@ -16,7 +16,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const { projects, meta } = await catalogue();
 
   const pages = [
-    { page: "/machine-code", checked: ROOMS_CHECKED },
+    { page: "/machine-code", checked: MACHINE_CODE_CHANGED },
     ...READINGS.map((reading) => ({ page: `/${reading.slug}`, checked: reading.changed ?? reading.checked })),
     ...exhibits(projects).flatMap((entry) => {
       const room = roomOf(entry.slug);
