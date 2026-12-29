@@ -5,11 +5,12 @@ import { useState } from "react";
 type Part = "setup" | "vector" | "single" | "end";
 
 // add_scaled's machine code as its authors wrote it, in rattle/tests/programs/assembly
-// (Apache-2.0). The labels and the comments are left out; every instruction is kept.
+// (Apache-2.0). The labels are included. The notes are ours.
 const CODE: readonly { part: Part; text: string; does: string }[] = [
   { part: "setup", text: "vmovd 1 r8", does: "put the scale in a vector register" },
   { part: "setup", text: "vpbroadcast size32 1 (vreg 1)", does: "copy it into all eight lanes" },
   { part: "setup", text: "mov rax (imm 0)", does: "start at element 0" },
+  { part: "vector", text: "label blocks", does: "start the loop for groups of eight" },
   { part: "vector", text: "lea rcx (at rax 8)", does: "where would eight more end?" },
   { part: "vector", text: "cmp rcx (reg rsi)", does: "compare with the length" },
   { part: "vector", text: "jcc above singles", does: "fewer than eight left: go on below" },
@@ -18,6 +19,7 @@ const CODE: readonly { part: Part; text: string; does: string }[] = [
   { part: "vector", text: "vstore (indexed rdi rax size32 0) 0", does: "write all eight back" },
   { part: "vector", text: "mov rax (reg rcx)", does: "move on by eight" },
   { part: "vector", text: "jmp blocks", does: "and again" },
+  { part: "single", text: "label singles", does: "check for leftover elements" },
   { part: "single", text: "cmp rax (reg rsi)", does: "any elements left?" },
   { part: "single", text: "jcc above_or_equal finish", does: "none: finish" },
   { part: "single", text: "narrow (mov rcx (reg r8))", does: "take the scale" },
@@ -26,6 +28,7 @@ const CODE: readonly { part: Part; text: string; does: string }[] = [
   { part: "single", text: "store size32 (indexed rdi rax size32 0) rcx", does: "write it back" },
   { part: "single", text: "inc rax", does: "move on by one" },
   { part: "single", text: "jmp singles", does: "and again" },
+  { part: "end", text: "label finish", does: "end both loops" },
   { part: "end", text: "vzeroupper", does: "leave the vector registers clean" },
   { part: "end", text: "ret", does: "return" },
 ];

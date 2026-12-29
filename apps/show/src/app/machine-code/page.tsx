@@ -15,7 +15,7 @@ export const revalidate = false;
 const TITLE = "From a Rattle contract to the x86 machine code";
 
 const DESCRIPTION =
-  "Follow one Rattle function from its contract, through MIR, to the AVX2 instructions that run. What is proved at each step, and where the proof stops.";
+  "How Rattle proves that a reference loop and hand-written AVX2 instructions each meet the same contract, and where the proof stops.";
 
 const URL = `${SHOW_URL}/machine-code`;
 
@@ -181,20 +181,24 @@ export default async function MachineCode() {
           <section id="contract">
             <h2>What does the contract promise here?</h2>
             <p>
-              That each element of one slice grows by a scaled element of the other. The function comes from{" "}
-              <a href={TEST}>Rattle&apos;s own tests</a>, and its author wrote the machine code by hand:
+              The function <code>add_scaled</code> in <a href={TEST}>Rattle&apos;s own tests</a> takes a different route.
+              Its author wrote the AVX2 instructions by hand instead of compiling them from the reference loop.
+              Two separate proofs show that the loop and the instructions each meet this contract:
             </p>
             <pre>
               <code>{`#[total]
 asm fn add_scaled(to: &mut [u32], from: &[u32], scale: u32)
     requires { length to.old ≡ length from.now }
     ensures { specs.IsScaledSum to.old from.now scale to.new }
-    for "x86-64-v3" { specs.in_avx2 }`}</code>
+    for "x86-64-v3" { specs.in_avx2 }
+{
+    // Reference loop omitted.
+}`}</code>
             </pre>
             <p>
               <code>requires</code> says the slices have equal length. <code>ensures</code> names the result:{" "}
-              <code>(to + scale × from) % 2^32</code> at every index. <code>#[total]</code> adds that it always finishes. The body
-              is the same loop in ordinary Rattle, which serves as the reference.
+              <code>(to + scale × from) % 2^32</code> at every index. <code>#[total]</code> requires termination,
+              but a call can still abort if it runs out of stack or heap space.
             </p>
           </section>
 
@@ -208,7 +212,7 @@ asm fn add_scaled(to: &mut [u32], from: &[u32], scale: u32)
             <Lanes />
             <p>
               The contract allows one answer only. Since both the loop and the instructions meet it, they agree on every input the
-              contract admits, unless one runs out of memory.{" "}
+              contract admits, unless one aborts.{" "}
               <a href={ASSEMBLY}>The assembly README</a> explains how such a proof is written.
             </p>
           </section>
