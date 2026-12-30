@@ -331,7 +331,7 @@ const ROOMS = {
                 {[
                   ["nginx answers over TLS 1.3", "43 million", "3"],
                   ["Linux inside a virtual machine", "48 million", "15"],
-                  ["Linux boots to a shell", "52 million", "9"],
+                  ["Linux boots to a shell", "28 million", "5"],
                   ["Java with its two JIT compilers", "150 million", "11"],
                   ["GCC builds a ray tracer, which runs", "230 million", "14"],
                   ["Doom draws 70 frames", "250 million", "15"],

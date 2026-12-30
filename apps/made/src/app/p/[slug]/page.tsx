@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import type { Sheet } from "@rattle/catalogue";
 import { GROUP_LABEL, KIND_LABEL, PROVED_LABEL, REACH_LABEL, REACH_STEPS, type Entry, type Group } from "@rattle/catalogue/types";
 import { acceptedLoophole } from "@rattle/catalogue/loopholes";
+import { readmeText } from "@rattle/catalogue/readme";
 import { MADE_DOMAIN_URL, MADE_URL, datasheetUrl, exhibitUrl, timedRow } from "@rattle/catalogue/sites";
 import { RATTLE_LANGUAGE, pictureNode } from "@rattle/catalogue/structured-data";
 
@@ -205,7 +206,7 @@ export default async function ProjectPage({ params }: Props) {
             <p>{entry.description}</p>
             {entry.readmeExcerpt ? (
               <figure className="quote">
-                <blockquote>{entry.readmeExcerpt}</blockquote>
+                <blockquote>{readmeText(entry.readmeExcerpt)}</blockquote>
                 {entry.readmeUrl ? (
                   <figcaption>
                     From the <a href={entry.readmeUrl}>README</a>
@@ -254,7 +255,7 @@ export default async function ProjectPage({ params }: Props) {
           {entry.build ? (
             <section aria-labelledby="build">
               <h2 id="build" className="entry__h">
-                Build it
+                Project command
               </h2>
               <div className="build">
                 <code>{entry.build}</code>

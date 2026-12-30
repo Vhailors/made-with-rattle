@@ -49,4 +49,10 @@ test("still first, then exhibits, then zlib's datasheet", async ({ page }) => {
   await zlib.getByTestId("datasheet-zlib").click();
   await expect(page).toHaveURL(`${MADE_URL}/p/zlib`);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("zlib");
+
+  // The shell prompt precedes the end of the scripted Linux session.
+  await page.goto("/exhibit/programs-on-model");
+  const boot = page.getByRole("row").filter({ hasText: "Linux boots to a shell" });
+
+  await expect(boot.getByRole("cell")).toHaveText(["Linux boots to a shell", "28 million", "5"]);
 });

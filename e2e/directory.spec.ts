@@ -24,4 +24,14 @@ test("community filter leads to the arm64 fork on GitHub", async ({ page }) => {
     "href",
     "https://github.com/eugenebokhan/rattle/tree/apple-arm64/rattle/bootstrap/apple",
   );
+
+  // A test command is not a build, and the quoted README is text, not Markdown.
+  await page.goto("/p/rattle-lora");
+  await expect(page.locator("#build")).toHaveText("Project command");
+  const quote = page.locator(".quote blockquote");
+
+  await expect(quote).toContainText("how to write Rattle");
+  await expect(quote).toContainText("no docs in the prompt");
+  await expect(quote).not.toContainText(/\]\(|\*\*/);
+  await expect(quote.locator("*")).toHaveCount(0);
 });

@@ -6,6 +6,7 @@
     ".": "./src/index.ts",
     "./clock-2038": "./src/clock-2038.ts",
     "./loopholes": "./src/loopholes.ts",
+    "./readme": "./src/readme.ts",
     "./types": "./src/types.ts",
     "./seal": "./src/seal.ts",
     "./sites": "./src/sites.ts",
