@@ -19,3 +19,23 @@ pnpm gate
 Want a project listed? Write to support@raijuna.com.
 
 Rattle is a research preview from Anthropic. It is not maintained and has not been security audited; read its [threat model](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md). This project is not affiliated with Anthropic.
+
+## New projects subscription (local test only)
+
+With Node 24 and dependencies installed, run `pnpm feed:test` and open
+`http://127.0.0.1:3713`. Approve or decline a simulated €9 monthly payment.
+No payment provider, credentials, database connection string or mail server is needed.
+Neither public site runs the checkout. Both unofficial catalogues remain free.
+
+Approval gives the browser a private JSON feed link and an `example.test` mailbox.
+The feed lists the last 30 UTC dates including today, newest first. The first
+message covers the seven completed dates before checkout. Each following issue
+covers the next seven dates, even if there were no additions. Both use `dateAdded`
+in the local `projects.json`, not repository activity or changes to a datasheet.
+These are local listings, not confirmation that a refresh has reached either site.
+
+The sandbox checks its local schedule hourly and catches up on restart. Advance
+one week moves only this subscription's clock, including simulated renewals.
+Cancel to revoke its feed and delete its local messages. A browser cookie holds
+the management key. If you lose it, stop the server and remove the ignored
+`packages/catalogue/.feed-test/` folder to reset **all** test subscriptions.

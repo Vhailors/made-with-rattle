@@ -6,6 +6,7 @@
   "scripts": {
     "dev:made": "pnpm --filter @rattle/made dev",
     "dev:show": "pnpm --filter @rattle/show dev",
+    "feed:test": "pnpm --filter @rattle/catalogue exec tsx scripts/feed-test.ts",
     "build": "turbo run build",
     "check-types": "turbo run check-types",
     "lint": "oxlint",
