@@ -133,7 +133,7 @@ The directory's home page carries only the first 100 lines of the ledger, becaus
 
 ## Gate
 
-Run `pnpm gate`: lint (oxlint with the vendored anti-slop rules in `tools/oxlint/anti-slop`), type checks, both builds, and the two Playwright journeys in `e2e/`. The journeys build and start both sites on ports 3711 and 3712, and they need `DATABASE_URL` set. There is no CI; run the gate on your own machine.
+Run `pnpm gate`: lint (oxlint with the vendored anti-slop rules in `tools/oxlint/anti-slop`), type checks, both builds, and the two Playwright journeys in `e2e/`. The journeys build and start both sites on ports 3711 and 3712, and they need `DATABASE_URL` set. So each site is built twice and the gate runs long: start it in the background with its output in a file and a long time limit. There is no CI; run the gate on your own machine.
 
 ## Tests
 
