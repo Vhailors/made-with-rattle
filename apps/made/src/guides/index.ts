@@ -9,6 +9,7 @@ import type { Guide } from "./guide";
 import { install } from "./install";
 import { isRattleFree } from "./is-rattle-free";
 import { learn } from "./learn";
+import { vsBlood } from "./vs-blood";
 import { vsProvers } from "./vs-provers";
 import { vsRust } from "./vs-rust";
 import { whatAProofGuarantees } from "./what-a-proof-guarantees";
@@ -24,6 +25,7 @@ export const GUIDES: readonly Guide[] = [
   cheatSheet,
   whatAProofGuarantees,
   vsRust,
+  vsBlood,
   vsProvers,
   antt,
   glossary,

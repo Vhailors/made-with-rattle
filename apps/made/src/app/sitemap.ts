@@ -9,6 +9,7 @@ import { GUIDES, GUIDES_MODIFIED } from "@/guides";
 import { catalogue } from "@/lib/catalogue";
 import { changedOn, homeChangedOn, pageChangedOn } from "@/lib/changed";
 import { PATHS, PATHS_CHECKED } from "@/lib/first-proof";
+import { indexProject } from "@/lib/project-indexing";
 
 export const revalidate = false;
 
@@ -38,7 +39,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     })),
     ...blogPages(MADE_URL),
     { url: `${MADE_URL}/privacy`, lastModified: PRIVACY_UPDATED, changeFrequency: "yearly", priority: 0.2 },
-    ...projects.map((entry) => ({
+    ...projects.filter(indexProject).map((entry) => ({
       url: `${MADE_URL}/p/${entry.slug}`,
       lastModified: pageChangedOn(entry),
       changeFrequency: "weekly" as const,

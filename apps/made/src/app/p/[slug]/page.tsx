@@ -24,6 +24,7 @@ import { day } from "@/lib/day";
 import { deeper } from "@/lib/deeper";
 import { pathByEntry } from "@/lib/first-proof";
 import { KIND_PAGE } from "@/lib/kinds";
+import { indexProject } from "@/lib/project-indexing";
 
 export const revalidate = false;
 
@@ -87,6 +88,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: full.length > TITLE_LIMIT ? { absolute: subject } : subject,
     description,
+    robots: indexProject(entry) ? undefined : { index: false, follow: true },
     alternates: { canonical: `/p/${entry.slug}` },
     // A page's openGraph replaces the layout's whole, so the site name and type are repeated here.
     openGraph: {
