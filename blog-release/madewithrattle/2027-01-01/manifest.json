@@ -1,0 +1,12 @@
+{
+  "date": "2027-01-01",
+  "draft_sha256": "0d0b1c67e6611678ca749a75d10e54aead98ab7a141fe5bebe880fc26fd9beda",
+  "facts_sha256": "e71639cc58acc71f377f9caf89188402b17412047857a6cebe8beeb8db70f455",
+  "files": {
+    "apps/made/content/blog/formal-verification-vs-testing.md": "0d0b1c67e6611678ca749a75d10e54aead98ab7a141fe5bebe880fc26fd9beda",
+    "apps/made/public/media/blog/formal-verification-vs-testing.webp": "4b782577329c6f459ff65c529701716aecc4a281b0ac599eba7e18880a11ba79"
+  },
+  "review_sha256": "9ce0ff2fc5f64bc062c4ea204c15661dc1ef04a43cca9d99755ab45f0af3d1d1",
+  "site": "madewithrattle",
+  "url": "https://madewithrattle.com/blog/formal-verification-vs-testing"
+}
