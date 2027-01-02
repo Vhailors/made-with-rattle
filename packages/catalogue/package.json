@@ -25,6 +25,7 @@
     "./contact-panel.css": "./src/contact-panel.css",
     "./corner-sticker": "./src/corner-sticker.tsx",
     "./corner-sticker.css": "./src/corner-sticker.css",
+    "./activity.json": "./data/activity.json",
     "./meta.json": "./data/meta.json"
   },
   "scripts": {

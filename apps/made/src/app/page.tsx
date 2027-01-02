@@ -3,6 +3,7 @@ import { Fragment } from "react";
 import Link from "next/link";
 
 import { CONTACT_EMAIL, KINDS, REACH_LABEL, REACH_STEPS, exhibits } from "@rattle/catalogue";
+import activity from "@rattle/catalogue/activity.json";
 import { MADE_URL, SHOW_URL, exhibitUrl } from "@rattle/catalogue/sites";
 import { RATTLE_LANGUAGE } from "@rattle/catalogue/structured-data";
 
@@ -38,6 +39,7 @@ const formatMonth = (iso: string) => new Date(iso).toLocaleDateString("en-GB", {
 
 export default async function Home() {
   const { projects, meta } = await catalogue();
+  const latest = activity.at(-1);
   const written = projects.filter((entry) => entry.group === "written").length;
   const total = projects.length.toLocaleString("en");
   const quoted = projects.filter((entry) => entry.contract).length.toLocaleString("en");
@@ -188,6 +190,12 @@ export default async function Home() {
                 <dd>{meta.stars.toLocaleString("en")}</dd>
               </div>
             </dl>
+            {latest && (
+              <p className="refreshed">
+                Weekly check, <time dateTime={latest.date}>{formatDate(latest.date)}</time>: {latest.count.toLocaleString("en")} listed community{" "}
+                {latest.count === 1 ? "project had" : "projects had"} a push in the previous 24 hours.
+              </p>
+            )}
             <p className="refreshed">
               Catalogue refreshed {formatDate(meta.refreshedAt)} · Page updated{" "}
               <time dateTime={homeChangedOn(meta.refreshedAt)}>{formatDate(homeChangedOn(meta.refreshedAt))}</time>

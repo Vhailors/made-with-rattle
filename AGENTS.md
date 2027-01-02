@@ -25,6 +25,12 @@ Keep connection strings out of the repository. Put them in `.env` files, which g
 
 To add or change an entry, edit `projects.json`. When you change the words or marks of an entry that is already listed, set its `changed` to that day: the datasheet and the sitemap show it as the day the page changed. Leave it alone when only stars, forks or the last push move. Then run `pnpm db:seed` against each branch and deploy, or add `--refresh` for production. `pnpm discover` (it needs `GITHUB_TOKEN`) refreshes stars, forks and push dates, and prints candidate repositories. It never adds an entry by itself: each candidate is read against its repository before it is listed. It reads every page of each search, so a run takes about ten minutes at GitHub's limit of 10 code searches a minute; give the shell a long time limit. It leaves out private repositories, which the token may see: never list one. `renamed` in its output names listed repositories that moved, whose entry needs the new name. `partial` in its output names any search GitHub did not answer in full, and `NOT_RATTLE_LANG` in the script keeps the repositories already ruled out.
 
+## Weekly activity
+
+The first non-dry `pnpm discover` each week (Monday start, Berlin) appends a reading to `packages/catalogue/data/activity.json`. Commit it with the refresh. It counts listed community projects other than `anthropics/rattle` whose `lastPush` falls in the 24 hours ending at `meta.refreshedAt`. The first two readings use the commit times of `1aa2f65` and `8e043bf`. The directory reads the latest count at build time, so a seed alone does not publish it.
+
+After four consecutive weekly counts below 100, switch the daily catalogue refresh to monthly. The first mate tells the captain before changing the automation.
+
 ## The two blogs
 
 madewithrattle.com explains proved programs. rattle.show tells the stories behind the exhibits. Never put one article, or one subject, on both.

@@ -17,6 +17,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { z } from "zod";
 
 import { EntrySchema, MetaSchema } from "../src/types";
+import { recordActivity } from "./activity";
 import { gh, graphql, pool, searchAll } from "./github";
 
 const dryRun = process.argv.includes("--dry-run");
@@ -2415,6 +2416,7 @@ const [, ...partial] = await Promise.all([readForks(), readContracts(), readName
 if (!dryRun) {
   writeFileSync(projectsUrl, `${JSON.stringify(entries, null, 2)}\n`);
   writeFileSync(metaUrl, `${JSON.stringify(meta, null, 2)}\n`);
+  recordActivity(entries, meta.refreshedAt, UPSTREAM);
 }
 
 console.info(JSON.stringify({ refreshed: repos.size, unread, renamed, partial: partial.flat(), dryRun, candidates: Object.fromEntries(candidates) }, null, 2));
