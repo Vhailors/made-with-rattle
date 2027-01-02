@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 
-import { blogArticles } from "@rattle/catalogue/blog";
+import { blogArticles, blogIndexNode } from "@rattle/catalogue/blog";
 import { BlogList } from "@rattle/catalogue/blog-article";
 import meta from "@rattle/catalogue/meta.json";
+import { SHOW_URL } from "@rattle/catalogue/sites";
 
 import { JsonLd } from "@/components/json-ld";
 import { Crumbs, breadcrumbList } from "@/components/page-parts";
@@ -32,12 +33,14 @@ export function generateMetadata(): Metadata {
 }
 
 export default function Blog() {
+  const articles = blogArticles();
+
   return (
     <main className="room">
-      <JsonLd data={{ "@context": "https://schema.org", "@graph": [breadcrumbList("Blog", "/blog")] }} />
+      <JsonLd data={{ "@context": "https://schema.org", "@graph": [blogIndexNode(SHOW_URL, TITLE, articles), breadcrumbList("Blog", "/blog")] }} />
       <div className="wrap">
         <Crumbs back="/" name="Blog" />
-        <BlogList title={TITLE} lede="Why each work hangs here: what went wrong before it, and what its proof changes." articles={blogArticles()} />
+        <BlogList title={TITLE} lede="Why each work hangs here: what went wrong before it, and what its proof changes." articles={articles} />
         <Credits meta={meta} />
       </div>
     </main>

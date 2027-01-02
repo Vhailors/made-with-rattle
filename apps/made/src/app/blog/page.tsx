@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 
-import { blogArticles } from "@rattle/catalogue/blog";
+import { blogArticles, blogIndexNode } from "@rattle/catalogue/blog";
 import { BlogList } from "@rattle/catalogue/blog-article";
+import { MADE_URL } from "@rattle/catalogue/sites";
 
 import { Breadcrumbs, breadcrumbList } from "@/components/breadcrumbs";
 import { JsonLd } from "@/components/json-ld";
@@ -36,11 +37,13 @@ const TRAIL = [
 ];
 
 export default function Blog() {
+  const articles = blogArticles();
+
   return (
     <div className="entry wrap">
-      <JsonLd data={{ "@context": "https://schema.org", "@graph": [breadcrumbList(TRAIL)] }} />
+      <JsonLd data={{ "@context": "https://schema.org", "@graph": [blogIndexNode(MADE_URL, TITLE, articles), breadcrumbList(TRAIL)] }} />
       <Breadcrumbs trail={TRAIL} />
-      <BlogList title={TITLE} lede="What a proof says, how it is checked and where it stops." articles={blogArticles()} />
+      <BlogList title={TITLE} lede="What a proof says, how it is checked and where it stops." articles={articles} />
     </div>
   );
 }

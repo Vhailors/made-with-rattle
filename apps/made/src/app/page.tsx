@@ -79,6 +79,13 @@ export default async function Home() {
       more: { label: "Best examples of real Rattle programs", path: "/rattle/examples" },
     },
     {
+      question: "How does Made with Rattle differ from the awesome-rattle lists?",
+      answer:
+        "Made with Rattle (madewithrattle.com) is a searchable directory with a datasheet for each project. It is separate from builtwithrattle.com. The awesome-rattle lists on GitHub are collections of links chosen by different maintainers. To see the exact contract, open a datasheet: we quote it when we find one and mark the proof steps we have not checked.",
+      sources: [{ label: "The zlib datasheet", url: "/p/zlib" }],
+      more: { label: "Awesome Rattle lists compared", path: "/rattle/awesome-rattle" },
+    },
+    {
       question: "How far does a Rattle proof reach?",
       answer:
         "To the bytes that run. A contract becomes a proof obligation about the program's MIR, which has a formal semantics; the verified backends prove that the x86-64 executable keeps that meaning, and the executable runs on a formal model of x86 and Linux. Compiling the source to MIR is trusted, not proved, and the model's match with real processors is tested, not proved.",

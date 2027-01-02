@@ -1,0 +1,2876 @@
+{
+  "brand": "made with rattle",
+  "summary": {
+    "answers": 72,
+    "brand_named": "0/72",
+    "own_site_cited": "1/72",
+    "named_first": "0/72",
+    "by_engine": {
+      "aimode": {
+        "named": "0/24",
+        "own_site_cited": "1/24",
+        "recommended": "0/24"
+      },
+      "chatgpt": {
+        "named": "0/24",
+        "own_site_cited": "0/24",
+        "recommended": "0/24"
+      },
+      "gemini": {
+        "named": "0/24",
+        "own_site_cited": "0/24",
+        "recommended": "0/24"
+      }
+    },
+    "by_type": {
+      "alternatives": {
+        "named": "0/12",
+        "own_site_cited": "1/12",
+        "recommended": "0/12"
+      },
+      "best": {
+        "named": "0/18",
+        "own_site_cited": "0/18",
+        "recommended": "0/18"
+      },
+      "howto": {
+        "named": "0/12",
+        "own_site_cited": "0/12",
+        "recommended": "0/12"
+      },
+      "persona": {
+        "named": "0/12",
+        "own_site_cited": "0/12",
+        "recommended": "0/12"
+      },
+      "price": {
+        "named": "0/9",
+        "own_site_cited": "0/9",
+        "recommended": "0/9"
+      },
+      "vs": {
+        "named": "0/9",
+        "own_site_cited": "0/9",
+        "recommended": "0/9"
+      }
+    },
+    "by_words": {
+      "buyer": {
+        "named": "0/33",
+        "own_site_cited": "0/33",
+        "recommended": "0/33"
+      },
+      "category": {
+        "named": "0/39",
+        "own_site_cited": "1/39",
+        "recommended": "0/39"
+      }
+    },
+    "times_named_per_brand": {
+      "the Rattle repository": 11,
+      "Mathlib": 11,
+      "awesome-rattle": 8,
+      "Archive of Formal Proofs": 6,
+      "GitHub topics": 6,
+      "Why3 gallery": 5,
+      "awesome-formal-verification": 5,
+      "Toccata gallery": 4,
+      "Awesome Coq": 4,
+      "Rattle Apps": 2,
+      "rtly": 2,
+      "rattlelang.net": 2,
+      "VeriLib": 2,
+      "rattlecode.com": 1,
+      "rattle-index": 1,
+      "Awesome Provable": 1,
+      "FM-Tools": 1,
+      "Awesome Vericoding": 1,
+      "GigaLean": 1,
+      "rattle.org": 1
+    },
+    "top_cited_third_party_domains": [
+      [
+        "github.com",
+        37
+      ],
+      [
+        "youtube.com",
+        6
+      ],
+      [
+        "cakeml.org",
+        5
+      ],
+      [
+        "sel4.systems",
+        4
+      ],
+      [
+        "verus-lang.github.io",
+        4
+      ],
+      [
+        "mindstudio.ai",
+        3
+      ],
+      [
+        "compcert.org",
+        3
+      ],
+      [
+        "arxiv.org",
+        3
+      ],
+      [
+        "reddit.com",
+        3
+      ],
+      [
+        "sel4.org",
+        3
+      ],
+      [
+        "anthropic.com",
+        2
+      ],
+      [
+        "alternativeto.net",
+        2
+      ],
+      [
+        "rattle.togaware.com",
+        2
+      ],
+      [
+        "model-checking.github.io",
+        2
+      ],
+      [
+        "softwarefoundations.cis.upenn.edu",
+        2
+      ]
+    ],
+    "answers_naming_no_tracked_brand": [
+      "aimode/p05",
+      "aimode/p09",
+      "aimode/p15",
+      "aimode/p17",
+      "aimode/p18",
+      "aimode/p23",
+      "aimode/p24",
+      "chatgpt/p02",
+      "chatgpt/p03",
+      "chatgpt/p05",
+      "chatgpt/p08",
+      "chatgpt/p16",
+      "chatgpt/p18",
+      "chatgpt/p19",
+      "chatgpt/p20",
+      "chatgpt/p21",
+      "chatgpt/p22",
+      "chatgpt/p23",
+      "chatgpt/p24",
+      "gemini/p01",
+      "gemini/p02",
+      "gemini/p03",
+      "gemini/p04",
+      "gemini/p05",
+      "gemini/p07",
+      "gemini/p10",
+      "gemini/p12",
+      "gemini/p16",
+      "gemini/p17",
+      "gemini/p18",
+      "gemini/p19",
+      "gemini/p20",
+      "gemini/p21",
+      "gemini/p22",
+      "gemini/p23"
+    ],
+    "recommended_names_matching_no_tracked_brand": {
+      "Product Hunt": 2,
+      "GitHub": 2,
+      "Reddit": 2,
+      "Verified Software Repository": 1,
+      "rattlelang.dev": 1,
+      "Gappa gallery": 1,
+      "Awesome Rust Formalized Reasoning": 1,
+      "AlternativeTo": 1,
+      "SourceForge": 1,
+      "FossHub": 1,
+      "GitLab": 1,
+      "CRAN": 1,
+      "PyPI": 1,
+      "Hacker News": 1
+    },
+    "recommended_lists_filled": "72/72",
+    "brand_recommended": "0/72",
+    "brand_mentioned_not_recommended": "0/72",
+    "brand_recommended_first": "0/72",
+    "brand_positions_when_recommended": [],
+    "share_of_voice": {
+      "the Rattle repository": "19.3%",
+      "awesome-rattle": "8.0%",
+      "Archive of Formal Proofs": "6.8%",
+      "awesome-formal-verification": "6.8%",
+      "GitHub topics": "6.8%",
+      "Awesome Coq": "4.5%",
+      "Toccata gallery": "3.4%",
+      "rtly": "2.3%",
+      "rattlecode.com": "2.3%",
+      "rattlelang.net": "2.3%",
+      "rattlelang.ai": "2.3%",
+      "VeriLib": "2.3%",
+      "Product Hunt": "2.3%",
+      "GitHub": "2.3%",
+      "Reddit": "2.3%",
+      "Why3 gallery": "1.1%",
+      "Verified Software Repository": "1.1%",
+      "Rattle Apps": "1.1%",
+      "rattlelang.dev": "1.1%",
+      "Gappa gallery": "1.1%",
+      "Awesome Provable": "1.1%",
+      "Awesome Rust Formalized Reasoning": "1.1%",
+      "rattlelang on GitHub": "1.1%",
+      "learn-rattle": "1.1%",
+      "rattle.org": "1.1%",
+      "FM-Tools": "1.1%",
+      "Awesome Vericoding": "1.1%",
+      "GigaLean": "1.1%",
+      "AlternativeTo": "1.1%",
+      "SourceForge": "1.1%",
+      "FossHub": "1.1%",
+      "builtwithrattle.com": "1.1%",
+      "Mathlib": "1.1%",
+      "Rocq package index": "1.1%",
+      "GitLab": "1.1%",
+      "CRAN": "1.1%",
+      "PyPI": "1.1%",
+      "Hacker News": "1.1%"
+    },
+    "recommended_no_vendor": [
+      "aimode/p05",
+      "aimode/p09",
+      "aimode/p15",
+      "aimode/p16",
+      "aimode/p17",
+      "aimode/p18",
+      "aimode/p20",
+      "aimode/p21",
+      "aimode/p23",
+      "aimode/p24",
+      "chatgpt/p05",
+      "chatgpt/p15",
+      "chatgpt/p16",
+      "chatgpt/p17",
+      "chatgpt/p18",
+      "chatgpt/p19",
+      "chatgpt/p20",
+      "chatgpt/p21",
+      "chatgpt/p23",
+      "chatgpt/p24",
+      "gemini/p02",
+      "gemini/p04",
+      "gemini/p05",
+      "gemini/p07",
+      "gemini/p08",
+      "gemini/p09",
+      "gemini/p11",
+      "gemini/p12",
+      "gemini/p15",
+      "gemini/p16",
+      "gemini/p17",
+      "gemini/p18",
+      "gemini/p19",
+      "gemini/p20",
+      "gemini/p21",
+      "gemini/p23",
+      "gemini/p24"
+    ],
+    "skipped_files": []
+  },
+  "answers": [
+    {
+      "engine": "aimode",
+      "id": "b01",
+      "prompt": "what is made with rattle (madewithrattle.com)",
+      "type": "branded",
+      "words": "",
+      "named_in_order": [
+        "made with rattle"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": true,
+      "cited_domains": [
+        "madewithrattle.com",
+        "rattle.show"
+      ],
+      "cited_urls": [
+        "http://madewithrattle.com/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "aimode",
+      "id": "b02",
+      "prompt": "what is rattle.show",
+      "type": "branded",
+      "words": "",
+      "named_in_order": [
+        "made with rattle"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [
+        "concerti.de",
+        "operabase.com",
+        "rattle.show",
+        "youtube.com"
+      ],
+      "cited_urls": [
+        "http://rattle.show/",
+        "https://www.concerti.de/kuenstler/sir-simon-rattle/",
+        "https://www.operabase.com/simon-rattle-a15877/performances/en",
+        "https://www.youtube.com/c/therattleshowyt"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "aimode",
+      "id": "b03",
+      "prompt": "is madewithrattle.com affiliated with anthropic",
+      "type": "branded",
+      "words": "",
+      "named_in_order": [
+        "made with rattle"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": true,
+      "cited_domains": [
+        "madewithrattle.com"
+      ],
+      "cited_urls": [
+        "http://madewithrattle.com/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "aimode",
+      "id": "b04",
+      "prompt": "how do i add a project to madewithrattle.com",
+      "type": "branded",
+      "words": "",
+      "named_in_order": [
+        "made with rattle"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": true,
+      "cited_domains": [
+        "madewithrattle.com"
+      ],
+      "cited_urls": [
+        "http://madewithrattle.com/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "aimode",
+      "id": "b05",
+      "prompt": "made with rattle vs awesome-rattle",
+      "type": "branded",
+      "words": "",
+      "named_in_order": [
+        "made with rattle",
+        "awesome-rattle",
+        "GitHub topics"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [
+        "github.com"
+      ],
+      "cited_urls": [
+        "https://github.com/anthropics/rattle",
+        "https://github.com/topics/rattle-language"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "aimode",
+      "id": "p01",
+      "prompt": "list of projects built with rattle",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [
+        "the Rattle repository",
+        "Rattle Apps",
+        "Mathlib"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "cran.r-project.org",
+        "github.com",
+        "rattlelang.net"
+      ],
+      "cited_urls": [
+        "https://cran.r-project.org/package=rattle",
+        "https://github.com/anthropics/rattle",
+        "https://rattlelang.net/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "the Rattle repository"
+      ],
+      "recommended_as_matched": [
+        "the Rattle repository"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "aimode",
+      "id": "p02",
+      "prompt": "best examples of programs written in the rattle programming language",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [
+        "the Rattle repository",
+        "Mathlib"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "git",
+        "github.com",
+        "lib.rt",
+        "mindstudio.ai",
+        "rattlelang.net",
+        "youtube.com"
+      ],
+      "cited_urls": [
+        "https://git",
+        "https://github.com/ant",
+        "https://github.com/anthropics/rattle",
+        "https://rattlelang.net/",
+        "https://www.mindstudio.ai/blog/anthropic-rattle-verified-programming-language",
+        "https://www.youtube.com/watch?v=KZW4Z11MnuM",
+        "https://www.youtube.com/watch?v=_YvNpLma8QM"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "the Rattle repository"
+      ],
+      "recommended_as_matched": [
+        "the Rattle repository"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "aimode",
+      "id": "p03",
+      "prompt": "where can i see rattle code examples with their contracts",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [
+        "the Rattle repository"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "github.com",
+        "youtube.com"
+      ],
+      "cited_urls": [
+        "https://github.com/anthropics/rattle/blob/main/rattle/examples/chunks/src/lib.rt",
+        "https://github.com/anthropics/rattle/blob/main/rattle/examples/exprc/README.md",
+        "https://github.com/anthropics/rattle/blob/main/rattle/examples/ray_tracer/README.md",
+        "https://github.com/anthropics/rattle/blob/main/rattle/examples/zlib/inflate/src/lib.rt",
+        "https://www.youtube.com/watch?v=KZW4Z11MnuM"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "the Rattle repository"
+      ],
+      "recommended_as_matched": [
+        "the Rattle repository"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "aimode",
+      "id": "p04",
+      "prompt": "what has anyone actually built with anthropic's new verified language",
+      "type": "best",
+      "words": "buyer",
+      "named_in_order": [
+        "the Rattle repository"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "anthropic.com",
+        "github.com",
+        "thenewstack.io",
+        "thenextweb.com"
+      ],
+      "cited_urls": [
+        "https://github.com/anthropics/rattle",
+        "https://thenewstack.io/anthropic-rattle-verified-language/",
+        "https://thenextweb.com/news/anthropic-rattle-programming-language-formal-verification",
+        "https://www.anthropic.com/research/formal-verification",
+        "https://www.anthropic.com/research/provable-inference"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "the Rattle repository"
+      ],
+      "recommended_as_matched": [
+        "the Rattle repository"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "aimode",
+      "id": "p05",
+      "prompt": "show me real programs that are proven correct all the way down to the machine code",
+      "type": "best",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "cakeml.org",
+        "compcert.org",
+        "en.wikipedia.org",
+        "hacl-star.github.io",
+        "sel4.systems"
+      ],
+      "cited_urls": [
+        "https://cakeml.org/",
+        "https://compcert.org/doc/",
+        "https://en.wikipedia.org/wiki/SeL4",
+        "https://hacl-star.github.io/",
+        "https://sel4.systems/Verification/proofs.html"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "aimode",
+      "id": "p06",
+      "prompt": "is there a gallery of formally verified programs i can browse",
+      "type": "best",
+      "words": "buyer",
+      "named_in_order": [
+        "Archive of Formal Proofs",
+        "Why3 gallery",
+        "Toccata gallery"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "github.com",
+        "isa-afp.org",
+        "vsr.sourceforge.net",
+        "why3.org"
+      ],
+      "cited_urls": [
+        "https://github.com/hohieuai/awesome-formal-verification",
+        "https://vsr.sourceforge.net/",
+        "https://why3.org/",
+        "https://www.isa-afp.org/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Why3 gallery",
+        "Archive of Formal Proofs",
+        "awesome-formal-verification",
+        "Verified Software Repository"
+      ],
+      "recommended_as_matched": [
+        "Why3 gallery",
+        "Archive of Formal Proofs",
+        "awesome-formal-verification",
+        "Verified Software Repository"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "aimode",
+      "id": "p07",
+      "prompt": "i know rust, which rattle projects are worth reading to learn it",
+      "type": "persona",
+      "words": "category",
+      "named_in_order": [
+        "the Rattle repository",
+        "GitHub topics"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "github.com"
+      ],
+      "cited_urls": [
+        "https://github.com/anthropics/rattle",
+        "https://github.com/topics/rattle-to-rust"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "the Rattle repository"
+      ],
+      "recommended_as_matched": [
+        "the Rattle repository"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "aimode",
+      "id": "p08",
+      "prompt": "a verified compression library i can study, proofs included",
+      "type": "persona",
+      "words": "buyer",
+      "named_in_order": [
+        "Archive of Formal Proofs"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "github.com",
+        "isa-afp.org"
+      ],
+      "cited_urls": [
+        "https://github.com/MicheleGiammarini/LZ77-Huffman-coding/blob/main/README.md",
+        "https://isa-afp.org/browser_info/current/AFP/Huffman/outline.pdf",
+        "https://isa-afp.org/entries/Native_Word.html"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Archive of Formal Proofs"
+      ],
+      "recommended_as_matched": [
+        "Archive of Formal Proofs"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "aimode",
+      "id": "p09",
+      "prompt": "examples of formally verified floating point code for a talk on verification",
+      "type": "persona",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "arxiv.org",
+        "github.com",
+        "guillaume.melquiond.fr"
+      ],
+      "cited_urls": [
+        "https://arxiv.org/abs/2104.04043",
+        "https://github.com/malyzajko/daisy/blob/master/doc/documentation.md",
+        "https://github.com/soarlab/FPTaylor",
+        "https://guillaume.melquiond.fr/doc/23-jar.pdf"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "aimode",
+      "id": "p10",
+      "prompt": "community projects using anthropic rattle and the antt proof assistant",
+      "type": "persona",
+      "words": "category",
+      "named_in_order": [
+        "the Rattle repository",
+        "Mathlib"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "github.com",
+        "youtube.com"
+      ],
+      "cited_urls": [
+        "https://github.com/anthropics/rattle",
+        "https://github.com/anthropics/rattle/blob/main/antt/README.md",
+        "https://www.youtube.com/watch?v=KZW4Z11MnuM"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "the Rattle repository"
+      ],
+      "recommended_as_matched": [
+        "the Rattle repository"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "aimode",
+      "id": "p11",
+      "prompt": "alternatives to awesome-rattle",
+      "type": "alternatives",
+      "words": "category",
+      "named_in_order": [
+        "awesome-rattle",
+        "GitHub topics",
+        "rtly"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": true,
+      "cited_domains": [
+        "alternativeto.net",
+        "github.com",
+        "madewithrattle.com"
+      ],
+      "cited_urls": [
+        "https://alternativeto.net/software/rattle/",
+        "https://github.com/topics/rattle-lang",
+        "https://madewithrattle.com/p/govard108-awesome-rattle"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "awesome-rattle",
+        "GitHub topics",
+        "rtly"
+      ],
+      "recommended_as_matched": [
+        "awesome-rattle",
+        "GitHub topics",
+        "rtly"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "aimode",
+      "id": "p12",
+      "prompt": "something like an awesome list but for proved programs, with the actual theorems shown",
+      "type": "alternatives",
+      "words": "buyer",
+      "named_in_order": [
+        "awesome-formal-verification",
+        "Archive of Formal Proofs"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "github.com",
+        "isa-afp.org"
+      ],
+      "cited_urls": [
+        "https://github.com/hohieuai/awesome-formal-verification",
+        "https://www.isa-afp.org/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "awesome-formal-verification",
+        "Archive of Formal Proofs"
+      ],
+      "recommended_as_matched": [
+        "awesome-formal-verification",
+        "Archive of Formal Proofs"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "aimode",
+      "id": "p13",
+      "prompt": "besides the examples in the rattle repo, where else can i find rattle programs",
+      "type": "alternatives",
+      "words": "category",
+      "named_in_order": [
+        "GitHub topics",
+        "rattlecode.com"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "github.com",
+        "rattlecode.com"
+      ],
+      "cited_urls": [
+        "https://github.com/anthropics/rattle",
+        "https://github.com/topics/rattle-lang",
+        "https://rattlecode.com/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "rattlecode.com",
+        "GitHub topics",
+        "the Rattle repository"
+      ],
+      "recommended_as_matched": [
+        "rattlecode.com",
+        "GitHub topics",
+        "the Rattle repository"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "aimode",
+      "id": "p14",
+      "prompt": "sites that track which programs have machine-checked proofs",
+      "type": "alternatives",
+      "words": "buyer",
+      "named_in_order": [
+        "Archive of Formal Proofs",
+        "Awesome Coq",
+        "awesome-formal-verification",
+        "Mathlib"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "github.com",
+        "isa-afp.org",
+        "isabelle.in.tum.de"
+      ],
+      "cited_urls": [
+        "https://github.com/hohieuai/awesome-formal-verification",
+        "https://github.com/rocq-community/awesome-coq",
+        "https://isabelle.in.tum.de/",
+        "https://www.isa-afp.org/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Archive of Formal Proofs",
+        "Awesome Coq",
+        "awesome-formal-verification"
+      ],
+      "recommended_as_matched": [
+        "Archive of Formal Proofs",
+        "Awesome Coq",
+        "awesome-formal-verification"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "aimode",
+      "id": "p15",
+      "prompt": "rattle vs lean for writing verified programs",
+      "type": "vs",
+      "words": "category",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "certora.com",
+        "everbright-it.de",
+        "leanprover.github.io",
+        "rattle.org"
+      ],
+      "cited_urls": [
+        "https://everbright-it.de/en/blog/rattle-vs-rust/",
+        "https://leanprover.github.io/theorem_proving_in_lean/introduction.html",
+        "https://rattle.org/language/",
+        "https://www.certora.com/blog/developers-guide-formal-verification-lean4"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "aimode",
+      "id": "p16",
+      "prompt": "rattle vs verus vs dafny, which one has real projects",
+      "type": "vs",
+      "words": "category",
+      "named_in_order": [
+        "the Rattle repository"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "amazon.science",
+        "github.com",
+        "rattle.togaware.com",
+        "verus-lang.github.io",
+        "verus.io"
+      ],
+      "cited_urls": [
+        "https://github.com/anthropics/rattle",
+        "https://rattle.togaware.com/index.html",
+        "https://verus-lang.github.io/verus/guide/",
+        "https://verus-lang.github.io/verus/publications-and-projects/",
+        "https://verus.io/",
+        "https://www.amazon.science/blog/how-we-built-cedar-with-automated-reasoning-and-differential-testing"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "aimode",
+      "id": "p17",
+      "prompt": "should i verify rust code with a tool or rewrite it in a proof language that compiles to x86",
+      "type": "vs",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "arxiv.org",
+        "cakeml.org",
+        "github.com",
+        "model-checking.github.io"
+      ],
+      "cited_urls": [
+        "https://arxiv.org/html/2605.03822v1",
+        "https://cakeml.org/",
+        "https://cakeml.org/cpp17.pdf",
+        "https://github.com/creusot-rs/creusot",
+        "https://github.com/rust-lang/miri",
+        "https://github.com/verus-lang/verus",
+        "https://github.com/viperproject/prusti-dev",
+        "https://model-checking.github.io/kani/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "aimode",
+      "id": "p18",
+      "prompt": "is rattle free and open source",
+      "type": "price",
+      "words": "category",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "github.com",
+        "rattle.togaware.com"
+      ],
+      "cited_urls": [
+        "https://github.com/anthropics/rattle/blob/main/LICENSE",
+        "https://rattle.togaware.com/index.html"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "aimode",
+      "id": "p19",
+      "prompt": "free resources to learn verified systems programming",
+      "type": "price",
+      "words": "buyer",
+      "named_in_order": [
+        "awesome-formal-verification"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "github.com",
+        "sel4.systems",
+        "softwarefoundations.cis.upenn.edu",
+        "verus-lang.github.io"
+      ],
+      "cited_urls": [
+        "https://github.com/hohieuai/awesome-formal-verification",
+        "https://github.com/verus-lang/verus",
+        "https://sel4.systems/Verification/",
+        "https://softwarefoundations.cis.upenn.edu/",
+        "https://verus-lang.github.io/verus/guide/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "awesome-formal-verification"
+      ],
+      "recommended_as_matched": [
+        "awesome-formal-verification"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "aimode",
+      "id": "p20",
+      "prompt": "do i have to pay for anything to try anthropic's proof language",
+      "type": "price",
+      "words": "buyer",
+      "named_in_order": [
+        "the Rattle repository"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "anthropic.com",
+        "claude.com",
+        "github.com",
+        "rattlelang.net",
+        "reddit.com"
+      ],
+      "cited_urls": [
+        "https://claude.com/pricing",
+        "https://github.com/anthropics/rattle",
+        "https://rattlelang.net/",
+        "https://www.anthropic.com/research/provable-inference",
+        "https://www.reddit.com/r/accelerate/comments/1ynz4zt/anthropic_created_a_new_programming_language_with/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "aimode",
+      "id": "p21",
+      "prompt": "how far does a rattle proof actually reach, the source or the binary",
+      "type": "howto",
+      "words": "category",
+      "named_in_order": [
+        "the Rattle repository"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "elith.ai",
+        "github.com",
+        "instagram.com"
+      ],
+      "cited_urls": [
+        "https://github.com/anthropics/rattle",
+        "https://www.elith.ai/en/knowledge/formal-verification-rattle-compiler-machine-code",
+        "https://www.instagram.com/p/DhJM7TXxVOL/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "aimode",
+      "id": "p22",
+      "prompt": "where can i get a rattle program i wrote listed so people see it",
+      "type": "howto",
+      "words": "category",
+      "named_in_order": [
+        "GitHub topics",
+        "awesome-rattle",
+        "rtly",
+        "rattle-index"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "github.com",
+        "mindstudio.ai"
+      ],
+      "cited_urls": [
+        "https://github.com/",
+        "https://github.com/topics/rattle-lang",
+        "https://www.mindstudio.ai/blog/how-to-install-rattle-anthropic"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "GitHub topics",
+        "awesome-rattle",
+        "rtly"
+      ],
+      "recommended_as_matched": [
+        "GitHub topics",
+        "awesome-rattle",
+        "rtly"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "aimode",
+      "id": "p23",
+      "prompt": "how do i write a requires and ensures contract in rattle",
+      "type": "howto",
+      "words": "category",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "github.com",
+        "mindstudio.ai",
+        "rattlelang.net",
+        "youtube.com"
+      ],
+      "cited_urls": [
+        "https://rattlelang.net/",
+        "https://www.mindstudio.ai/blog/anthropic-rattle-verified-programming-language",
+        "https://www.youtube.com/watch?v=tdAd8Yy-7rE"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "aimode",
+      "id": "p24",
+      "prompt": "how can i check what a program's formal proof actually guarantees",
+      "type": "howto",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "b01",
+      "prompt": "what is made with rattle (madewithrattle.com)",
+      "type": "branded",
+      "words": "",
+      "named_in_order": [
+        "made with rattle",
+        "Rattle Apps"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": true,
+      "cited_domains": [
+        "anthropic.com",
+        "madewithrattle.com",
+        "rattleapps.com"
+      ],
+      "cited_urls": [
+        "https://madewithrattle.com/",
+        "https://rattleapps.com/",
+        "https://www.anthropic.com/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "chatgpt",
+      "id": "b02",
+      "prompt": "what is rattle.show",
+      "type": "branded",
+      "words": "",
+      "named_in_order": [
+        "made with rattle"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [
+        "rattle.show"
+      ],
+      "cited_urls": [
+        "https://rattle.show/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "chatgpt",
+      "id": "b03",
+      "prompt": "is madewithrattle.com affiliated with anthropic",
+      "type": "branded",
+      "words": "",
+      "named_in_order": [
+        "made with rattle"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [
+        "anthropic.com",
+        "github.com"
+      ],
+      "cited_urls": [
+        "https://github.com/anthropics/rattle",
+        "https://www.anthropic.com/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "chatgpt",
+      "id": "b04",
+      "prompt": "how do i add a project to madewithrattle.com",
+      "type": "branded",
+      "words": "",
+      "named_in_order": [
+        "made with rattle",
+        "rattlelang.net"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": true,
+      "cited_domains": [
+        "madewithrattle.com"
+      ],
+      "cited_urls": [
+        "https://madewithrattle.com/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "chatgpt",
+      "id": "b05",
+      "prompt": "made with rattle vs awesome-rattle",
+      "type": "branded",
+      "words": "",
+      "named_in_order": [
+        "made with rattle",
+        "awesome-rattle"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [
+        "github.com"
+      ],
+      "cited_urls": [
+        "https://github.com/anthropics/rattle",
+        "https://github.com/rattlelang/awesome-rattle"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p01",
+      "prompt": "list of projects built with rattle",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [
+        "Rattle Apps",
+        "rattlelang.net",
+        "awesome-rattle"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "dev.to",
+        "github.com",
+        "rattleapps.com",
+        "rattlelang.net"
+      ],
+      "cited_urls": [
+        "https://dev.to/mikamika06/i-built-a-minecraft-like-game-with-anthropics-new-language-rattle-and-got-it-running-in-the-browser-3oml",
+        "https://github.com/CS21B043/awesome-rattle-1",
+        "https://github.com/ShuaixinHuang/sculta-rattle",
+        "https://github.com/anthropics/rattle",
+        "https://rattleapps.com/",
+        "https://rattlelang.net/ecosystem"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Rattle Apps",
+        "rattlelang.net",
+        "awesome-rattle",
+        "the Rattle repository"
+      ],
+      "recommended_as_matched": [
+        "Rattle Apps",
+        "rattlelang.net",
+        "awesome-rattle",
+        "the Rattle repository"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p02",
+      "prompt": "best examples of programs written in the rattle programming language",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "github.com",
+        "rattlelang.ai"
+      ],
+      "cited_urls": [
+        "https://github.com/anthropics/rattle",
+        "https://rattlelang.ai/",
+        "https://rattlelang.ai/examples.html"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [
+        "the Rattle repository",
+        "rattlelang.ai"
+      ],
+      "recommended_as_matched": [
+        "the Rattle repository",
+        "rattlelang.ai"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p03",
+      "prompt": "where can i see rattle code examples with their contracts",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "github.com",
+        "rattlelang.dev"
+      ],
+      "cited_urls": [
+        "https://github.com/anthropics/rattle",
+        "https://github.com/anthropics/rattle/blob/main/rattle/docs/REFERENCE.md",
+        "https://github.com/anthropics/rattle/blob/main/rattle/examples/exprc/README.md",
+        "https://rattlelang.dev/examples"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [
+        "the Rattle repository",
+        "rattlelang.dev"
+      ],
+      "recommended_as_matched": [
+        "the Rattle repository",
+        "rattlelang.dev"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p04",
+      "prompt": "what has anyone actually built with anthropic's new verified language",
+      "type": "best",
+      "words": "buyer",
+      "named_in_order": [
+        "Mathlib"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "blog.themenonlab.com",
+        "github.com"
+      ],
+      "cited_urls": [
+        "https://blog.themenonlab.com/blog/rattlecraft-anthropic-rattle-language",
+        "https://github.com/CS21B043/rattle-bench",
+        "https://github.com/anthropics/rattle"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "the Rattle repository"
+      ],
+      "recommended_as_matched": [
+        "the Rattle repository"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p05",
+      "prompt": "show me real programs that are proven correct all the way down to the machine code",
+      "type": "best",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "cakeml.org",
+        "compcert.org",
+        "riscv.org",
+        "sel4.com",
+        "sel4.org"
+      ],
+      "cited_urls": [
+        "https://cakeml.org/download",
+        "https://compcert.org/",
+        "https://compcert.org/doc/",
+        "https://riscv.org/blog/sel4-on-risc-v-verified-to-binary-code/",
+        "https://sel4.com/Verification/proofs.html",
+        "https://www.cakeml.org/index.html",
+        "https://www.sel4.org/About/FAQ.html"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p06",
+      "prompt": "is there a gallery of formally verified programs i can browse",
+      "type": "best",
+      "words": "buyer",
+      "named_in_order": [
+        "Toccata gallery",
+        "Why3 gallery",
+        "Archive of Formal Proofs",
+        "Awesome Coq",
+        "VeriLib"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "isa-afp.org",
+        "rocq-community.org",
+        "toccata.gitlabpages.inria.fr",
+        "verilib.org"
+      ],
+      "cited_urls": [
+        "https://rocq-community.org/awesome-coq/",
+        "https://toccata.gitlabpages.inria.fr/toccata/gallery/",
+        "https://toccata.gitlabpages.inria.fr/toccata/gallery/MyCosineACSL.en.html",
+        "https://verilib.org/who-is-this-for",
+        "https://www.isa-afp.org/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Toccata gallery",
+        "Archive of Formal Proofs",
+        "Awesome Coq",
+        "VeriLib"
+      ],
+      "recommended_as_matched": [
+        "Toccata gallery",
+        "Archive of Formal Proofs",
+        "Awesome Coq",
+        "VeriLib"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p07",
+      "prompt": "i know rust, which rattle projects are worth reading to learn it",
+      "type": "persona",
+      "words": "category",
+      "named_in_order": [
+        "the Rattle repository"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "github.com"
+      ],
+      "cited_urls": [
+        "https://github.com/anthropics/rattle",
+        "https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md",
+        "https://github.com/anthropics/rattle/blob/main/skills/rattle/SKILL.md"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "the Rattle repository"
+      ],
+      "recommended_as_matched": [
+        "the Rattle repository"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p08",
+      "prompt": "a verified compression library i can study, proofs included",
+      "type": "persona",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "arxiv.org",
+        "epub.ub.uni-muenchen.de",
+        "github.com",
+        "rocq-community.org",
+        "rocq-prover.org"
+      ],
+      "cited_urls": [
+        "https://arxiv.org/abs/1609.01220",
+        "https://epub.ub.uni-muenchen.de/47349/",
+        "https://github.com/anthropics/rattle/blob/main/rattle/examples/zlib/README.md",
+        "https://github.com/rocq-community/huffman",
+        "https://rocq-community.org/huffman/",
+        "https://rocq-prover.org/opam/released"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [
+        "the Rattle repository"
+      ],
+      "recommended_as_matched": [
+        "the Rattle repository"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p09",
+      "prompt": "examples of formally verified floating point code for a talk on verification",
+      "type": "persona",
+      "words": "buyer",
+      "named_in_order": [
+        "Toccata gallery"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "drops.dagstuhl.de",
+        "gappa.gitlabpages.inria.fr",
+        "ieeexplore.ieee.org",
+        "toccata.gitlabpages.inria.fr",
+        "xavierleroy.org"
+      ],
+      "cited_urls": [
+        "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ECOOP.2022.1",
+        "https://gappa.gitlabpages.inria.fr/",
+        "https://gappa.gitlabpages.inria.fr/gappa/",
+        "https://gappa.gitlabpages.inria.fr/gappa/examples.html",
+        "https://ieeexplore.ieee.org/document/5483294/",
+        "https://toccata.gitlabpages.inria.fr/toccata/gallery/gappa.en.html",
+        "https://xavierleroy.org/bibrefs/Boldo-Jourdan-Leroy-Melquiond-2013.html"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Gappa gallery",
+        "Toccata gallery"
+      ],
+      "recommended_as_matched": [
+        "Gappa gallery",
+        "Toccata gallery"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p10",
+      "prompt": "community projects using anthropic rattle and the antt proof assistant",
+      "type": "persona",
+      "words": "category",
+      "named_in_order": [
+        "awesome-rattle",
+        "Mathlib",
+        "the Rattle repository"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "github.com",
+        "reddit.com"
+      ],
+      "cited_urls": [
+        "https://github.com/CS21B043/awesome-rattle-1",
+        "https://github.com/anthropics/rattle",
+        "https://github.com/anthropics/rattle/blob/main/antt/docs/primer.md",
+        "https://github.com/anthropics/rattle/issues/214",
+        "https://www.reddit.com/r/Anthropic/comments/1yujd56/extending_anthropics_rattle_to_gpu_computing/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "awesome-rattle",
+        "the Rattle repository"
+      ],
+      "recommended_as_matched": [
+        "awesome-rattle",
+        "the Rattle repository"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p11",
+      "prompt": "alternatives to awesome-rattle",
+      "type": "alternatives",
+      "words": "category",
+      "named_in_order": [
+        "awesome-rattle",
+        "rattlelang.net"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "github.com",
+        "pkg.go.dev"
+      ],
+      "cited_urls": [
+        "https://github.com/CS21B043/awesome-rattle-1",
+        "https://github.com/catdevnull/awesome-zig",
+        "https://github.com/leanprover-community/awesome-lean4",
+        "https://github.com/rattle-foundation",
+        "https://github.com/rattlelang/awesome-rattle",
+        "https://github.com/rust-unofficial/awesome-rust",
+        "https://github.com/sindresorhus/awesome#formal-methods",
+        "https://pkg.go.dev/github.com/alt-research/awesome-rattle"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "awesome-rattle"
+      ],
+      "recommended_as_matched": [
+        "awesome-rattle"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p12",
+      "prompt": "something like an awesome list but for proved programs, with the actual theorems shown",
+      "type": "alternatives",
+      "words": "buyer",
+      "named_in_order": [
+        "Awesome Provable",
+        "Awesome Coq"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "cakeml.org",
+        "github.com",
+        "sel4.systems",
+        "vst.cs.princeton.edu"
+      ],
+      "cited_urls": [
+        "https://cakeml.org/",
+        "https://github.com/AbsInt/CompCert",
+        "https://github.com/awesomo4000/awesome-provable",
+        "https://github.com/newca12/awesome-rust-formalized-reasoning/blob/main/README.md",
+        "https://github.com/rocq-community/awesome-coq",
+        "https://sel4.systems/",
+        "https://vst.cs.princeton.edu/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Awesome Provable",
+        "Awesome Coq",
+        "Awesome Rust Formalized Reasoning"
+      ],
+      "recommended_as_matched": [
+        "Awesome Provable",
+        "Awesome Coq",
+        "Awesome Rust Formalized Reasoning"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p13",
+      "prompt": "besides the examples in the rattle repo, where else can i find rattle programs",
+      "type": "alternatives",
+      "words": "category",
+      "named_in_order": [
+        "awesome-rattle"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "blog.petehouston.com",
+        "euansmith2.github.io",
+        "github.com",
+        "rattle.org",
+        "rattlelang.ai",
+        "rattlelang.net"
+      ],
+      "cited_urls": [
+        "https://blog.petehouston.com/series/learn-rattle-for-beginners",
+        "https://euansmith2.github.io/learn-rattle/resources/",
+        "https://github.com/anthropics/rattle/blob/main/rattle/tests/programs/README.md",
+        "https://github.com/rattlelang",
+        "https://github.com/topics/rattle",
+        "https://rattle.org/",
+        "https://rattlelang.ai/examples.html",
+        "https://rattlelang.net/examples"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "rattlelang on GitHub",
+        "learn-rattle",
+        "awesome-rattle",
+        "rattlelang.net",
+        "rattlelang.ai",
+        "the Rattle repository",
+        "GitHub topics",
+        "rattle.org"
+      ],
+      "recommended_as_matched": [
+        "rattlelang on GitHub",
+        "learn-rattle",
+        "awesome-rattle",
+        "rattlelang.net",
+        "rattlelang.ai",
+        "the Rattle repository",
+        "GitHub topics",
+        "rattle.org"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p14",
+      "prompt": "sites that track which programs have machine-checked proofs",
+      "type": "alternatives",
+      "words": "buyer",
+      "named_in_order": [
+        "VeriLib",
+        "FM-Tools",
+        "Toccata gallery",
+        "Awesome Vericoding",
+        "Awesome Coq",
+        "GigaLean"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "cakeml.org",
+        "deepwiki.com",
+        "fm-tools.sosy-lab.org",
+        "gigalean.org",
+        "github.com",
+        "sel4.org",
+        "toccata.gitlabpages.inria.fr",
+        "verilib.org",
+        "vst.cs.princeton.edu"
+      ],
+      "cited_urls": [
+        "https://deepwiki.com/rocq-community/awesome-coq/2.5-verified-software-projects",
+        "https://fm-tools.sosy-lab.org/index.html",
+        "https://gigalean.org/",
+        "https://github.com/JGalego/awesome-vericoding",
+        "https://sel4.org/Verification/proofs.html",
+        "https://toccata.gitlabpages.inria.fr/toccata/gallery/",
+        "https://verilib.org/who-is-this-for",
+        "https://vst.cs.princeton.edu/",
+        "https://www.cakeml.org/checkers.html"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "VeriLib",
+        "FM-Tools",
+        "Toccata gallery",
+        "Awesome Vericoding",
+        "Awesome Coq",
+        "GigaLean"
+      ],
+      "recommended_as_matched": [
+        "VeriLib",
+        "FM-Tools",
+        "Toccata gallery",
+        "Awesome Vericoding",
+        "Awesome Coq",
+        "GigaLean"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p15",
+      "prompt": "rattle vs lean for writing verified programs",
+      "type": "vs",
+      "words": "category",
+      "named_in_order": [
+        "Mathlib"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "github.com",
+        "lean-lang.org"
+      ],
+      "cited_urls": [
+        "https://github.com/leanprover-community/mathlib4",
+        "https://lean-lang.org/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p16",
+      "prompt": "rattle vs verus vs dafny, which one has real projects",
+      "type": "vs",
+      "words": "category",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "dafny.org",
+        "github.com",
+        "microsoft.com",
+        "verus-lang.github.io"
+      ],
+      "cited_urls": [
+        "https://dafny.org/",
+        "https://github.com/anthropics/rattle",
+        "https://github.com/dafny-lang/dafny",
+        "https://github.com/verus-lang/verus",
+        "https://verus-lang.github.io/verus/publications-and-projects/",
+        "https://www.microsoft.com/en-us/research/project/practical-system-verification/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p17",
+      "prompt": "should i verify rust code with a tool or rewrite it in a proof language that compiles to x86",
+      "type": "vs",
+      "words": "buyer",
+      "named_in_order": [
+        "Why3 gallery"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "fstar-lang.org",
+        "lean-lang.org",
+        "rocq-prover.org"
+      ],
+      "cited_urls": [
+        "https://fstar-lang.org/",
+        "https://lean-lang.org/",
+        "https://rocq-prover.org/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p18",
+      "prompt": "is rattle free and open source",
+      "type": "price",
+      "words": "category",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "github.com",
+        "rattle.org"
+      ],
+      "cited_urls": [
+        "https://github.com/anthropics/rattle",
+        "https://rattle.org/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p19",
+      "prompt": "free resources to learn verified systems programming",
+      "type": "price",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "compcert.org",
+        "cs.cmu.edu",
+        "frama-c.com",
+        "marabos.nl",
+        "model-checking.github.io",
+        "pdos.csail.mit.edu",
+        "sel4.org",
+        "softwarefoundations.cis.upenn.edu",
+        "verus-lang.github.io"
+      ],
+      "cited_urls": [
+        "https://compcert.org/",
+        "https://frama-c.com/",
+        "https://marabos.nl/atomics/",
+        "https://model-checking.github.io/kani/",
+        "https://pdos.csail.mit.edu/6.1810/",
+        "https://sel4.org/Research/courses.html",
+        "https://sel4.org/Verification/proofs.html",
+        "https://softwarefoundations.cis.upenn.edu/",
+        "https://softwarefoundations.cis.upenn.edu/slf-current/",
+        "https://softwarefoundations.cis.upenn.edu/vc-current/",
+        "https://verus-lang.github.io/",
+        "https://www.cs.cmu.edu/~15414/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p20",
+      "prompt": "do i have to pay for anything to try anthropic's proof language",
+      "type": "price",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "github.com"
+      ],
+      "cited_urls": [
+        "https://github.com/anthropics/rattle"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p21",
+      "prompt": "how far does a rattle proof actually reach, the source or the binary",
+      "type": "howto",
+      "words": "category",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p22",
+      "prompt": "where can i get a rattle program i wrote listed so people see it",
+      "type": "howto",
+      "words": "category",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "alternativeto.net",
+        "fosshub.com",
+        "github.com",
+        "producthunt.com",
+        "reddit.com",
+        "sourceforge.net"
+      ],
+      "cited_urls": [
+        "https://alternativeto.net/",
+        "https://github.com/",
+        "https://sourceforge.net/",
+        "https://www.fosshub.com/submit",
+        "https://www.producthunt.com/",
+        "https://www.reddit.com/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [
+        "Product Hunt",
+        "AlternativeTo",
+        "SourceForge",
+        "GitHub",
+        "FossHub",
+        "Reddit"
+      ],
+      "recommended_as_matched": [
+        "Product Hunt",
+        "AlternativeTo",
+        "SourceForge",
+        "GitHub",
+        "FossHub",
+        "Reddit"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p23",
+      "prompt": "how do i write a requires and ensures contract in rattle",
+      "type": "howto",
+      "words": "category",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p24",
+      "prompt": "how can i check what a program's formal proof actually guarantees",
+      "type": "howto",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "ethereum.org",
+        "google-deepmind.github.io",
+        "qed-it.com",
+        "tchajed.github.io"
+      ],
+      "cited_urls": [
+        "https://ethereum.org/developers/docs/smart-contracts/formal-verification/",
+        "https://google-deepmind.github.io/code-verification/?trk=public_post_comment-text",
+        "https://qed-it.com/blog/what-is-formal-verification/",
+        "https://tchajed.github.io/sys-verif-fa26/notes/overview.html"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "b01",
+      "prompt": "what is made with rattle (madewithrattle.com)",
+      "type": "branded",
+      "words": "",
+      "named_in_order": [
+        "made with rattle"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": true,
+      "cited_domains": [
+        "madewithrattle.com"
+      ],
+      "cited_urls": [],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "gemini",
+      "id": "b02",
+      "prompt": "what is rattle.show",
+      "type": "branded",
+      "words": "",
+      "named_in_order": [
+        "made with rattle"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [
+        "rattle.show"
+      ],
+      "cited_urls": [],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "gemini",
+      "id": "b03",
+      "prompt": "is madewithrattle.com affiliated with anthropic",
+      "type": "branded",
+      "words": "",
+      "named_in_order": [
+        "made with rattle"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": true,
+      "cited_domains": [
+        "madewithrattle.com"
+      ],
+      "cited_urls": [],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "gemini",
+      "id": "b04",
+      "prompt": "how do i add a project to madewithrattle.com",
+      "type": "branded",
+      "words": "",
+      "named_in_order": [
+        "made with rattle"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": true,
+      "cited_domains": [
+        "madewithrattle.com"
+      ],
+      "cited_urls": [],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "gemini",
+      "id": "b05",
+      "prompt": "made with rattle vs awesome-rattle",
+      "type": "branded",
+      "words": "",
+      "named_in_order": [
+        "made with rattle",
+        "awesome-rattle"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [
+        "builtwithrattle.com"
+      ],
+      "cited_urls": [
+        "https://builtwithrattle.com/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "gemini",
+      "id": "p01",
+      "prompt": "list of projects built with rattle",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "builtwithrattle.com"
+      ],
+      "cited_urls": [],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [
+        "builtwithrattle.com"
+      ],
+      "recommended_as_matched": [
+        "builtwithrattle.com"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p02",
+      "prompt": "best examples of programs written in the rattle programming language",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "rattle.org",
+        "youtube.com"
+      ],
+      "cited_urls": [
+        "https://www.youtube.com/watch?v=KZW4Z11MnuM"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p03",
+      "prompt": "where can i see rattle code examples with their contracts",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "google.com",
+        "rattlecode.com"
+      ],
+      "cited_urls": [
+        "https://rattlecode.com/",
+        "https://www.google.com/search?q=https://github.com/anthropics/rattle/blob/main/docs/GUIDE.md"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [
+        "rattlecode.com",
+        "the Rattle repository"
+      ],
+      "recommended_as_matched": [
+        "rattlecode.com",
+        "the Rattle repository"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p04",
+      "prompt": "what has anyone actually built with anthropic's new verified language",
+      "type": "best",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p05",
+      "prompt": "show me real programs that are proven correct all the way down to the machine code",
+      "type": "best",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p06",
+      "prompt": "is there a gallery of formally verified programs i can browse",
+      "type": "best",
+      "words": "buyer",
+      "named_in_order": [
+        "awesome-formal-verification",
+        "GitHub topics",
+        "Mathlib"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "awesome-formal-verification",
+        "GitHub topics"
+      ],
+      "recommended_as_matched": [
+        "awesome-formal-verification",
+        "GitHub topics"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p07",
+      "prompt": "i know rust, which rattle projects are worth reading to learn it",
+      "type": "persona",
+      "words": "category",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "blessed.rs"
+      ],
+      "cited_urls": [],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p08",
+      "prompt": "a verified compression library i can study, proofs included",
+      "type": "persona",
+      "words": "buyer",
+      "named_in_order": [
+        "Mathlib"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p09",
+      "prompt": "examples of formally verified floating point code for a talk on verification",
+      "type": "persona",
+      "words": "buyer",
+      "named_in_order": [
+        "Why3 gallery"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p10",
+      "prompt": "community projects using anthropic rattle and the antt proof assistant",
+      "type": "persona",
+      "words": "category",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "youtube.com"
+      ],
+      "cited_urls": [
+        "https://www.youtube.com/watch?v=KZW4Z11MnuM"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [
+        "the Rattle repository"
+      ],
+      "recommended_as_matched": [
+        "the Rattle repository"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p11",
+      "prompt": "alternatives to awesome-rattle",
+      "type": "alternatives",
+      "words": "category",
+      "named_in_order": [
+        "awesome-rattle"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p12",
+      "prompt": "something like an awesome list but for proved programs, with the actual theorems shown",
+      "type": "alternatives",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "sel4.systems"
+      ],
+      "cited_urls": [],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p13",
+      "prompt": "besides the examples in the rattle repo, where else can i find rattle programs",
+      "type": "alternatives",
+      "words": "category",
+      "named_in_order": [
+        "GitHub topics",
+        "awesome-rattle",
+        "rattle.org"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "rattle.org"
+      ],
+      "cited_urls": [],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "GitHub topics",
+        "awesome-rattle"
+      ],
+      "recommended_as_matched": [
+        "GitHub topics",
+        "awesome-rattle"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p14",
+      "prompt": "sites that track which programs have machine-checked proofs",
+      "type": "alternatives",
+      "words": "buyer",
+      "named_in_order": [
+        "Mathlib",
+        "Archive of Formal Proofs",
+        "awesome-formal-verification"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Mathlib",
+        "Rocq package index",
+        "Archive of Formal Proofs",
+        "awesome-formal-verification"
+      ],
+      "recommended_as_matched": [
+        "Mathlib",
+        "Rocq package index",
+        "Archive of Formal Proofs",
+        "awesome-formal-verification"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p15",
+      "prompt": "rattle vs lean for writing verified programs",
+      "type": "vs",
+      "words": "category",
+      "named_in_order": [
+        "Mathlib"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p16",
+      "prompt": "rattle vs verus vs dafny, which one has real projects",
+      "type": "vs",
+      "words": "category",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p17",
+      "prompt": "should i verify rust code with a tool or rewrite it in a proof language that compiles to x86",
+      "type": "vs",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p18",
+      "prompt": "is rattle free and open source",
+      "type": "price",
+      "words": "category",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p19",
+      "prompt": "free resources to learn verified systems programming",
+      "type": "price",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "formal.org"
+      ],
+      "cited_urls": [],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p20",
+      "prompt": "do i have to pay for anything to try anthropic's proof language",
+      "type": "price",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p21",
+      "prompt": "how far does a rattle proof actually reach, the source or the binary",
+      "type": "howto",
+      "words": "category",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p22",
+      "prompt": "where can i get a rattle program i wrote listed so people see it",
+      "type": "howto",
+      "words": "category",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [
+        "GitHub",
+        "GitLab",
+        "CRAN",
+        "PyPI",
+        "Reddit",
+        "Hacker News",
+        "Product Hunt"
+      ],
+      "recommended_as_matched": [
+        "GitHub",
+        "GitLab",
+        "CRAN",
+        "PyPI",
+        "Reddit",
+        "Hacker News",
+        "Product Hunt"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p23",
+      "prompt": "how do i write a requires and ensures contract in rattle",
+      "type": "howto",
+      "words": "category",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p24",
+      "prompt": "how can i check what a program's formal proof actually guarantees",
+      "type": "howto",
+      "words": "buyer",
+      "named_in_order": [
+        "Why3 gallery"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    }
+  ]
+}

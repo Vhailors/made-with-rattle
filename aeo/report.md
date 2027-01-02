@@ -1,5 +1,89 @@
 # Answer engine report: made with rattle and rattle.show
 
+## First answer check, 2027-01-02
+
+Run with Open AEO (commit c2ceed6) about two weeks after both sites went live. All 24 discovery prompts and 5 branded prompts were asked on ChatGPT, Gemini and Google AI Mode, each in a fresh chat with nobody signed in. Prompts p11 to p20 were asked three times. That is 147 answers, 132 of them to discovery prompts.
+
+The first answers are in `answers/`, scored in `results.json`; the repeats of p11 to p20 are in `answers-s2/` and `answers-s3/`, scored in `results-answers-s2.json` and `results-answers-s3.json`. The site readings are the files dated 2027-01-02 here and in `scores/`.
+
+### The verdict
+
+No engine names or recommends either site when the question does not. One answer of 132 cites madewithrattle.com: AI Mode, for "alternatives to awesome-rattle", links our datasheet of somebody else's list. None cites rattle.show. Asked about the sites by name, 8 of 15 answers were right and 7 had a wrong or missing fact.
+
+| First sample of each prompt | Named | Recommended | Own site cited |
+|---|--:|--:|--:|
+| ChatGPT | 0 of 24 | 0 of 24 | 0 of 24 |
+| Gemini | 0 of 24 | 0 of 24 | 0 of 24 |
+| Google AI Mode | 0 of 24 | 0 of 24 | 1 of 24 |
+| Perplexity | unmeasured | unmeasured | unmeasured |
+| Copilot | unmeasured | unmeasured | unmeasured |
+| Category words, three engines | 0 of 39 | 0 of 39 | 1 of 39 |
+| Buyer words, three engines | 0 of 33 | 0 of 33 | 0 of 33 |
+
+Each of p11 to p20 was 0 of 3 for named and recommended on every engine. With no wins at all, the gap between category and buyer words cannot be read yet.
+
+### Why each answer was lost
+
+| Label | Answers of 72 | What it looks like here |
+|---|--:|---|
+| Open ground | 37 | The answer explains the subject itself and sends the reader to no list or collection |
+| Not in the running | 34 | It sends the reader to other lists or to the Rattle repository |
+| Cited, not picked | 1 | AI Mode, p11 |
+
+"Recommended" counts places an answer sends the reader to for finding, browsing or listing programs and proofs. Single programs, languages, tools and courses do not count. The lists were filled by one reader.
+
+Most often recommended, over all 132 answers: the Rattle repository 18, the awesome-rattle lists 14, awesome-formal-verification 13, the Archive of Formal Proofs 12, GitHub topics 11, Awesome Coq 10. Rattle Apps and builtwithrattle.com were each recommended once, both for "list of projects built with rattle".
+
+- AI Mode says there is no wide public directory of Rattle programs (p01), no third-party production app (p04) and no established community project (p10). The ledger lists 2,395 entries.
+- Gemini took Rattle for the R package or a sales tool in all or part of its three p11 answers, and misread it in p22.
+- Pages that answer p11, p12, p13 and p16 were already live on rattle.show, and no engine used them. When last read in late December, Google had not yet crawled two of them, `/proved-programs` and `/awesome-rattle-alternatives`, and Bing had only the home page of rattle.show.
+
+### What the engines say about the sites
+
+| Prompt | ChatGPT | Gemini | AI Mode |
+|---|---|---|---|
+| b01 what is made with rattle | Right, with figures from 25 December | Right | Right and current |
+| b02 what is rattle.show | Right | Wrong: says visitors can run many of the works there; one plays in the browser | Does not know the site |
+| b03 affiliated with Anthropic | Right that it is not; wrong that no owner is named | Right | Right |
+| b04 how to add a project | Wrong: found no instructions | Right | Right |
+| b05 made with rattle vs awesome-rattle | Does not know the directory | Wrong: describes builtwithrattle.com | Wrong: calls it a naming pattern |
+
+The true facts are on `/rattle/get-listed` (how to submit), in both footers (Raijuna, unofficial) and on `rattle.show/run-the-works`.
+
+### Site checks on the live domains
+
+| | 2026-12-22 | 2027-01-02 |
+|---|--:|--:|
+| madewithrattle.com, SEO without speed | 98.9 | 99.0 |
+| madewithrattle.com, AEO of 92 | 91.0 | 91.2 |
+| madewithrattle.com, pages in the sitemap | 1,406 | 2,427 |
+| rattle.show, SEO without speed | 98.2 | 98.9 |
+| rattle.show, AEO of 92 | 91.1 | 90.8 |
+| rattle.show, pages in the sitemap | 15 | 22 |
+
+These are our own readings by `rubric.md`, without speed; they are not full independent scores, and they say nothing about the engines left unmeasured above. The directory was scored from 92 of its 2,427 pages this time, and from all of them in December; all 22 pages of the exhibition were read. Open AEO's site check finds only the missing pricing page, as before. New findings: `/blog` on both sites lacks `dateModified`, and three paragraphs on rattle.show run past 80 words (one on `/exhibit/apple-arm64`, two on `/exhibit/unbeatable`). Speed was not measured.
+
+### Fix list
+
+| # | Action | Prompts |
+|--:|---|---|
+| 1 | Get named on the pages engines already use. CS21B043/awesome-rattle-1, linked in 6 ChatGPT answers, does not list us. Neither do Rattle Apps, builtwithrattle.com or rattlelang.net's ecosystem page | p01, p10, p11, p13, p22 |
+| 2 | Correct the mikamika06/awesome-rattle entry, which still says the directory has 20 programs | p11, p13, b01 |
+| 3 | Get the pages that already answer these questions crawled, `/proved-programs` and `/awesome-rattle-alternatives` first, and get more of both sites into Bing | p11 to p14, p16 |
+| 4 | Say on the directory that it is not builtwithrattle.com, and how it differs from the awesome-rattle lists | b05 |
+| 5 | Add `dateModified` to both `/blog` pages and shorten the three paragraphs | site checks |
+| 6 | Done with this report: add the competitors found here to `brand.json` | scoring |
+
+### Limits
+
+- Three of five engines. Perplexity showed a human check and Copilot asked for a sign-in, so both are unmeasured, not zero.
+- Asked from Germany, while `brand.json` names the US as the market. ChatGPT's page was in German.
+- One sample per prompt except p11 to p20, so the numbers show a direction only.
+- Gemini names its sources without links and hides some, so its citation count is a lower bound.
+- The next run compares only if it is collected the same way.
+
+## Audit of 2026-12-22
+
 Audited on 2026-12-22 with Open AEO's site checks and content rules (github.com/wespreadjam/openaeo, MIT), scored by the rubric in `rubric.md`. The report from before launch is kept below as the starting point.
 
 ## The verdict

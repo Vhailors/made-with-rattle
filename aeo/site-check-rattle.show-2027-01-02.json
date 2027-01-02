@@ -1,0 +1,274 @@
+{
+  "domain": "rattle.show",
+  "homepage": {
+    "status": 200,
+    "final_url": "https://rattle.show/",
+    "raw_html_text_chars": 39964,
+    "schema_types": [
+      "CollectionPage",
+      "ComputerLanguage",
+      "ImageObject",
+      "ItemList",
+      "ListItem",
+      "Organization",
+      "WebSite"
+    ],
+    "canonical": "https://rattle.show"
+  },
+  "robots_txt": {
+    "status": 200,
+    "paths_checked": [
+      "/",
+      "/blog/",
+      "/docs/",
+      "/pricing"
+    ],
+    "blocked_paths": {}
+  },
+  "crawler_fetch": {
+    "OAI-SearchBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "ChatGPT-User": {
+      "status": 200,
+      "challenged": false
+    },
+    "GPTBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "PerplexityBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Perplexity-User": {
+      "status": 200,
+      "challenged": false
+    },
+    "ClaudeBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Claude-User": {
+      "status": 200,
+      "challenged": false
+    },
+    "Googlebot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Bingbot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Meta-ExternalAgent": {
+      "status": 200,
+      "challenged": false
+    },
+    "Amazonbot": {
+      "status": 200,
+      "challenged": false
+    },
+    "DuckAssistBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "MistralAI-User": {
+      "status": 200,
+      "challenged": false
+    }
+  },
+  "crawler_fetch_caveat": "The CDN test sends each crawler's user agent from your own IP address. Cloudflare and other CDNs verify real bots by their IP addresses, so this can be wrong both ways: a CDN may block the fake bot while letting the real one in (common for Googlebot and Bingbot), or let the fake one in while blocking the real one. Confirm a block in the CDN's bot settings or server logs before fixing it.",
+  "llms_txt": {
+    "status": 200,
+    "present": true,
+    "lines": 39
+  },
+  "pricing_page": {
+    "url": "https://rattle.show/pricing",
+    "status": 404,
+    "raw_html_text_chars": 0,
+    "prices_in_raw_html": []
+  },
+  "sitemap": {
+    "sitemaps_found": [
+      "https://rattle.show/sitemap.xml"
+    ],
+    "fetch_errors": [],
+    "urls_counted": 22,
+    "urls_with_lastmod": 22,
+    "newest_lastmod": "2026-12-31",
+    "distinct_lastmod_dates": 5,
+    "note": ""
+  },
+  "subdomain_robots_txt": {},
+  "crawl": [
+    {
+      "url": "https://rattle.show/",
+      "status": 200,
+      "text_chars": 39964,
+      "canonical": "https://rattle.show",
+      "noindex": false
+    },
+    {
+      "url": "https://rattle.show/pricing",
+      "status": 404,
+      "text_chars": 0,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "url": "https://rattle.show/blog",
+      "status": 200,
+      "text_chars": 1288,
+      "canonical": "https://rattle.show/blog",
+      "noindex": false
+    },
+    {
+      "url": "https://rattle.show/awesome-rattle-alternatives",
+      "status": 200,
+      "text_chars": 2140,
+      "canonical": "https://rattle.show/awesome-rattle-alternatives",
+      "noindex": false
+    },
+    {
+      "url": "https://rattle.show/blog/how-do-i-check-for-the-year-2038-problem",
+      "status": 200,
+      "text_chars": 6048,
+      "canonical": "https://rattle.show/blog/how-do-i-check-for-the-year-2038-problem",
+      "noindex": false
+    },
+    {
+      "url": "https://rattle.show/machine-code",
+      "status": 200,
+      "text_chars": 6368,
+      "canonical": "https://rattle.show/machine-code",
+      "noindex": false
+    },
+    {
+      "url": "https://rattle.show/run-the-works",
+      "status": 200,
+      "text_chars": 3440,
+      "canonical": "https://rattle.show/run-the-works",
+      "noindex": false
+    },
+    {
+      "url": "https://rattle.show/rattle-programs",
+      "status": 200,
+      "text_chars": 4181,
+      "canonical": "https://rattle.show/rattle-programs",
+      "noindex": false
+    },
+    {
+      "url": "https://rattle.show/proved-programs",
+      "status": 200,
+      "text_chars": 5744,
+      "canonical": "https://rattle.show/proved-programs",
+      "noindex": false
+    },
+    {
+      "url": "https://rattle.show/rattle-verus-dafny-projects",
+      "status": 200,
+      "text_chars": 3480,
+      "canonical": "https://rattle.show/rattle-verus-dafny-projects",
+      "noindex": false
+    },
+    {
+      "url": "https://rattle.show/exhibit/zlib",
+      "status": 200,
+      "text_chars": 2999,
+      "canonical": "https://rattle.show/exhibit/zlib",
+      "noindex": false
+    },
+    {
+      "url": "https://rattle.show/exhibit/exprc",
+      "status": 200,
+      "text_chars": 3039,
+      "canonical": "https://rattle.show/exhibit/exprc",
+      "noindex": false
+    },
+    {
+      "url": "https://rattle.show/exhibit/mathlib",
+      "status": 200,
+      "text_chars": 2861,
+      "canonical": "https://rattle.show/exhibit/mathlib",
+      "noindex": false
+    },
+    {
+      "url": "https://rattle.show/exhibit/rounding",
+      "status": 200,
+      "text_chars": 2694,
+      "canonical": "https://rattle.show/exhibit/rounding",
+      "noindex": false
+    },
+    {
+      "url": "https://rattle.show/exhibit/ratvisor",
+      "status": 200,
+      "text_chars": 2907,
+      "canonical": "https://rattle.show/exhibit/ratvisor",
+      "noindex": false
+    },
+    {
+      "url": "https://rattle.show/exhibit/ray-tracer",
+      "status": 200,
+      "text_chars": 3246,
+      "canonical": "https://rattle.show/exhibit/ray-tracer",
+      "noindex": false
+    },
+    {
+      "url": "https://rattle.show/exhibit/unbeatable",
+      "status": 200,
+      "text_chars": 3906,
+      "canonical": "https://rattle.show/exhibit/unbeatable",
+      "noindex": false
+    },
+    {
+      "url": "https://rattle.show/exhibit/apple-arm64",
+      "status": 200,
+      "text_chars": 3523,
+      "canonical": "https://rattle.show/exhibit/apple-arm64",
+      "noindex": false
+    },
+    {
+      "url": "https://rattle.show/exhibit/rattle-utf8",
+      "status": 200,
+      "text_chars": 2883,
+      "canonical": "https://rattle.show/exhibit/rattle-utf8",
+      "noindex": false
+    },
+    {
+      "url": "https://rattle.show/exhibit/linux-on-model",
+      "status": 200,
+      "text_chars": 3072,
+      "canonical": "https://rattle.show/exhibit/linux-on-model",
+      "noindex": false
+    },
+    {
+      "url": "https://rattle.show/exhibit/programs-on-model",
+      "status": 200,
+      "text_chars": 3646,
+      "canonical": "https://rattle.show/exhibit/programs-on-model",
+      "noindex": false
+    },
+    {
+      "url": "https://rattle.show/exhibit/rattle-famous-bugs",
+      "status": 200,
+      "text_chars": 3173,
+      "canonical": "https://rattle.show/exhibit/rattle-famous-bugs",
+      "noindex": false
+    },
+    {
+      "url": "https://rattle.show/privacy",
+      "status": 200,
+      "text_chars": 4405,
+      "canonical": "https://rattle.show/privacy",
+      "noindex": false
+    }
+  ],
+  "problems": [
+    "/pricing returned 404. If pricing lives elsewhere, rerun with --pricing <path>.",
+    "https://rattle.show/pricing returned 404."
+  ],
+  "could_not_fetch": []
+}

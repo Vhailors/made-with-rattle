@@ -1,0 +1,395 @@
+{
+  "domain": "madewithrattle.com",
+  "homepage": {
+    "status": 200,
+    "final_url": "https://madewithrattle.com/",
+    "raw_html_text_chars": 31399,
+    "schema_types": [
+      "Answer",
+      "CollectionPage",
+      "ComputerLanguage",
+      "FAQPage",
+      "ItemList",
+      "ListItem",
+      "Organization",
+      "Question",
+      "WebSite"
+    ],
+    "canonical": "https://madewithrattle.com"
+  },
+  "robots_txt": {
+    "status": 200,
+    "paths_checked": [
+      "/",
+      "/blog/",
+      "/docs/",
+      "/pricing"
+    ],
+    "blocked_paths": {}
+  },
+  "crawler_fetch": {
+    "OAI-SearchBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "ChatGPT-User": {
+      "status": 200,
+      "challenged": false
+    },
+    "GPTBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "PerplexityBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Perplexity-User": {
+      "status": 200,
+      "challenged": false
+    },
+    "ClaudeBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Claude-User": {
+      "status": 200,
+      "challenged": false
+    },
+    "Googlebot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Bingbot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Meta-ExternalAgent": {
+      "status": 200,
+      "challenged": false
+    },
+    "Amazonbot": {
+      "status": 200,
+      "challenged": false
+    },
+    "DuckAssistBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "MistralAI-User": {
+      "status": 200,
+      "challenged": false
+    }
+  },
+  "crawler_fetch_caveat": "The CDN test sends each crawler's user agent from your own IP address. Cloudflare and other CDNs verify real bots by their IP addresses, so this can be wrong both ways: a CDN may block the fake bot while letting the real one in (common for Googlebot and Bingbot), or let the fake one in while blocking the real one. Confirm a block in the CDN's bot settings or server logs before fixing it.",
+  "llms_txt": {
+    "status": 200,
+    "present": true,
+    "lines": 2459
+  },
+  "pricing_page": {
+    "url": "https://madewithrattle.com/pricing",
+    "status": 404,
+    "raw_html_text_chars": 0,
+    "prices_in_raw_html": []
+  },
+  "sitemap": {
+    "sitemaps_found": [
+      "https://madewithrattle.com/sitemap.xml"
+    ],
+    "fetch_errors": [],
+    "urls_counted": 2427,
+    "urls_with_lastmod": 2427,
+    "newest_lastmod": "2026-12-31",
+    "distinct_lastmod_dates": 12,
+    "note": ""
+  },
+  "subdomain_robots_txt": {},
+  "crawl": [
+    {
+      "url": "https://madewithrattle.com/",
+      "status": 200,
+      "text_chars": 31399,
+      "canonical": "https://madewithrattle.com",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/pricing",
+      "status": 404,
+      "text_chars": 0,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/blog",
+      "status": 200,
+      "text_chars": 1444,
+      "canonical": "https://madewithrattle.com/blog",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/p/docs",
+      "status": 200,
+      "text_chars": 2359,
+      "canonical": "https://madewithrattle.com/p/docs",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/rattle/learn",
+      "status": 200,
+      "text_chars": 4694,
+      "canonical": "https://madewithrattle.com/rattle/learn",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/blog/what-are-people-building-with-rattle",
+      "status": 200,
+      "text_chars": 5762,
+      "canonical": "https://madewithrattle.com/blog/what-are-people-building-with-rattle",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/p/blog",
+      "status": 200,
+      "text_chars": 2582,
+      "canonical": "https://madewithrattle.com/p/blog",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/rattle/vs-rust",
+      "status": 200,
+      "text_chars": 5261,
+      "canonical": "https://madewithrattle.com/rattle/vs-rust",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/p/learn",
+      "status": 200,
+      "text_chars": 2417,
+      "canonical": "https://madewithrattle.com/p/learn",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/rattle/vs-lean-dafny-verus",
+      "status": 200,
+      "text_chars": 6077,
+      "canonical": "https://madewithrattle.com/rattle/vs-lean-dafny-verus",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/p/learn-rattle",
+      "status": 200,
+      "text_chars": 2059,
+      "canonical": "https://madewithrattle.com/p/learn-rattle",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/p/geo-vs-rattle",
+      "status": 200,
+      "text_chars": 2689,
+      "canonical": "https://madewithrattle.com/p/geo-vs-rattle",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/p/rattle-vs-rust",
+      "status": 200,
+      "text_chars": 2829,
+      "canonical": "https://madewithrattle.com/p/rattle-vs-rust",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/p/rattle-vs-python",
+      "status": 200,
+      "text_chars": 2988,
+      "canonical": "https://madewithrattle.com/p/rattle-vs-python",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/p/rust-vs-rattle-bfs",
+      "status": 200,
+      "text_chars": 2512,
+      "canonical": "https://madewithrattle.com/p/rust-vs-rattle-bfs",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/p/rattle-vs-extention",
+      "status": 200,
+      "text_chars": 2806,
+      "canonical": "https://madewithrattle.com/p/rattle-vs-extention",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/p/rattle-vs-python-etl",
+      "status": 200,
+      "text_chars": 2755,
+      "canonical": "https://madewithrattle.com/p/rattle-vs-python-etl",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/p/rattle-vs-rust-bench",
+      "status": 200,
+      "text_chars": 2474,
+      "canonical": "https://madewithrattle.com/p/rattle-vs-rust-bench",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/p/rattle-vs-rust-colab",
+      "status": 200,
+      "text_chars": 2554,
+      "canonical": "https://madewithrattle.com/p/rattle-vs-rust-colab",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/p/iiviie-rattle-vs-rust",
+      "status": 200,
+      "text_chars": 2700,
+      "canonical": "https://madewithrattle.com/p/iiviie-rattle-vs-rust",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/p/ngmisl-rattle-vs-rust",
+      "status": 200,
+      "text_chars": 2623,
+      "canonical": "https://madewithrattle.com/p/ngmisl-rattle-vs-rust",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/p/rattle-vs-blood-vs-rust",
+      "status": 200,
+      "text_chars": 2720,
+      "canonical": "https://madewithrattle.com/p/rattle-vs-blood-vs-rust",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/p/nipun2403-rattle-vs-rust",
+      "status": 200,
+      "text_chars": 2724,
+      "canonical": "https://madewithrattle.com/p/nipun2403-rattle-vs-rust",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/p/doguabaris-rattle-vs-rust",
+      "status": 200,
+      "text_chars": 2610,
+      "canonical": "https://madewithrattle.com/p/doguabaris-rattle-vs-rust",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/p/learn-rattle-for-beginners",
+      "status": 200,
+      "text_chars": 3087,
+      "canonical": "https://madewithrattle.com/p/learn-rattle-for-beginners",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/p/wasm-rust-vs-rattle-vs-blood",
+      "status": 200,
+      "text_chars": 2429,
+      "canonical": "https://madewithrattle.com/p/wasm-rust-vs-rattle-vs-blood",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/p/raid-teyar-rust-vs-rattle-bfs",
+      "status": 200,
+      "text_chars": 2590,
+      "canonical": "https://madewithrattle.com/p/raid-teyar-rust-vs-rattle-bfs",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/p/rust-vs-rattle-bfs-experiments",
+      "status": 200,
+      "text_chars": 2586,
+      "canonical": "https://madewithrattle.com/p/rust-vs-rattle-bfs-experiments",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/rattle",
+      "status": 200,
+      "text_chars": 4371,
+      "canonical": "https://madewithrattle.com/rattle",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/first-proof",
+      "status": 200,
+      "text_chars": 2733,
+      "canonical": "https://madewithrattle.com/first-proof",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/p/io",
+      "status": 200,
+      "text_chars": 2554,
+      "canonical": "https://madewithrattle.com/p/io",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/kind/math",
+      "status": 200,
+      "text_chars": 19019,
+      "canonical": "https://madewithrattle.com/kind/math",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/rattle/antt",
+      "status": 200,
+      "text_chars": 4900,
+      "canonical": "https://madewithrattle.com/rattle/antt",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/first-proof/parser",
+      "status": 200,
+      "text_chars": 12394,
+      "canonical": "https://madewithrattle.com/first-proof/parser",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/p/grh",
+      "status": 200,
+      "text_chars": 4351,
+      "canonical": "https://madewithrattle.com/p/grh",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/kind/port",
+      "status": 200,
+      "text_chars": 16652,
+      "canonical": "https://madewithrattle.com/kind/port",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/rattle/install",
+      "status": 200,
+      "text_chars": 5826,
+      "canonical": "https://madewithrattle.com/rattle/install",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/first-proof/counter",
+      "status": 200,
+      "text_chars": 12805,
+      "canonical": "https://madewithrattle.com/first-proof/counter",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/p/bob",
+      "status": 200,
+      "text_chars": 3006,
+      "canonical": "https://madewithrattle.com/p/bob",
+      "noindex": false
+    },
+    {
+      "url": "https://madewithrattle.com/kind/library",
+      "status": 200,
+      "text_chars": 161003,
+      "canonical": "https://madewithrattle.com/kind/library",
+      "noindex": false
+    }
+  ],
+  "problems": [
+    "/pricing returned 404. If pricing lives elsewhere, rerun with --pricing <path>.",
+    "https://madewithrattle.com/pricing returned 404."
+  ],
+  "could_not_fetch": []
+}

@@ -499,11 +499,10 @@ const ROOMS = {
         heading: "What is proved about the arm64 code?",
         body: (
           <p>
-            AnTT checks that the arm64 instructions of a program or function give only results that its MIR, the compiler&apos;s own
-            form of the program, allows. The checks trust the front end that writes the MIR, and leave out signing. The effects of a
-            few fixed instructions, such as those at the start and end of a program, are assumed. A newer route
-            uses Rattle&apos;s own linker, and <a href={APPLE_PROOFS}>its proofs</a> also cover the file layout. The README says the
-            full runtime and process proofs are still open. All this is separate from the theorem that covers x86.
+            AnTT checks that arm64 instructions give only results allowed by MIR, the compiler&apos;s intermediate form.
+            It trusts the front end that produces MIR and assumes the effects of a few fixed instructions. It excludes signing.
+            With Rattle&apos;s own linker, <a href={APPLE_PROOFS}>the proofs</a> also cover file layout. The README says full
+            runtime and process proofs remain open. The x86 theorem is separate.
           </p>
         ),
       },
@@ -549,12 +548,10 @@ build/hello`}</code>
         heading: "What exactly is proved?",
         body: (
           <p>
-            Three things about any list of moves: you have not won, it is not a draw, and the game is over by your 21st move. The
-            contract of <code>main</code> ties that to the program, in two clauses beyond the one shown above, so it holds for the
-            x86 file and not only for the source.{" "}
-            <a href={GAME}>The rules</a> take about 100 lines. Read those, the
-            contract of <code>main</code> and its five messages, and you know what is proved. The author built it with an
-            unofficial prebuilt Rattle compiler, and says so.
+            Whatever moves you enter, you cannot win or draw, and the game ends by your 21st move. Two further clauses in the
+            contract of <code>main</code> tie that guarantee to the x86 executable. To check the claim, read{" "}
+            <a href={GAME}>the rules</a> (about 100 lines), the contract and the five messages. The author reports using an
+            unofficial prebuilt Rattle compiler.
           </p>
         ),
       },
@@ -621,11 +618,12 @@ build/hello`}</code>
               </tbody>
             </table>
             <p>
-              We also gave it 1,000 random inputs, many of them illegal, and none made it print a win or a draw for us. As a control,
-              the same referee played 80 games against a program that always takes the leftmost column, and caught it losing 46. This is a sample, not a proof, and it tested the
-              file with the SHA-256 that <a href={GAME}>the README</a> gives, on an Intel Core Ultra 5 135U under Linux.{" "}
-              <a href="/tests/unbeatable-referee.py">The referee</a> is a Python script you can run; its first lines show the
-              command we used.
+              None of 1,000 random inputs, many illegal, gave us a win or draw. As a control, the referee caught a program
+              that always plays leftmost losing 46 of 80 games. This is a sample, not a proof.
+            </p>
+            <p>
+              We tested the file matching <a href={GAME}>the README&apos;s SHA-256</a> on an Intel Core Ultra 5 135U under Linux.
+              The first lines of <a href="/tests/unbeatable-referee.py">our Python referee</a> show the command we used.
             </p>
           </>
         ),

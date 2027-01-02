@@ -66,6 +66,17 @@ export function blogArticles(): Article[] {
     .toSorted((a, b) => b.published.localeCompare(a.published) || a.slug.localeCompare(b.slug));
 }
 
+const latestChange = (articles: readonly Article[]) => articles.map((article) => article.updated).toSorted().at(-1);
+
+export function blogIndexNode(site: string, title: string, articles: readonly Article[]): SchemaNode {
+  return {
+    "@type": "CollectionPage",
+    url: `${site}/blog`,
+    name: title,
+    dateModified: latestChange(articles),
+  };
+}
+
 export function articleNode(site: string, article: Article): SchemaNode {
   const url = `${site}/blog/${article.slug}`;
 
@@ -109,10 +120,9 @@ export function blogPages(site: string) {
   const articles = blogArticles();
 
   if (articles.length === 0) return [];
-  const newest = articles.map((article) => article.updated).toSorted().at(-1);
 
   return [
-    { url: `${site}/blog`, lastModified: newest, changeFrequency: "weekly" as const, priority: 0.8 },
+    { url: `${site}/blog`, lastModified: latestChange(articles), changeFrequency: "weekly" as const, priority: 0.8 },
     ...articles.map((article) => ({
       url: `${site}/blog/${article.slug}`,
       lastModified: article.updated,
