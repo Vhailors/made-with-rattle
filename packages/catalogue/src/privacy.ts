@@ -4,7 +4,7 @@ import { CONTACT_EMAIL } from "./types";
 // The words of both privacy pages. Each app sets them in its own design and
 // prints who runs the site under the first heading. Every sentence says what
 // the code does, so change the two together.
-export const PRIVACY_UPDATED = "2026-12-26";
+export const PRIVACY_UPDATED = "2027-01-02";
 
 // The regulation the pages cite, on the EU's own site.
 export const GDPR_URL = "https://eur-lex.europa.eu/eli/reg/2016/679/oj";
@@ -62,6 +62,9 @@ export function privacySections(site: Site): readonly PrivacySection[] {
       id: "messages",
       paragraphs: [
         "When you press Send message, the contact panel sends us your email address, the subject you picked, your message and the address of the page you wrote from. We use them to read your message, to answer you and, if you ask, to list your project. An email you write to us yourself is used in the same way. Legal basis: Art. 6 (1) (f) GDPR, our interest in answering you.",
+        ...(site === "madewithrattle.com"
+          ? ["If you ask about the weekly email launch, we count your request and use your address to notify you once when it starts. This does not subscribe you. You can withdraw your consent by writing to us at any time. Legal basis: Art. 6 (1) (a) GDPR, your consent."]
+          : []),
         `The panel sends your message to raijuna.com, our own site, which mails it to one mailbox, ${CONTACT_EMAIL}, hosted by Namecheap. We store it in no database and send no automatic reply. To stop spam, raijuna.com counts the messages from one IP address for ten minutes, in memory only.`,
         "The mailbox deletes nothing by itself: a message stays there until we delete it by hand, which we do when you ask. Resend, the service that delivers the message, keeps its own copy for 30 days.",
       ],

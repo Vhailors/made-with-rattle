@@ -10,6 +10,7 @@ import { CONTACT_EMAIL } from "@rattle/catalogue/types";
 
 import { JsonLd } from "@/components/json-ld";
 import { SiteHeader } from "@/components/site-header";
+import { WEEKLY_MAIL } from "@/lib/weekly-mail";
 import "@rattle/catalogue/contact-panel.css";
 import "@rattle/catalogue/corner-sticker.css";
 import "./styles.css";
@@ -68,7 +69,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </a>
         <SiteHeader blog={blogArticles().length > 0} />
         {children}
-        <ContactPanel site="made with rattle" email={CONTACT_EMAIL} subjects={["Add a project", "A correction", "Work with us"]} />
+        <ContactPanel site="made with rattle" email={CONTACT_EMAIL} subjects={["Add a project", "A correction", "Work with us", WEEKLY_MAIL]} />
         <CornerSticker site="made with rattle" avoid=".credit, .first__credit" />
       </body>
     </html>

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
+import { ContactButton } from "@rattle/catalogue/contact-panel";
 import {
   GROUP_LABEL,
   GROUPS,
@@ -18,6 +19,7 @@ import {
 } from "@rattle/catalogue/types";
 
 import { LEDGER_PATH, PAGE, type LedgerEntry } from "@/lib/ledger";
+import { WEEKLY_MAIL } from "@/lib/weekly-mail";
 
 import { LegendGlyph, RouteRows, TrackSvg, leadFigure, reachWords } from "./line-track";
 
@@ -285,6 +287,13 @@ export function Directory({ first, totals, refreshedAt }: { first: LedgerEntry[]
             </select>
           </label>
         </div>
+      </div>
+
+      <div className="weekly-mail">
+        <p>We don’t send a weekly email about new projects yet. If you ask, we’ll email you once when it starts.</p>
+        <ContactButton className="nav__contact" subject={WEEKLY_MAIL}>
+          {WEEKLY_MAIL}
+        </ContactButton>
       </div>
 
       <div className="legend">
