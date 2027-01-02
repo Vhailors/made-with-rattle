@@ -20,6 +20,7 @@ import { sheet, sheetParams } from "@/lib/catalogue";
 import { badgeWidth } from "@/lib/badge";
 import { FigureSource } from "@/components/figure-source";
 import { pageChangedOn, pageEdit } from "@/lib/changed";
+import { acceptedProof, CHECKED_ON } from "@/lib/checked";
 import { day } from "@/lib/day";
 import { deeper } from "@/lib/deeper";
 import { pathByEntry } from "@/lib/first-proof";
@@ -120,6 +121,7 @@ export default async function ProjectPage({ params }: Props) {
   const lead = leadFigure(entry);
   const updated = pageChangedOn(entry);
   const edit = pageEdit(entry);
+  const proof = acceptedProof(entry);
   const proofPath = pathByEntry(entry.slug);
   const rest = entry.numbers.filter((figure) => figure.value !== lead?.value);
   const answers = deeper(entry.slug);
@@ -229,6 +231,12 @@ export default async function ProjectPage({ params }: Props) {
               <pre className="code">
                 <code>{entry.contract.code}</code>
               </pre>
+              {proof ? (
+                <p className="guide__by">
+                  <Link href={`/checked#${entry.slug}`}>Checked by us</Link> on {day(CHECKED_ON)}: Rattle accepted the proof for{" "}
+                  <code>{proof.fn}</code> at commit {proof.commit}. This check covers the named target, not the whole project.
+                </p>
+              ) : null}
             </section>
           ) : null}
 

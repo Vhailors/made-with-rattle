@@ -1,6 +1,7 @@
 import { acceptedLoophole } from "@rattle/catalogue/loopholes";
 import type { Entry } from "@rattle/catalogue/types";
 
+import { acceptedProof, CHECKED_ON } from "./checked";
 import { DEEPER_CHANGED, deeper } from "./deeper";
 
 /**
@@ -37,6 +38,8 @@ const templateChanged = new Map([
 export function pageChangedOn(entry: Entry): string {
   const history = [changedOn(entry), templateChanged.get(entry.slug) ?? ""];
 
+  if (acceptedProof(entry)) history.push(CHECKED_ON);
+
   if (entry.slug === "exprc") history.push("2026-12-28"); // Source for the example output.
 
   return history.toSorted().at(-1)!;
@@ -50,6 +53,8 @@ export function homeChangedOn(refreshedAt: string): string {
 /** Identify the edit behind the date, without attributing a page edit to the repository. */
 export function pageEdit(entry: Entry): string | undefined {
   const latest = pageChangedOn(entry);
+
+  if (latest === CHECKED_ON && acceptedProof(entry)) return "Added our proof run for the quoted contract.";
 
   if (entry.slug === "exprc" && latest === "2026-12-28") return "Linked the output to the README example.";
 

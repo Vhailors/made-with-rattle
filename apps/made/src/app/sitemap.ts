@@ -8,6 +8,7 @@ import { PRIVACY_UPDATED } from "@rattle/catalogue/privacy";
 import { GUIDES, GUIDES_MODIFIED } from "@/guides";
 import { catalogue } from "@/lib/catalogue";
 import { changedOn, homeChangedOn, pageChangedOn } from "@/lib/changed";
+import { CHECKED_ON } from "@/lib/checked";
 import { PATHS, PATHS_CHECKED } from "@/lib/first-proof";
 import { indexProject } from "@/lib/project-indexing";
 
@@ -18,6 +19,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   return [
     { url: MADE_URL, lastModified: homeChangedOn(meta.refreshedAt), changeFrequency: "weekly", priority: 1 },
+    { url: `${MADE_URL}/checked`, lastModified: CHECKED_ON },
     { url: `${MADE_URL}/rattle`, lastModified: GUIDES_MODIFIED, changeFrequency: "weekly", priority: 0.9 },
     ...GUIDES.map((guide) => ({
       url: `${MADE_URL}/rattle/${guide.slug}`,

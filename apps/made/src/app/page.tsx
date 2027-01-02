@@ -224,7 +224,8 @@ export default async function Home() {
           <header className="head head--split">
             <h2 id="ledger-title">{total} entries, one datasheet each.</h2>
             <p className="lede">
-              {quoted} of them quote a contract, verbatim from the project&apos;s source and with a link to the file it comes from.
+              {quoted} of them quote a contract, verbatim from the project&apos;s source and with a link to the file it comes from.{" "}
+              <Link href="/checked">Checked by us: proofs we ran ourselves</Link>
             </p>
           </header>
           <p className="not-for">
